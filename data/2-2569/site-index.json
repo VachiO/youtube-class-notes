@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T05:49:02+00:00",
-  "totalLectures": 2,
+  "generatedAt": "2026-12-01T06:05:13+00:00",
+  "totalLectures": 3,
   "subjects": [
     {
       "code": "POL2200",
@@ -38,11 +38,13 @@
     },
     {
       "code": "POL2128",
-      "title": "POL2128",
+      "title": "การเลือกตั้ง",
       "order": 4,
       "noExam": false,
-      "lectureCount": 0,
-      "dates": [],
+      "lectureCount": 1,
+      "dates": [
+        "2026-11-24"
+      ],
       "readmePath": "readme-POL2128.md",
       "hintPath": "hint-POL2128.md"
     },
@@ -78,6 +80,28 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2128-2026-11-24-video-01",
+      "subject": "POL2128",
+      "courseTitle": "การเลือกตั้ง",
+      "noExam": false,
+      "date": "2026-11-24",
+      "dateLabelTh": "วันอังคารที่ 24 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2128/2026-11-24/video-01/lecture-summary.txt",
+      "sourcePath": "classes/POL2128/2026-11-24/video-01/source.txt",
+      "transcriptPath": "classes/POL2128/2026-11-24/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2128.md",
+      "hintPath": "hint-POL2128.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=6RYoTWzjdSY",
+      "paragraphCount": 39,
+      "wordCount": 1021,
+      "importantCount": 34,
+      "excerpt": "คาบวันที่ 24 พฤศจิกายน 2569 เป็นคาบเปิดของ POL2128 การเลือกตั้ง ภาค 2/2569 อาจารย์ปิยะภพ เอนกทวีกุล กล่าวทักทายทั้งคนที่เคยเรียนกับอาจารย์ในเทอมก่อนและคนที่เพิ่งสมัคร อาจารย์แซวว่าวันนี้ตรงกับวันเพ็ญเดือนสิบสอง ให้เรียนก..."
+    },
     {
       "id": "POL2200-2026-11-23-video-01",
       "subject": "POL2200",
