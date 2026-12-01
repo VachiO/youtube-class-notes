@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:32:23+00:00",
-  "totalLectures": 1,
+  "generatedAt": "2026-12-01T05:49:02+00:00",
+  "totalLectures": 2,
   "subjects": [
     {
       "code": "POL2200",
@@ -16,11 +16,13 @@
     },
     {
       "code": "POL2110",
-      "title": "POL2110",
+      "title": "ทฤษฎีและจริยธรรมทางการเมืองตะวันออก",
       "order": 2,
       "noExam": false,
-      "lectureCount": 0,
-      "dates": [],
+      "lectureCount": 1,
+      "dates": [
+        "2026-11-23"
+      ],
       "readmePath": "readme-POL2110.md",
       "hintPath": "hint-POL2110.md"
     },
@@ -97,6 +99,28 @@
       "wordCount": 957,
       "importantCount": 18,
       "excerpt": "คาบเปิดเทอม 2/2569 เริ่มจากการเปลี่ยนรูปแบบของโครงการรัฐศาสตรบัณฑิตภาคพิเศษ หลังจากจัดการเรียนเฉพาะในกรุงเทพฯ มายี่สิบกว่าปี เทอมนี้ยังมีการเรียนสดแบบ face to face (พบหน้ากันในห้องเรียน) ที่กรุงเทพฯ และเปิดรับนักศึกษาที่..."
+    },
+    {
+      "id": "POL2110-2026-11-23-video-01",
+      "subject": "POL2110",
+      "courseTitle": "ทฤษฎีและจริยธรรมทางการเมืองตะวันออก",
+      "noExam": false,
+      "date": "2026-11-23",
+      "dateLabelTh": "วันจันทร์ที่ 23 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2110/2026-11-23/video-01/lecture-summary.txt",
+      "sourcePath": "classes/POL2110/2026-11-23/video-01/source.txt",
+      "transcriptPath": "classes/POL2110/2026-11-23/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2110.md",
+      "hintPath": "hint-POL2110.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=0ckS5IUCWno",
+      "paragraphCount": 44,
+      "wordCount": 716,
+      "importantCount": 35,
+      "excerpt": "POL2110 ทฤษฎีและจริยธรรมทางการเมืองตะวันออก คาบที่ 1 · วันจันทร์ที่ 23 พฤศจิกายน 2569 ผู้บรรยาย รศ. ดร. กานต์ บุณยะกาญจน"
     }
   ]
 }

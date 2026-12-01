@@ -1,0 +1,34 @@
+URL: https://www.youtube.com/watch?v=0ckS5IUCWno
+Video title: POL2110  วันที่  23/11/69
+Subject: POL2110
+Class date: 2026-11-23
+Task folder: classes/POL2110/2026-11-23/video-01
+Created at: 2026-12-01T12:36:57
+Status: task folder created
+Video id: 0ckS5IUCWno
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (0ckS5IUCWno.th.vtt)
+Raw transcript characters: 602826
+Original transcript characters: 49792
+
+Status: Stopped before revision: Codex runtime recorded gpt-6.2-sol effort=medium, while the project requires high. Thai captions were retrieved and split locally. No study files were published.
+Public attempt: 4fcce8517b4b44b9aab266e3c7d62902
+
+Verified retry (public attempt 0ab4a7b738014c01be08a53c8dbbaf87)
+Runtime turn_context at 2026-12-01T05:39:23.551Z (12:39:23 ICT), turn 01a2301d-68a9-7ee0-92f6-4db36f703fc8: model=gpt-6.2-sol, effort=high. Verified from the actual session log before starting the retry. The same verified turn performed all transcript revision, summary writing and auditing.
+Fresh semester 2-2569 scan confirmed archive title and date against video 0ckS5IUCWno. Public start was pushed in 18d81a2 before revision. Original raw Thai VTT, readable text and six original chunks were reused from the same task folder and preserved byte-for-byte. English subtitle HTTP 429 did not affect Thai retrieval.
+Revision followed prompts/revise-transcript.md and retained spoken order and substantive details across all six chunks. Caption wrapping inside words was joined when needed. Unclear fragments are marked in the revised text, including an example in the list of potential contemporary issues and a name or source in the section on Tibet. Instructor examples and generalizations are presented as course statements.
+Summary followed prompts/summarize-lecture.md. Six ordered summary chunks were combined. Audited sequentially against the six revised chunks under prompts/audit-summary-completeness.md, restored details on group pressure in Japan, the dollar-bill exchange, use and sample page references of the index, treatment of passing answers and distinctive citations, and the final Indian-film comparison. A second pass checked transitions, the full exam and grading section, chapter numbers, announcements, examples and the closing reading itinerary. No further substantial omissions identified in the recoverable captions.
+Length reviewed in natural Thai against the minimum 2,000-word requirement, without a Thai tokenizer or artificial spacing. The published notes comprise about 23,864 Unicode characters including headings and the revised transcript about 48,157 characters (about 50% by characters; this comparison is a coverage indicator). The static site's generic wordCount field counts whitespace-delimited strings, so it is not a Thai word count.
+Official course name verified against the Faculty of Political Science study plan: https://www.ru.ac.th/th/Center_study_plan/20/1744099876_09_68_v2.pdf#page=7
+The lecture belongs to the special program. Exact exam day, time and location are pending a program announcement in the sources used for this record. The possible two-question and open-book options remain conditional.
