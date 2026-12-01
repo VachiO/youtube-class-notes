@@ -26,24 +26,16 @@
       "subject": "POL2128",
       "classDate": "2026-11-24",
       "startedAt": "2026-12-01T05:53:41+00:00",
-      "status": "running"
+      "status": "succeeded",
+      "finishedAt": "2026-12-01T06:07:50+00:00"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-01T05:53:20+00:00",
+    "checkedAt": "2026-12-01T06:07:50+00:00",
     "datePages": 5,
     "embeddedVideos": 18,
     "allowedVideos": 5,
     "remaining": [
-      {
-        "videoId": "6RYoTWzjdSY",
-        "subject": "POL2128",
-        "classDate": "2026-11-24",
-        "title": "POL2128  วันที่  24/11/69",
-        "url": "https://www.youtube.com/watch?v=6RYoTWzjdSY",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/241169",
-        "archiveDateRaw": "24/11/69"
-      },
       {
         "videoId": "F7OkJCLnu4c",
         "subject": "POL2300",
@@ -65,6 +57,6 @@
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-01T05:53:41+00:00",
+  "updatedAt": "2026-12-01T06:07:50+00:00",
   "scanError": null
 }
