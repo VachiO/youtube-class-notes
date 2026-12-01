@@ -1,4 +1,7 @@
-const INDEX_URL = "data/site-index.json";
+const newSemester = document.querySelector("main")?.dataset?.semester === "2-2569";
+const dataPath = newSemester ? "data/2-2569/" : "data/";
+const INDEX_URL = dataPath + "site-index.json";
+const semesterParam = newSemester ? "&semester=2-2569" : "";
 
 const state = {
   index: null,
@@ -32,10 +35,11 @@ async function init() {
     state.index = await response.json();
     state.lectures = state.index.lectures || [];
     renderStats();
+    renderSemesterCourses();
     renderCatalog();
   } catch (error) {
     el.catalogStatus.textContent = "โหลดรายการไม่สำเร็จ";
-    el.catalogContent.innerHTML = `<p class="empty-state">ไม่พบไฟล์ ${INDEX_URL}</p>`;
+    el.catalogContent.innerHTML = '<p class="empty-state">กรุณาลองใหม่อีกครั้ง</p>';
     console.error(error);
   }
 }
@@ -60,7 +64,7 @@ async function loadProcessingStatus() {
   const checked = document.querySelector("#processingChecked");
   const pending = document.querySelector("#processingPending");
   try {
-    const response = await fetch("data/processing-status.json", { cache: "no-store" });
+    const response = await fetch(dataPath + "processing-status.json", { cache: "no-store" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     const scan = data.scan;
@@ -71,7 +75,7 @@ async function loadProcessingStatus() {
       : "ยังไม่มีผลตรวจแหล่งวิดีโอที่ครบถ้วน";
     today.textContent = `วันนี้ (เวลาไทย) สำเร็จ ${count.succeeded} · ล้มเหลว ${count.failed} · รวม ${count.total} ครั้ง${count.running ? ` · กำลังดำเนินการ ${count.running}` : ""}`;
     const format = (value) => new Date(value).toLocaleString("th-TH", { timeZone: "Asia/Bangkok" });
-    checked.textContent = `${scan ? `ตรวจแหล่งวิดีโอ ${format(scan.checkedAt)} (${scan.datePages} หน้ารายวัน) · ` : ""}อัปเดตผลประมวลผล ${format(data.updatedAt)} · เริ่มนับ ${format(data.trackingStartedAt)}${data.scanError ? " · ตรวจครั้งล่าสุดไม่สำเร็จ ยังยืนยันจำนวนปัจจุบันไม่ได้" : stale ? " · ผลตรวจเกิน 24 ชั่วโมง รอการตรวจใหม่" : ""}`;
+    checked.textContent = `${scan ? `ตรวจแหล่งวิดีโอ ${format(scan.checkedAt)} (${scan.datePages} หน้ารายวัน) · ` : ""}อัปเดตผลประมวลผล ${format(data.updatedAt)} · เริ่มนับ ${format(data.trackingStartedAt)}${data.scanError ? " · ตรวจครั้งล่าสุดไม่สำเร็จ ยังยืนยันจำนวนปัจจุบันไม่ได้" : stale && newSemester ? " · ผลตรวจเกิน 24 ชั่วโมง รอการตรวจใหม่" : ""}`;
     pending.hidden = !scan || !scan.remaining.length;
     document.querySelector("#processingPendingList").innerHTML = (scan?.remaining || []).map((v) =>
       `<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.videoId)}" target="_blank" rel="noopener">${escapeHtml(v.subject)} · ${escapeHtml(v.classDate)}</a></li>`
@@ -130,6 +134,17 @@ function renderStats() {
   el.latestDate.textContent = latest ? latest.dateLabelTh.replace(/^วัน.+?ที่ /, "") : "-";
 }
 
+function renderSemesterCourses() {
+  if (!newSemester) return;
+  document.querySelector("#semesterCourses").innerHTML = state.index.subjects.map((subject) => {
+    const href = `course.html?subject=${encodeURIComponent(subject.code)}${semesterParam}`;
+    return `<li><a href="${escapeHtml(href)}">
+      <span><strong>${escapeHtml(subject.code)}</strong>${subject.title === subject.code ? "" : `<small>${escapeHtml(subject.title)}</small>`}</span>
+      ${renderExamStatus(subject.noExam)}
+    </a></li>`;
+  }).join("");
+}
+
 function filteredLectures() {
   const query = state.query.toLowerCase();
   return state.lectures.filter((lecture) => {
@@ -150,7 +165,9 @@ function renderCatalog() {
   el.catalogStatus.textContent = `${lectures.length.toLocaleString("th-TH")} คาบ`;
 
   if (!lectures.length) {
-    el.catalogContent.innerHTML = `<p class="empty-state">ไม่พบรายการที่ตรงกับคำค้นหา</p>`;
+    el.catalogContent.innerHTML = state.query
+      ? '<p class="empty-state">ไม่พบรายการที่ตรงกับคำค้นหา</p>'
+      : '<p class="empty-state">ยังไม่มีสรุปคาบเรียน</p>';
     return;
   }
 
@@ -174,7 +191,7 @@ function renderBySubject(lectures) {
 
 function renderCourseCard(subject) {
   const latest = [...subject.lectures].sort((a, b) => b.date.localeCompare(a.date))[0];
-  const href = `course.html?subject=${encodeURIComponent(subject.code)}`;
+  const href = `course.html?subject=${encodeURIComponent(subject.code)}${semesterParam}`;
   return `
     <article class="course-card clickable-card" data-href="${escapeHtml(href)}" tabindex="0" role="link" aria-label="ไปยังรายวิชา ${escapeHtml(subject.code)}">
       <p class="kicker">${subject.lectures.length.toLocaleString("th-TH")} คาบ</p>
@@ -211,7 +228,7 @@ function renderByDay(lectures) {
 }
 
 function renderDayLectureCard(lecture) {
-  const href = `course.html?subject=${encodeURIComponent(lecture.subject)}&lecture=${encodeURIComponent(lecture.id)}`;
+  const href = `course.html?subject=${encodeURIComponent(lecture.subject)}${semesterParam}&lecture=${encodeURIComponent(lecture.id)}`;
   const videoLink = lecture.sourceUrl
     ? `<a class="text-link" href="${escapeHtml(lecture.sourceUrl)}" target="_blank" rel="noopener">วิดีโอ</a>`
     : "";
@@ -241,7 +258,8 @@ function groupBy(items, getKey) {
 }
 
 function renderExamStatus(noExam) {
-  return noExam ? '<span class="status-badge">ไม่ต้องสอบ</span>' : "";
+  if (noExam) return '<span class="status-badge">ไม่ต้องสอบ</span>';
+  return newSemester ? '<span class="exam-label">ต้องสอบ</span>' : "";
 }
 
 function setTheme(theme) {

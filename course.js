@@ -1,7 +1,10 @@
-const INDEX_URL = "data/site-index.json";
 const IMPORTANT_PATTERN = /⚠️|ข้อสอบ|สอบ|คะแนน|quiz|ควิส|ส่ง|กำหนด|deadline|อ่าน|จำ|สอบซ่อม|final|midterm/i;
 
 const params = new URLSearchParams(window.location.search);
+const newSemester = params.get("semester") === "2-2569";
+const INDEX_URL = newSemester ? "data/2-2569/site-index.json" : "data/site-index.json";
+const homeUrl = newSemester ? "index.html" : "1-2569.html";
+const semesterParam = newSemester ? "&semester=2-2569" : "";
 const subjectCode = params.get("subject");
 const initialLectureId = params.get("lecture");
 const initialQuiz = params.get("quiz");
@@ -48,6 +51,10 @@ init();
 async function init() {
   restoreTheme();
   bindEvents();
+  for (const selector of ["#courseHomeBrand", "#courseHomeLink"]) {
+    const link = document.querySelector(selector);
+    if (link) link.href = homeUrl;
+  }
 
   if (!subjectCode) {
     renderFatal("ไม่พบรหัสวิชาใน URL");
@@ -61,7 +68,7 @@ async function init() {
     state.subject = (state.index.subjects || []).find((item) => item.code === subjectCode);
     state.lectures = (state.index.lectures || []).filter((lecture) => lecture.subject === subjectCode);
 
-    if (!state.subject || !state.lectures.length) {
+    if (!state.subject) {
       renderFatal(`ไม่พบรายวิชา ${subjectCode}`);
       return;
     }
@@ -69,6 +76,10 @@ async function init() {
     renderCourseHeader();
     await renderDossier();
     renderLectureList();
+    if (!state.lectures.length) {
+      document.querySelector("#reader").hidden = true;
+      return;
+    }
 
     if (initialQuiz === "1" && state.subject.code === "POL2129") {
       openQuiz(false);
@@ -111,7 +122,7 @@ function bindEvents() {
 
 function renderFatal(message) {
   el.courseTitle.textContent = message;
-  el.courseReadme.innerHTML = `<p class="empty-state">กลับไปที่ <a href="index.html">หน้ารวม</a></p>`;
+  el.courseReadme.innerHTML = `<p class="empty-state">กลับไปที่ <a href="${homeUrl}">หน้ารวม</a></p>`;
   el.courseHints.textContent = "";
   if (el.lectureList) el.lectureList.innerHTML = "";
   if (el.lectureListMeta) el.lectureListMeta.textContent = "";
@@ -123,9 +134,9 @@ function renderCourseHeader() {
   el.courseCode.textContent = state.subject.code;
   el.courseTitle.textContent = state.subject.title;
   el.courseActions.innerHTML = `
-    ${state.subject.noExam ? '<span class="status-badge">ไม่ต้องสอบ</span>' : ""}
+    ${state.subject.noExam ? '<span class="status-badge">ไม่ต้องสอบ</span>' : newSemester ? '<span class="exam-label">ต้องสอบ</span>' : ""}
     <span class="count-pill">${state.lectures.length.toLocaleString("th-TH")} คาบ</span>
-    <span class="count-pill">ล่าสุด ${escapeHtml(latest.dateLabelTh)}</span>
+    ${latest ? `<span class="count-pill">ล่าสุด ${escapeHtml(latest.dateLabelTh)}</span>` : ""}
     ${state.subject.code === "POL2129" ? '<a class="open-button" href="#personalNotes">อ่านรวดเดียวก่อนสอบ</a><button class="open-button" id="openQuiz1" type="button">Quiz 1</button>' : ""}
     ${state.subject.code === "POL2100" ? '<a class="open-button" href="#examPreparation">คำตอบอัตนัยและสรุปช่วยจำ</a>' : ""}
   `;
@@ -197,6 +208,11 @@ async function renderExamPreparation() {
 
 function renderLectureList() {
   el.lectureListMeta.textContent = `${state.lectures.length.toLocaleString("th-TH")} คาบ`;
+  if (!state.lectures.length) {
+    el.lectureList.innerHTML = '<p class="empty-state">ยังไม่มีสรุปคาบเรียน</p>';
+    return;
+  }
+
   el.lectureList.innerHTML = state.lectures
     .map((lecture) => {
       const isActive = lecture.id === state.activeLectureId;
@@ -207,7 +223,7 @@ function renderLectureList() {
         <article class="${classes}" data-lecture-id="${escapeHtml(lecture.id)}">
           <div>
             <h3>${escapeHtml(lecture.dateLabelTh)}</h3>
-            <p>${escapeHtml(lecture.video)} · ${lecture.paragraphCount.toLocaleString("th-TH")} ย่อหน้า · ${lecture.wordCount.toLocaleString("th-TH")} คำ</p>
+            <p>${escapeHtml(lecture.video)} · ${lecture.paragraphCount.toLocaleString("th-TH")} ย่อหน้า${newSemester ? "" : ` · ${lecture.wordCount.toLocaleString("th-TH")} คำ`}</p>
           </div>
           <div class="lecture-row-actions">
             <button class="open-button" type="button" data-open-lecture="${escapeHtml(lecture.id)}">
@@ -269,7 +285,7 @@ async function openLecture(lecture, scrollToReader, view = "summary") {
   renderLectureList();
   const viewParam = isScript ? "&view=script" : "";
   const notesAnchor = !scrollToReader && ["#personalNotes", "#examPreparation"].includes(window.location.hash) ? window.location.hash : "";
-  window.history.replaceState(null, "", `course.html?subject=${encodeURIComponent(lecture.subject)}&lecture=${encodeURIComponent(lecture.id)}${viewParam}${notesAnchor}`);
+  window.history.replaceState(null, "", `course.html?subject=${encodeURIComponent(lecture.subject)}${semesterParam}&lecture=${encodeURIComponent(lecture.id)}${viewParam}${notesAnchor}`);
 
   try {
     const contentPath = isScript ? lecture.transcriptPath : lecture.summaryPath;

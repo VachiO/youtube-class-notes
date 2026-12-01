@@ -36,13 +36,29 @@ POL2100
 POL2102
 ```
 
-Call these `รายวิชาในเทอม 1/2569`. If the user asks to process, add, or update a subject that is not in this list, pause and ask the user to confirm whether the subject is correct before continuing.
+The active term is 2/2569. Its seven courses are POL2200, POL2110, POL2106,
+POL2128, POL2300, POL2104 and POL2109, and the learner takes all seven exams.
+Use [the 2/2569 lecture archive](https://sites.google.com/rumail.ru.ac.th/2-2569).
+For a subject outside the course list for the applicable term, confirm the subject
+with the user before processing. The 1/2569 list above applies to the archived term.
+
+## One Video Per Chat/Task
+
+- Trigger exactly one separate Codex chat for each video. Each processing chat handles one YouTube recording across its entire history.
+- Launch each processing chat with model `gpt-6.2-sol` and reasoning effort `high`. If those settings are unavailable, do not start video processing.
+- A status or coordination chat may discover multiple videos. Each processing chat receives only its assigned video URL, course and date. Never delegate additional videos to subagents.
+
+## Finding and Publishing Term Information
+
+- For freshness and catch-up, follow PROJECT_UPDATES.md.
+- For exam, event, health and duplicate checks in the active term, use `python scripts/project_memory.py --semester 2-2569` with the needed subcommand. The sources of truth are `exam-and-events-2-2569.md` for course announcements and `data/2-2569/course-meta.json` for personal exam status.
+- After processing an active-term lecture, run `python scripts/build_site_index.py --semester 2-2569` and `python scripts/project_memory.py --semester 2-2569 build`. Verify the corresponding files under `data/2-2569/`.
 
 When this command is used, do the work end to end unless blocked by YouTube access, missing dependencies, or a transcript that cannot be obtained.
 
 ## User Processing Preferences
 
-- Use `gpt-5.6-sol` with reasoning effort `high` for video processing.
+- Use `gpt-6.2-sol` with reasoning effort `high` exclusively for video processing.
 - When deciding whether lecture detail is useful or excessive, preserve the extra supported detail first. Do not invent facts or treat uncertain claims as confirmed.
 - After processing and verification are complete, commit and push the finished task outputs without waiting for a separate request. Keep unrelated unfinished work outside the task commit.
 
@@ -85,7 +101,7 @@ chunks/summary-chunk-001.txt
 ## Processing Steps
 
 1. Parse the URL, subject, and date from the user's command.
-2. Check whether the subject is one of the `รายวิชาในเทอม 1/2569`. If not, ask the user to confirm before continuing.
+2. Check whether the subject is listed for the applicable term. If not, ask the user to confirm before continuing.
 3. Convert `dd.mm.yyyy` to `yyyy-mm-dd`.
 4. Run `scripts/init_task.py` to create the correct target folder and write `source.txt`.
 5. Run `scripts/get_youtube_transcript.py` to fetch the transcript.
@@ -102,7 +118,7 @@ chunks/summary-chunk-001.txt
 16. Update or create `readme-<SUBJECT>.md` with course logistics only, such as class schedule, quiz dates, score rules, submission instructions, and required materials. Do not copy ordinary lecture content into this file.
 17. Update or create `hint-<SUBJECT>.md` with exam hints only, such as likely exam topics, teacher statements about what will be tested, question formats, required memorization, and concrete preparation instructions.
 18. Update `processing-notes.txt` with what was done, what tools worked, and any problems.
-19. Run `scripts/build_site_index.py` so the new processed video appears on the static page.
+19. Run the applicable term's `scripts/build_site_index.py` command so the new processed video appears on the static page.
 
 ## Transcript Revision Rules
 

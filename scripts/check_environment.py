@@ -20,6 +20,8 @@ REQUIRED_FILES = [
     "scripts/get_youtube_transcript.py",
     "scripts/split_text.py",
     "scripts/build_site_index.py",
+    "scripts/project_memory.py",
+    "scripts/processing_status.py",
     "scripts/automation_state.py",
 ]
 REQUIRED_PACKAGES = {

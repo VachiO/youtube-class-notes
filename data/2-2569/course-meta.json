@@ -1,0 +1,37 @@
+{
+  "POL2200": {
+    "title": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
+    "order": 1,
+    "noExam": false
+  },
+  "POL2110": {
+    "title": "POL2110",
+    "order": 2,
+    "noExam": false
+  },
+  "POL2106": {
+    "title": "POL2106",
+    "order": 3,
+    "noExam": false
+  },
+  "POL2128": {
+    "title": "POL2128",
+    "order": 4,
+    "noExam": false
+  },
+  "POL2300": {
+    "title": "POL2300",
+    "order": 5,
+    "noExam": false
+  },
+  "POL2104": {
+    "title": "POL2104",
+    "order": 6,
+    "noExam": false
+  },
+  "POL2109": {
+    "title": "POL2109",
+    "order": 7,
+    "noExam": false
+  }
+}

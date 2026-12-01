@@ -10,6 +10,31 @@ import urllib.parse
 import urllib.request
 
 
+YOUTUBE_HOSTS = {
+    "youtube.com",
+    "www.youtube.com",
+    "m.youtube.com",
+    "music.youtube.com",
+    "youtu.be",
+}
+
+
+def youtube_video_id(url: str) -> str | None:
+    """Return the stable video ID for common YouTube URL formats."""
+    parsed = urllib.parse.urlparse(url.strip())
+    host = (parsed.hostname or "").lower()
+    if host not in YOUTUBE_HOSTS:
+        return None
+    if host == "youtu.be":
+        candidate = parsed.path.strip("/").split("/", 1)[0]
+    elif parsed.path.rstrip("/") == "/watch":
+        candidate = urllib.parse.parse_qs(parsed.query).get("v", [""])[0]
+    else:
+        match = re.match(r"^/(?:shorts|live|embed)/([^/?#]+)", parsed.path)
+        candidate = match.group(1) if match else ""
+    return candidate if re.fullmatch(r"[A-Za-z0-9_-]{6,}", candidate) else None
+
+
 def fetch_youtube_title(url: str) -> str:
     endpoint = "https://www.youtube.com/oembed?" + urllib.parse.urlencode(
         {"url": url, "format": "json"}

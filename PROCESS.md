@@ -29,25 +29,18 @@ Scheduled Codex jobs use `scripts/automation_state.py` to keep a local lifecycle
 
 ## Normal process command
 
+Use a separate Codex chat per video and launch it with `gpt-6.2-sol`
+and `high` reasoning. Status or coordination may discover more than one video.
+
 When the user says:
 
 ```text
 process <youtube-url> as "<subject>" from <dd.mm.yyyy>
 ```
 
-For เทอม 1/2569, process only these `รายวิชาในเทอม 1/2569` by default:
-
-```text
-POL3128
-POL1101
-POL2129
-POL2107
-POL3179
-POL2100
-POL2102
-```
-
-If the requested subject is not in this list, ask the user to confirm whether the subject is correct before continuing.
+Use the course list and source for the applicable term in AGENTS.md. The active
+term 2/2569 uses [the 2/2569 archive](https://sites.google.com/rumail.ru.ac.th/2-2569).
+For natural-language freshness questions and catch-up commands, follow PROJECT_UPDATES.md.
 
 Process the video end to end using the same repo scripts and prompts:
 
@@ -68,7 +61,8 @@ Finally update:
 - `readme-<SUBJECT>.md` with course logistics only.
 - `hint-<SUBJECT>.md` with exam hints only.
 - `processing-notes.txt` with tools, blockers, assumptions, and quality checks.
-- `data/site-index.json` by running `python scripts\build_site_index.py`.
+- `exam-and-events-2-2569.md` with confirmed exam, coursework, and schedule facts from the new lecture. For an archived term, update its exam and events file.
+- The site index and project memory for the applicable term using the verification commands below.
 
 ## Rules that must stay identical
 
@@ -87,10 +81,13 @@ Finally update:
 Run:
 
 ```powershell
-python scripts\check_environment.py
-python scripts\build_site_index.py
+python scripts/check_environment.py
+python scripts/build_site_index.py --semester 2-2569
+python scripts/project_memory.py --semester 2-2569 build
 git status --short
 ```
+
+Use `--semester 1-2569` for a lecture from the archived term.
 
 Then check that the processed task folder contains:
 

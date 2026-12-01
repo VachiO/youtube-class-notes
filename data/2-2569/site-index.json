@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-01T04:32:23+00:00",
+  "totalLectures": 1,
+  "subjects": [
+    {
+      "code": "POL2200",
+      "title": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
+      "order": 1,
+      "noExam": false,
+      "lectureCount": 1,
+      "dates": [
+        "2026-11-23"
+      ],
+      "readmePath": "readme-POL2200.md",
+      "hintPath": "hint-POL2200.md"
+    },
+    {
+      "code": "POL2110",
+      "title": "POL2110",
+      "order": 2,
+      "noExam": false,
+      "lectureCount": 0,
+      "dates": [],
+      "readmePath": "readme-POL2110.md",
+      "hintPath": "hint-POL2110.md"
+    },
+    {
+      "code": "POL2106",
+      "title": "POL2106",
+      "order": 3,
+      "noExam": false,
+      "lectureCount": 0,
+      "dates": [],
+      "readmePath": "readme-POL2106.md",
+      "hintPath": "hint-POL2106.md"
+    },
+    {
+      "code": "POL2128",
+      "title": "POL2128",
+      "order": 4,
+      "noExam": false,
+      "lectureCount": 0,
+      "dates": [],
+      "readmePath": "readme-POL2128.md",
+      "hintPath": "hint-POL2128.md"
+    },
+    {
+      "code": "POL2300",
+      "title": "POL2300",
+      "order": 5,
+      "noExam": false,
+      "lectureCount": 0,
+      "dates": [],
+      "readmePath": "readme-POL2300.md",
+      "hintPath": "hint-POL2300.md"
+    },
+    {
+      "code": "POL2104",
+      "title": "POL2104",
+      "order": 6,
+      "noExam": false,
+      "lectureCount": 0,
+      "dates": [],
+      "readmePath": "readme-POL2104.md",
+      "hintPath": "hint-POL2104.md"
+    },
+    {
+      "code": "POL2109",
+      "title": "POL2109",
+      "order": 7,
+      "noExam": false,
+      "lectureCount": 0,
+      "dates": [],
+      "readmePath": "readme-POL2109.md",
+      "hintPath": "hint-POL2109.md"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "POL2200-2026-11-23-video-01",
+      "subject": "POL2200",
+      "courseTitle": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
+      "noExam": false,
+      "date": "2026-11-23",
+      "dateLabelTh": "วันจันทร์ที่ 23 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2200/2026-11-23/video-01/lecture-summary.txt",
+      "sourcePath": "classes/POL2200/2026-11-23/video-01/source.txt",
+      "transcriptPath": "classes/POL2200/2026-11-23/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2200.md",
+      "hintPath": "hint-POL2200.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=y8AQaAWOkow",
+      "paragraphCount": 38,
+      "wordCount": 957,
+      "importantCount": 18,
+      "excerpt": "คาบเปิดเทอม 2/2569 เริ่มจากการเปลี่ยนรูปแบบของโครงการรัฐศาสตรบัณฑิตภาคพิเศษ หลังจากจัดการเรียนเฉพาะในกรุงเทพฯ มายี่สิบกว่าปี เทอมนี้ยังมีการเรียนสดแบบ face to face (พบหน้ากันในห้องเรียน) ที่กรุงเทพฯ และเปิดรับนักศึกษาที่..."
+    }
+  ]
+}

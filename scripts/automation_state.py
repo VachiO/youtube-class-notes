@@ -105,14 +105,17 @@ def completed_folder(item: dict[str, Any]) -> Path | None:
 
 
 def index_contains(item: dict[str, Any]) -> bool:
-    path = PROJECT_ROOT / "data" / "site-index.json"
-    if not path.exists():
-        return False
-    try:
-        entries = json.loads(path.read_text(encoding="utf-8")).get("lectures", [])
-    except json.JSONDecodeError:
-        return False
-    return any(video_id(entry.get("sourceUrl", "")) == item["videoId"] for entry in entries if entry.get("sourceUrl"))
+    data_dir = PROJECT_ROOT / "data"
+    for path in (data_dir / "site-index.json", data_dir / "2-2569" / "site-index.json"):
+        if not path.is_file():
+            continue
+        try:
+            entries = json.loads(path.read_text(encoding="utf-8")).get("lectures", [])
+        except json.JSONDecodeError:
+            continue
+        if any(video_id(entry["sourceUrl"]) == item["videoId"] for entry in entries if entry.get("sourceUrl")):
+            return True
+    return False
 
 
 def command_upsert(args: argparse.Namespace) -> None:

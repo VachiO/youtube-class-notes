@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T04:32:24+00:00",
+  "semester": "2/2569",
+  "totals": {
+    "taskFolders": 1,
+    "complete": 1,
+    "needsAttention": 0
+  },
+  "courses": [
+    {
+      "code": "POL2104",
+      "title": "POL2104",
+      "personalExamStatus": "สอบ",
+      "taskCount": 0,
+      "completeCount": 0,
+      "latestClassDate": null,
+      "classDates": [],
+      "readmePath": "readme-POL2104.md",
+      "hintPath": "hint-POL2104.md"
+    },
+    {
+      "code": "POL2106",
+      "title": "POL2106",
+      "personalExamStatus": "สอบ",
+      "taskCount": 0,
+      "completeCount": 0,
+      "latestClassDate": null,
+      "classDates": [],
+      "readmePath": "readme-POL2106.md",
+      "hintPath": "hint-POL2106.md"
+    },
+    {
+      "code": "POL2109",
+      "title": "POL2109",
+      "personalExamStatus": "สอบ",
+      "taskCount": 0,
+      "completeCount": 0,
+      "latestClassDate": null,
+      "classDates": [],
+      "readmePath": "readme-POL2109.md",
+      "hintPath": "hint-POL2109.md"
+    },
+    {
+      "code": "POL2110",
+      "title": "POL2110",
+      "personalExamStatus": "สอบ",
+      "taskCount": 0,
+      "completeCount": 0,
+      "latestClassDate": null,
+      "classDates": [],
+      "readmePath": "readme-POL2110.md",
+      "hintPath": "hint-POL2110.md"
+    },
+    {
+      "code": "POL2128",
+      "title": "POL2128",
+      "personalExamStatus": "สอบ",
+      "taskCount": 0,
+      "completeCount": 0,
+      "latestClassDate": null,
+      "classDates": [],
+      "readmePath": "readme-POL2128.md",
+      "hintPath": "hint-POL2128.md"
+    },
+    {
+      "code": "POL2200",
+      "title": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
+      "personalExamStatus": "สอบ",
+      "taskCount": 1,
+      "completeCount": 1,
+      "latestClassDate": "2026-11-23",
+      "classDates": [
+        "2026-11-23"
+      ],
+      "readmePath": "readme-POL2200.md",
+      "hintPath": "hint-POL2200.md"
+    },
+    {
+      "code": "POL2300",
+      "title": "POL2300",
+      "personalExamStatus": "สอบ",
+      "taskCount": 0,
+      "completeCount": 0,
+      "latestClassDate": null,
+      "classDates": [],
+      "readmePath": "readme-POL2300.md",
+      "hintPath": "hint-POL2300.md"
+    }
+  ],
+  "status": {
+    "source": "exam-and-events-2-2569.md",
+    "updated": "1 ธันวาคม 2569",
+    "courses": [
+      {
+        "code": "POL2200",
+        "personalExamStatus": "ต้องสอบ",
+        "exam": "ปลายภาค 100 คะแนน อัตนัย 2 ข้อ ข้อละ 50 คะแนน อาจารย์คาดว่ามีนาคม 2570 ตารางน่าจะออกใกล้กุมภาพันธ์ วันและเวลาอยู่ระหว่างรอประกาศโครงการ",
+        "coursework": "ไม่มีควิซ รายงาน หรือคะแนนเก็บระหว่างเทอม",
+        "notes": "คำบรรยายตลอดภาค เอกสารครบทั้ง 5 บท ข่าวความสัมพันธ์ระหว่างประเทศตั้งแต่พฤศจิกายน 2569 ถึงสอบ และคาดหวังคำตอบอย่างน้อยข้อละ 2 หน้าเต็ม"
+      }
+    ],
+    "agenda": [
+      {
+        "when": "วันจันทร์ที่ 7 ธันวาคม 2569",
+        "courses": "POL2200",
+        "action": "งดเรียนตามที่อาจารย์แจ้ง เนื่องจากเป็นวันหยุดราชการชดเชย"
+      },
+      {
+        "when": "ภายในเดือนธันวาคม 2569 (คาดการณ์)",
+        "courses": "POL2200",
+        "action": "นักศึกษาเชียงใหม่ นครศรีธรรมราช และสงขลาติดตามเอกสารกับสาขาหรือโครงการหลังยอดผู้เรียนแน่นอน ส่วนกลางรับจากโครงการได้"
+      },
+      {
+        "when": "ใกล้เดือนกุมภาพันธ์ 2570 (คาดการณ์)",
+        "courses": "POL2200",
+        "action": "ตรวจประกาศตารางสอบปลายภาคจากโครงการ"
+      },
+      {
+        "when": "มีนาคม 2570 (คาดการณ์)",
+        "courses": "POL2200",
+        "action": "เตรียมเข้าสอบปลายภาคตามวัน เวลา และสถานที่ที่โครงการประกาศ"
+      }
+    ],
+    "schedule": []
+  },
+  "issues": [],
+  "duplicates": {
+    "reprocessed": [],
+    "conflicts": [],
+    "identicalTranscripts": []
+  }
+}

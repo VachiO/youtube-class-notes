@@ -1234,3 +1234,166 @@ mark {
     break-inside: avoid;
   }
 }
+
+.previous-semester {
+  border-color: var(--ink);
+  font-weight: 650;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.previous-semester:hover,
+.previous-semester:focus-visible {
+  background: var(--ink);
+  color: var(--canvas);
+}
+
+.semester-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: end;
+  gap: 28px;
+  padding: clamp(36px, 6vw, 76px) 0 32px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.semester-heading h1 {
+  font-family: inherit;
+  font-size: clamp(2.15rem, 5.4vw, 4.3rem);
+  line-height: 1.2;
+  font-weight: 720;
+  margin-bottom: 16px;
+}
+
+.semester-heading h1 span {
+  display: inline-block;
+  color: var(--primary-active);
+}
+
+.semester-program {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.semester-metrics {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  gap: 12px 26px;
+  margin: 0;
+}
+
+.semester-metrics div:last-child {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  align-items: baseline;
+  border-top: 1px solid var(--hairline);
+  padding-top: 10px;
+}
+
+.semester-metrics dt {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.semester-metrics dd {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+.semester-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+  gap: 36px;
+  padding: 30px 0;
+}
+
+.semester-layout h2 {
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.semester-layout .controls {
+  margin-top: 0;
+}
+
+.semester-layout .catalog {
+  margin: 0;
+  padding-bottom: 0;
+}
+
+.semester-layout .lecture-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+
+.semester-layout aside {
+  border-left: 1px solid var(--hairline);
+  padding-left: 24px;
+}
+
+.semester-courses {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.semester-courses li {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.semester-courses a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 4px;
+  text-decoration: none;
+  transition: background-color 140ms ease;
+}
+
+.semester-courses a:hover,
+.semester-courses a:focus-visible {
+  background: var(--surface-soft);
+}
+
+.semester-courses a strong {
+  color: var(--ink);
+}
+
+.semester-courses small {
+  display: block;
+  color: var(--muted);
+}
+
+.exam-label {
+  color: var(--primary-active);
+  flex-shrink: 0;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.semester-page .processing-status {
+  margin: 0 0 42px;
+}
+
+@media (max-width: 800px) {
+  .semester-heading,
+  .semester-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .semester-layout aside {
+    border-left: 0;
+    border-top: 1px solid var(--hairline);
+    padding: 20px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .previous-semester,
+  .semester-courses a {
+    transition: none;
+  }
+}

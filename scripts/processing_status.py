@@ -8,6 +8,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import sys
 import urllib.parse
 import urllib.request
 import uuid
@@ -21,6 +22,12 @@ ARCHIVE = 'https://sites.google.com/rumail.ru.ac.th/1-2569'
 SITE = 'https://vachio.github.io/youtube-class-notes/'
 ALLOWED = {'POL3128', 'POL1101', 'POL2129', 'POL2107', 'POL3179', 'POL2100', 'POL2102'}
 THAI = dt.timezone(dt.timedelta(hours=7))
+LEGACY_TERM = '1-2569'
+NEW_TERM = '2-2569'
+
+
+def site_data_dir(semester):
+    return 'data/' if semester == LEGACY_TERM else f'data/{semester}/'
 
 
 def now():
@@ -35,8 +42,9 @@ def fetch(url):
 
 
 class DateLinks(HTMLParser):
-    def __init__(self):
+    def __init__(self, archive=ARCHIVE):
         super().__init__()
+        self.archive = archive
         self.links = {}
         self.href = None
         self.text = ''
@@ -53,15 +61,23 @@ class DateLinks(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'a' and self.href:
             label = self.text.strip()
-            url = urllib.parse.urljoin(ARCHIVE, self.href)
-            if re.fullmatch(r'\d{1,2}/\d{1,2}/69', label) and url.startswith(ARCHIVE + '/'):
+            url = urllib.parse.urljoin(self.archive + '/', self.href)
+            if (re.fullmatch(r'\d{1,2}/\d{1,2}/\d{2}(?:\d{2})?', label)
+                    and title_class_date(label) and url.startswith(self.archive + '/')):
                 self.links[url] = label
             self.href = None
 
 
-def snapshot():
-    links = DateLinks()
-    links.feed(fetch(ARCHIVE))
+def snapshot(semester=LEGACY_TERM):
+    data_dir = site_data_dir(semester)
+    archive = ARCHIVE if semester == LEGACY_TERM else ARCHIVE.rsplit('/', 1)[0] + '/' + semester
+    allowed = ALLOWED if semester == LEGACY_TERM else set(
+        json.loads((ROOT / data_dir / 'course-meta.json').read_text(encoding='utf-8'))
+    )
+    if not allowed:
+        raise ValueError('No courses configured for this semester')
+    links = DateLinks(archive)
+    links.feed(fetch(archive))
     if not links.links:
         raise ValueError('No archive date pages found')
 
@@ -85,7 +101,7 @@ def snapshot():
         title = fetch_youtube_title(url)
         match = re.search(r'\bPOL\s*(\d{4})\b', title, re.I)
         subject = 'POL' + match[1] if match else None
-        if subject not in ALLOWED:
+        if subject not in allowed:
             return None
         date = title_class_date(title)
         matches = [(u, d) for u, d in locations[key] if title_class_date(d) == date]
@@ -97,7 +113,7 @@ def snapshot():
     # Unknown/private titles prevent a complete claim, including for unknown subjects.
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         videos = [item for item in pool.map(identify, sorted(locations)) if item]
-    index = json.loads(fetch(SITE + 'data/site-index.json'))
+    index = json.loads(fetch(SITE + data_dir + 'site-index.json'))
     published = {video_id(x['sourceUrl']): x for x in index['lectures'] if x.get('sourceUrl')}
 
     def available(item):
@@ -114,20 +130,21 @@ def snapshot():
     remaining = sorted([v for v, done in zip(videos, ready) if not done],
                        key=lambda v: (v['classDate'], v['subject'], v['videoId']))
     return dict(checkedAt=now(), datePages=len(pages), embeddedVideos=len(locations),
-                allowedVideos=len(videos), remaining=remaining, sourceUrl=ARCHIVE)
+                allowedVideos=len(videos), remaining=remaining, sourceUrl=archive)
 
 
-def load():
-    if PATH.exists():
-        return json.loads(PATH.read_text(encoding='utf-8'))
+def load(path):
+    if path.exists():
+        return json.loads(path.read_text(encoding='utf-8'))
     return dict(version=1, trackingStartedAt=now(), attempts=[], scan=None)
 
 
-def save(data):
+def save(data, path):
     data['updatedAt'] = now()
-    temporary = PATH.with_suffix('.tmp')
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix('.tmp')
     temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    temporary.replace(PATH)
+    temporary.replace(path)
 
 
 def start(data, key):
@@ -147,7 +164,7 @@ def start(data, key):
     return attempt
 
 
-def finish(data, attempt_id, status):
+def finish(data, attempt_id, status, semester=LEGACY_TERM):
     attempt = next((a for a in data['attempts'] if a['id'] == attempt_id), None)
     if not attempt:
         raise ValueError('Unknown attempt ID')
@@ -156,11 +173,11 @@ def finish(data, attempt_id, status):
             return attempt  # Repeating finalization must not add another attempt.
         raise ValueError('Attempt already finalized')
     if status == 'succeeded':
-        scan = snapshot()
+        scan = snapshot(semester)
         if any(v['videoId'] == attempt['videoId'] for v in scan['remaining']):
             raise ValueError('Summary is not published yet; keep attempt running')
         # A removed source is not evidence that processing succeeded.
-        index = json.loads(fetch(SITE + 'data/site-index.json'))
+        index = json.loads(fetch(SITE + site_data_dir(semester) + 'site-index.json'))
         entry = next((v for v in index['lectures'] if video_id(v['sourceUrl']) == attempt['videoId']), None)
         if not entry or not fetch(SITE + urllib.parse.quote(entry['summaryPath'])).strip():
             raise ValueError('Published output not found')
@@ -178,21 +195,29 @@ def counts(data, day):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, 'reconfigure'):
+            stream.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['scan', 'start', 'finish', 'show'])
+    parser.add_argument('command', choices=['check', 'scan', 'start', 'finish', 'show'])
+    parser.add_argument('--semester', choices=[LEGACY_TERM, NEW_TERM], default=LEGACY_TERM)
     parser.add_argument('--video')
     parser.add_argument('--attempt')
     parser.add_argument('--status', choices=['succeeded', 'failed'])
     args = parser.parse_args()
-    data = load()
+    path = PATH if args.semester == LEGACY_TERM else ROOT / site_data_dir(args.semester) / PATH.name
     try:
+        if args.command == 'check':
+            print(json.dumps(snapshot(args.semester), ensure_ascii=False, indent=2))
+            return
+        data = load(path)
         if args.command == 'scan':
             try:
-                data['scan'] = snapshot()
+                data['scan'] = snapshot(args.semester)
                 data['scanError'] = None
             except Exception:
                 data['scanError'] = dict(at=now(), message='ตรวจแหล่งวิดีโอไม่ครบ กรุณาดูผลตรวจครั้งล่าสุด')
-                save(data)
+                save(data, path)
                 raise
         elif args.command == 'start':
             if not args.video:
@@ -201,9 +226,9 @@ def main():
         elif args.command == 'finish':
             if not args.attempt or not args.status:
                 parser.error('finish requires --attempt and --status')
-            finish(data, args.attempt, args.status)
+            finish(data, args.attempt, args.status, args.semester)
         if args.command != 'show':
-            save(data)
+            save(data, path)
         print(json.dumps(dict(scan=data['scan'], scanError=data.get('scanError'),
                               today=counts(data, dt.datetime.now(THAI).date().isoformat())), ensure_ascii=False, indent=2))
     except Exception as exc:

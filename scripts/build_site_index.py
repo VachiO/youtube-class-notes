@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import json
 import re
@@ -15,6 +16,7 @@ CLASSES_DIR = PROJECT_ROOT / "classes"
 DATA_DIR = PROJECT_ROOT / "data"
 COURSE_META_PATH = DATA_DIR / "course-meta.json"
 SITE_INDEX_PATH = DATA_DIR / "site-index.json"
+NEW_TERM_DATA = DATA_DIR / "2-2569"
 
 DEFAULT_META: dict[str, dict[str, Any]] = {
     "POL1101": {
@@ -159,7 +161,9 @@ def collect_lectures(meta: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
 
     for subject_dir in sorted(path for path in CLASSES_DIR.iterdir() if path.is_dir()):
         subject = subject_dir.name
-        subject_meta = meta.get(subject, {"title": subject, "order": 9999})
+        if subject not in meta:
+            continue
+        subject_meta = meta[subject]
 
         for date_dir in sorted(path for path in subject_dir.iterdir() if path.is_dir()):
             try:
@@ -208,9 +212,12 @@ def collect_lectures(meta: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(lectures, key=lambda item: (item["date"], item["subject"], item["video"]), reverse=True)
 
 
-def build_subjects(lectures: list[dict[str, Any]], meta: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+def build_subjects(
+    lectures: list[dict[str, Any]], meta: dict[str, dict[str, Any]], include_empty: bool = False
+) -> list[dict[str, Any]]:
     subjects: list[dict[str, Any]] = []
-    for subject in sorted({lecture["subject"] for lecture in lectures}):
+    codes = meta.keys() if include_empty else {lecture["subject"] for lecture in lectures}
+    for subject in sorted(codes):
         subject_lectures = [lecture for lecture in lectures if lecture["subject"] == subject]
         subject_meta = meta.get(subject, {"title": subject, "order": 9999})
         subjects.append(
@@ -229,17 +236,29 @@ def build_subjects(lectures: list[dict[str, Any]], meta: dict[str, dict[str, Any
 
 
 def main() -> None:
-    subjects = {path.name for path in CLASSES_DIR.iterdir() if path.is_dir()} if CLASSES_DIR.exists() else set()
-    meta = ensure_course_meta(subjects)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--semester", choices=("1-2569", "2-2569"), default="1-2569")
+    args = parser.parse_args()
+    new_term = args.semester == "2-2569"
+    new_meta = read_json(NEW_TERM_DATA / "course-meta.json")
+    if new_term:
+        if not new_meta:
+            parser.error("No course metadata for semester 2-2569")
+        meta = new_meta
+        output = NEW_TERM_DATA / "site-index.json"
+    else:
+        subjects = {path.name for path in CLASSES_DIR.iterdir() if path.is_dir()} if CLASSES_DIR.exists() else set()
+        meta = ensure_course_meta(subjects - new_meta.keys())
+        output = SITE_INDEX_PATH
     lectures = collect_lectures(meta)
     site_index = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "totalLectures": len(lectures),
-        "subjects": build_subjects(lectures, meta),
+        "subjects": build_subjects(lectures, meta, include_empty=new_term),
         "lectures": lectures,
     }
-    write_json(SITE_INDEX_PATH, site_index)
-    print(f"Wrote {rel(SITE_INDEX_PATH)} with {len(lectures)} lectures")
+    write_json(output, site_index)
+    print(f"Wrote {rel(output)} with {len(lectures)} lectures")
 
 
 if __name__ == "__main__":

@@ -4,11 +4,13 @@ Effective 30 September 2026, first processing run at 16:00 Asia/Bangkok.
 Run hourly at 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00 and 23:00
 Thai time. Each run is a separate chat and may process at most ONE video.
 This allows up to eight videos per day without violating the one-video-per-chat rule.
-Use gpt-5.6-sol with high reasoning. The local machine and Codex must be running.
+Launch each processing session with `gpt-6.2-sol` and reasoning effort
+`high` only. If either setting differs, stop before processing any video.
+The local machine and Codex must be running.
 
 ## Source of truth and coverage
 
-Run `python scripts/processing_status.py scan` at the start of EVERY run.
+For active term 2/2569, run `python scripts/processing_status.py scan --semester 2-2569` at the start of every run.
 This reads the live archive navigation, every linked date page, and YouTube titles
 for every distinct embedded video. Only the seven allowed courses count. Match
 the class date in the title to the archive page, then compare against the LIVE
@@ -18,7 +20,7 @@ or lifecycle state. A failed page/title request invalidates the fresh check:
 retain the last complete snapshot, publish the scan error, and report the blocker.
 Never replace an incomplete scan with a zero backlog or guess course identities.
 
-`data/processing-status.json` is the public complete-scan snapshot and attempt
+`data/2-2569/processing-status.json` is the public complete-scan snapshot and attempt
 journal. Preserve its existing attempts; never overwrite it from a stale checkout.
 Before editing, fetch origin/main and reconcile this file with the newest pushed
 version. If both have new attempts, merge by immutable attempt ID, keeping final
@@ -46,23 +48,23 @@ outcomes over running entries; stop on conflicting final outcomes.
 5. Upsert the selected video through scripts/automation_state.py with the exact
    live-validated identity and acquire its per-video lock. Immediately BEFORE
    transcript retrieval or lecture processing, run:
-   `python scripts/processing_status.py start --video VIDEO_ID`
-   Save the returned attempt ID. Publish data/processing-status.json in a scoped
+   `python scripts/processing_status.py start --semester 2-2569 --video VIDEO_ID`
+   Save the returned attempt ID. Publish data/2-2569/processing-status.json in a scoped
    commit and push so an interruption still leaves the attempt visible.
    If that push fails, finalize failed locally and stop; retain it for publication
    recovery on the next run. Do not start another clip in this chat.
 6. Process this one video end-to-end, preserving detail and auditing completeness.
-   Update course notes, exam/events, site index and project memory as AGENTS.md
-   requires. Commit/push only this task's changes, preserving unrelated dirty work.
+   Update course notes and `exam-and-events-2-2569.md`, then build the active
+   site index and project memory with the term-specific commands in PROCESS.md. Commit/push only this task's changes, preserving unrelated dirty work.
    Use a temporary Git index based on origin/main if the dirty local branch is
    behind; never force-push, reset, discard, or include unrelated user edits.
 7. After verification and publication of the lecture, run:
-   `python scripts/processing_status.py finish --attempt ATTEMPT_ID --status succeeded`
+   `python scripts/processing_status.py finish --semester 2-2569 --attempt ATTEMPT_ID --status succeeded`
    This rechecks the live archive and published output. If publication is delayed,
    retain running and report the delay; retry finalization without processing again.
    On actual processing failure/blocked captions, run the same finish command with
    `--status failed`, update lifecycle status and processing notes with the reason.
-8. Release the lock in final cleanup. Publish data/processing-status.json after
+8. Release the lock in final cleanup. Publish data/2-2569/processing-status.json after
    success, failure, scan failure, and no-work runs. Verify the LIVE status JSON
    and report any deployment delay. Persist the attempt even on unexpected errors.
 

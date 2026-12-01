@@ -1,0 +1,49 @@
+URL: https://www.youtube.com/watch?v=y8AQaAWOkow
+Video title: POL2200  วันที่ 23/11/69
+Subject: POL2200
+Class date: 2026-11-23
+Task folder: classes/POL2200/2026-11-23/video-01
+Created at: 2026-12-01T11:19:35
+Status: task folder created
+Video id: y8AQaAWOkow
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (y8AQaAWOkow.th.vtt)
+Raw transcript characters: 721919
+Original transcript characters: 63132
+
+ขอบเขตงาน: คาบเปิด POL2200 ความสัมพันธ์ระหว่างประเทศเบื้องต้น ภาค 2/2569 วันที่ 23 พฤศจิกายน 2569 หนึ่งคลิป ผู้เรียนยืนยันว่าต้องสอบ
+หน้าคลังของโครงการ: https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/231169
+ตรวจหน้าโครงการด้วย HTTP 200 และพบกรอบ YouTube ฝังวิดีโอ y8AQaAWOkow ตรงกับชื่อและวันที่จาก init_task.py ชื่อวิชาใช้ตามหลักสูตรของมหาวิทยาลัย และชื่ออาจารย์สาธินใช้การสะกดจากเอกสารมหาวิทยาลัย
+ชื่อวิชา: https://www.ru.ac.th/th/Center_study_plan/20/1742269475_09_68.pdf#page=13
+การสะกดชื่อผู้สอน: https://www.edtechjournal.ru.ac.th/journals/1505368648_add%20files-resize.pdf#page=2
+
+การประมวลผล
+- check_environment.py ผ่านบน Python 3.12.7 พร้อม Git, youtube-transcript-api 1.2.4 และ yt-dlp 2026.6.9
+- init_task.py สร้าง video-01 เนื่องจากไม่มีโฟลเดอร์เดิม ณ เวลาเริ่มงาน get_youtube_transcript.py ส่งคืนผลสำเร็จและบันทึก VTT ภาษาไทย แม้ yt-dlp ได้ HTTP 429 เมื่อพยายามดึงแทร็กภาษาอังกฤษหลังจากบันทึกแทร็กภาษาไทยแล้ว VTT มี 3,417 cue ตั้งแต่ 00:00:00.560 ถึง 01:28:15.080
+- split_text.py แบ่งข้อความก่อนแก้เป็น original-chunk-001 ถึง 008 โดยใช้เพดาน 9,000 อักขระต่อส่วน แก้ข้อความตาม prompts/revise-transcript.md และรวม revised-chunk-001 ถึง 008 ตามลำดับ คงถ้อยคำในลักษณะการบรรยาย ตัวอย่าง คำถาม และมุกที่มีบริบท เก็บ VTT และข้อความก่อนแก้ไว้สำหรับตรวจย้อน
+- เขียน summary-chunk-001 ถึง 008 จากข้อความที่แก้แล้วตาม prompts/summarize-lecture.md รวมเป็น lecture-summary.txt ภาษาไทยธรรมชาติ ทำเครื่องหมายหัวข้อสอบ เอกสาร และวันงดเรียน วัดขนาดด้วยจำนวนอักขระ และประเมินความยาวตามการอ่านภาษาไทยโดยไม่มีการตัดคำหรือใส่ช่องว่างเทียม
+
+ตรวจความครบถ้วนตาม prompts/audit-summary-completeness.md
+- ส่วน 001–002 ตรวจตามลำดับเรื่องการขยายพื้นที่เรียนและเงื่อนไขเข้าเรียน คะแนนและวิธีตอบ เอกสารและการติดต่อ การเตรียมตัวด้วย AI นัดงดเรียน จากนั้นเป็นรัฐ ประชากร ชายแดนบกและทะเล รัฐบาล อำนาจอธิปไตย และตัวอย่างไทย–อินเดีย
+- ส่วน 003–004 ตรวจเวสต์ฟาเลีย สงครามสามสิบปี ตัวอย่างเมือง เรื่องการแต่งตั้งขุนนาง เรื่องสามทหารเสือและคำบอกเล่าการขึ้นตำแหน่งตำรวจ จากนั้นเทียบสนธิสัญญากับข้อตกลงหยุดยิง เช็กมุกเรื่องสถานที่ลงนาม และเก็บเหตุผลเรื่องภาษีรถ ยา ปศุสัตว์ และนมออสเตรเลีย
+- ส่วน 005–006 ตรวจองค์การระหว่างประเทศและหน้าที่เจรจา เรื่องแปลศัพท์กับสถานทูตเกาหลีและคอนเสิร์ต องค์ประกอบผู้เข้าประชุมสุดยอด วาระประธานอาเซียน การประชุมซ้อน งานทุกกระทรวง เอเปคและคำว่าเขตเศรษฐกิจ การพบมหาอำนาจ และ Brexit พร้อมตัวอย่างค่าเรียน
+- ส่วน 007–008 ตรวจเรื่องแบรนด์และบรรษัทข้ามชาติ สปอนเซอร์กีฬา การแจกเครื่องดื่มและประสบการณ์เตรียมสอบ ตัวอย่าง CP มุมมองเกี่ยวกับกลุ่มก่อการร้าย เกรตา อองซานซูจี การดึงดูดการลงทุน และคำย้ำเรื่องข้อเขียนกับนัดคาบถัดไป
+- หลังตรวจรอบแรก เก็บรายละเอียดเพิ่มเติมเรื่องมุมมองของอาจารย์ต่อจำนวนสมาชิกเอเปค ตัวอย่างบราซิลในบริบทระยะทาง และปรับคำอธิบายจุดที่ประโยคเรื่องราคาปศุสัตว์ขัดกัน ตรวจซ้ำลำดับหัวข้อและคำประกาศกับข้อความที่แก้แล้วทั้ง 8 ส่วน
+
+ข้อคลุมเครือและขอบเขตการยืนยัน
+- ใช้คำบรรยายอัตโนมัติภาษาไทยเป็นหลัก ไม่มีการเทียบเสียงทีละบรรทัด คำต้นคาบหลังกล่าวถึงกรุงเทพฯ มีเศษเสียงอ่านไม่ชัด และคำตอบเรื่องราคาไก่หมูมีทั้ง “ไม่ต่ำ” และ “ไม่แพงกว่า” ในช่วงเดียวกัน จึงยึดเฉพาะเหตุผลเรื่องต้นทุนกับการแข่งขันในสรุป
+- การเรียกชื่อวงในตัวอย่างคอนเสิร์ตมีการถามตอบสลับกัน เก็บบิ๊กแบง/ดรากอนในฐานะชื่อที่เอ่ยถึง เวลาเดินทาง ตัวเลขค่าแรง อันดับเศรษฐกิจ ยอดขาย และเหตุการณ์ข่าวร่วมสมัยเป็นตัวอย่างหรือคำบอกเล่าตามชั้นเรียน รวมถึงตัวอย่างรายชื่อผู้นำอาเซียน การเรียกสมาชิกเอเปค และผลสำรวจ Brexit
+- การสอบ 100 คะแนน อัตนัยสองข้อ และไม่มีควิซหรือรายงานเป็นประกาศของวิชานี้ เดือนสอบ ช่วงออกตาราง และเวลาส่งเอกสารภูมิภาคเป็นคาดการณ์ของผู้สอน คาบนี้ยังไม่ได้แจ้งวัน เวลา สถานที่ และเงื่อนไขเปิดเอกสารในห้องสอบ เวลา 17.00 น. ผูกกับคาบเปิด ไม่ได้ใช้ยืนยันเวลาเรียนทั้งภาค
+- ขอบเขตงานในแชตนี้จบที่ไฟล์คาบเรียนและ Markdown สามไฟล์ที่ราก worktree การรวมเว็บ ดัชนี project memory และการ commit/push อยู่ที่งานประสานหลัก
+
+Status: transcript, lecture notes, course documents, and completeness audit prepared.
