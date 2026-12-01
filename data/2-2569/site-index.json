@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:05:13+00:00",
+  "generatedAt": "2026-12-01T06:18:02+00:00",
   "totalLectures": 3,
   "subjects": [
     {
@@ -92,6 +92,7 @@
       "videoNumber": 1,
       "version": 1,
       "summaryPath": "classes/POL2128/2026-11-24/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2128/2026-11-24/class-outline.md",
       "sourcePath": "classes/POL2128/2026-11-24/video-01/source.txt",
       "transcriptPath": "classes/POL2128/2026-11-24/video-01/transcript-revised.txt",
       "readmePath": "readme-POL2128.md",
@@ -114,6 +115,7 @@
       "videoNumber": 1,
       "version": 1,
       "summaryPath": "classes/POL2200/2026-11-23/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2200/2026-11-23/class-outline.md",
       "sourcePath": "classes/POL2200/2026-11-23/video-01/source.txt",
       "transcriptPath": "classes/POL2200/2026-11-23/video-01/transcript-revised.txt",
       "readmePath": "readme-POL2200.md",
@@ -136,6 +138,7 @@
       "videoNumber": 1,
       "version": 1,
       "summaryPath": "classes/POL2110/2026-11-23/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2110/2026-11-23/class-outline.md",
       "sourcePath": "classes/POL2110/2026-11-23/video-01/source.txt",
       "transcriptPath": "classes/POL2110/2026-11-23/video-01/transcript-revised.txt",
       "readmePath": "readme-POL2110.md",

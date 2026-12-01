@@ -56,6 +56,12 @@ Then summarize from `transcript-revised.txt` with `prompts/summarize-lecture.md`
 
 Audit the combined `lecture-summary.txt` against `transcript-revised.txt` using `prompts/audit-summary-completeness.md`. Merge all recovered details into their appropriate positions and repeat the audit until no substantial omissions remain. Give special attention to side knowledge, stories, personal experiences, and meaningful teacher digressions; these are valuable class content and must not be discarded merely because they are outside the main topic.
 
+After auditing the detailed summary, use `prompts/class-outline.md` to create
+`classes/<SUBJECT>/<YYYY-MM-DD>/class-outline.md` from the material in this class.
+Keep one file per course and date. If another recording belongs to the same
+class, merge the new material into that outline in teaching order. Preserve
+student-supplied text in the outline.
+
 Finally update:
 
 - `readme-<SUBJECT>.md` with course logistics only.
@@ -98,3 +104,7 @@ Then check that the processed task folder contains:
 - `lecture-summary.txt`
 - `processing-notes.txt`
 - `chunks/`
+
+Check that the class-date folder contains a nonempty `class-outline.md`, and that
+the applicable site index lists it as `outlinePath` on the lecture entry. After
+publication, open the class and verify that **สรุปแบบหัวข้อ** shows the outline.

@@ -54,6 +54,9 @@ outcomes over running entries; stop on conflicting final outcomes.
    If that push fails, finalize failed locally and stop; retain it for publication
    recovery on the next run. Do not start another clip in this chat.
 6. Process this one video end-to-end, preserving detail and auditing completeness.
+   Follow `prompts/class-outline.md` for the required course-date outline before
+   rebuilding the site index. After publication, verify that the lecture entry's
+   `outlinePath` and its nonempty file are live alongside the detailed summary.
    Update course notes and `exam-and-events-2-2569.md`, then build the active
    site index and project memory with the term-specific commands in PROCESS.md. Commit/push only this task's changes, preserving unrelated dirty work.
    Use a temporary Git index based on origin/main if the dirty local branch is

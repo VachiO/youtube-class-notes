@@ -120,6 +120,18 @@ chunks/summary-chunk-001.txt
 18. Update `processing-notes.txt` with what was done, what tools worked, and any problems.
 19. Run the applicable term's `scripts/build_site_index.py` command so the new processed video appears on the static page.
 
+## Class Outline
+
+After auditing the detailed summary, follow [the class outline prompt](prompts/class-outline.md)
+and create or update the class's Thai outline at
+`classes/<SUBJECT>/<YYYY-MM-DD>/class-outline.md` before rebuilding the site
+index. This is required for every newly processed class. Keep one outline per
+course and class date. When a class spans several recordings, merge the material
+from the current recording into the date's outline in teaching order, retaining
+material supported by earlier parts. Preserve any student-written outline and
+merge any additions without rewriting their text. Verify the published class
+shows the **สรุปแบบหัวข้อ** view and that its outline file is nonempty.
+
 ## Transcript Revision Rules
 
 `transcript-revised.txt` is not a summary.

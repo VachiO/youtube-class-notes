@@ -183,6 +183,7 @@ def collect_lectures(meta: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
                 video_number, version = parse_video_name(video_dir.name)
                 source_values = read_source(video_dir / "source.txt")
                 date_value = date_dir.name
+                outline_path = date_dir / "class-outline.md"
 
                 lectures.append(
                     {
@@ -197,6 +198,7 @@ def collect_lectures(meta: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
                         "videoNumber": video_number,
                         "version": version,
                         "summaryPath": rel(summary_path),
+                        **({"outlinePath": rel(outline_path)} if outline_path.is_file() and outline_path.stat().st_size else {}),
                         "sourcePath": rel(video_dir / "source.txt"),
                         "transcriptPath": rel(video_dir / "transcript-revised.txt"),
                         "readmePath": f"readme-{subject}.md",

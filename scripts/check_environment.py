@@ -16,6 +16,7 @@ REQUIRED_FILES = [
     "prompts/revise-transcript.md",
     "prompts/summarize-lecture.md",
     "prompts/audit-summary-completeness.md",
+    "prompts/class-outline.md",
     "scripts/init_task.py",
     "scripts/get_youtube_transcript.py",
     "scripts/split_text.py",

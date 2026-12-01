@@ -8,7 +8,7 @@ const semesterParam = newSemester ? "&semester=2-2569" : "";
 const subjectCode = params.get("subject");
 const initialLectureId = params.get("lecture");
 const initialQuiz = params.get("quiz");
-const initialView = params.get("view") === "script" ? "script" : "summary";
+const initialView = params.get("view");
 
 const state = {
   index: null,
@@ -16,6 +16,7 @@ const state = {
   lectures: [],
   activeLectureId: "",
   activeView: "summary",
+  readerRequest: 0,
   paragraphs: [],
   rawText: "",
   summaryQuery: "",
@@ -96,7 +97,7 @@ async function init() {
 function bindEvents() {
   el.summarySearch.addEventListener("input", () => {
     state.summaryQuery = el.summarySearch.value.trim();
-    renderSummary();
+    if (!el.copySummary.disabled) renderSummary();
   });
 
   el.copySummary.addEventListener("click", copySummary);
@@ -218,6 +219,7 @@ function renderLectureList() {
       const isActive = lecture.id === state.activeLectureId;
       const isSummaryActive = isActive && state.activeView === "summary";
       const isScriptActive = isActive && state.activeView === "script";
+      const isOutlineActive = isActive && state.activeView === "outline";
       const classes = isActive ? "lecture-row is-active" : "lecture-row";
       return `
         <article class="${classes}" data-lecture-id="${escapeHtml(lecture.id)}">
@@ -229,6 +231,11 @@ function renderLectureList() {
             <button class="open-button" type="button" data-open-lecture="${escapeHtml(lecture.id)}">
               ${isSummaryActive ? "กำลังอ่าน" : "อ่านคาบนี้"}
             </button>
+            ${lecture.outlinePath ? `
+              <button class="open-button${isOutlineActive ? "" : " is-secondary"}" type="button"
+                data-open-outline="${escapeHtml(lecture.id)}" aria-pressed="${isOutlineActive}">
+                สรุปแบบหัวข้อ
+              </button>` : ""}
             <button class="open-button is-secondary" type="button" data-open-script="${escapeHtml(lecture.id)}">
               ${isScriptActive ? "กำลังดู Full Script" : "Full Script"}
             </button>
@@ -246,6 +253,15 @@ function renderLectureList() {
     });
   });
 
+  el.lectureList.querySelectorAll("[data-open-outline]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const lecture = state.lectures.find((item) => item.id === button.dataset.openOutline);
+      if (!lecture) return;
+      openLecture(lecture, true, "outline");
+      el.lectureList.querySelector('[data-open-outline][aria-pressed="true"]')?.focus({ preventScroll: true });
+    });
+  });
+
   el.lectureList.querySelectorAll("[data-open-script]").forEach((button) => {
     button.addEventListener("click", () => {
       const lecture = state.lectures.find((item) => item.id === button.dataset.openScript);
@@ -254,20 +270,26 @@ function renderLectureList() {
   });
 }
 
-async function openLecture(lecture, scrollToReader, view = "summary") {
-  const isScript = view === "script";
+async function openLecture(lecture, scrollToReader, requestedView = "summary") {
+  const isScript = requestedView === "script";
+  const isOutline = requestedView === "outline" && Boolean(lecture.outlinePath);
+  const view = isScript ? "script" : isOutline ? "outline" : "summary";
+  const request = ++state.readerRequest;
+  const title = isScript ? "Full Script" : isOutline ? "สรุปแบบหัวข้อ" : "สรุป";
+  const contentPath = isScript ? lecture.transcriptPath : isOutline ? lecture.outlinePath : lecture.summaryPath;
   state.activeLectureId = lecture.id;
   state.activeView = view;
   state.paragraphs = [];
   state.rawText = "";
   state.summaryQuery = "";
   el.summarySearch.value = "";
-  el.summarySearch.placeholder = isScript ? "ค้นหาใน Full Script" : "ค้นหาในสรุปนี้";
+  el.summarySearch.placeholder = isOutline ? "ค้นหาในสรุปแบบหัวข้อ" : isScript ? "ค้นหาใน Full Script" : "ค้นหาในสรุปนี้";
   el.summarySearch.disabled = false;
   el.copySummary.disabled = true;
-  el.copySummary.textContent = isScript ? "คัดลอก Full Script" : "คัดลอกสรุป";
-  el.summaryContent.classList.remove("markdown-body", "quiz-notes");
-  el.readerMeta.textContent = `${lecture.subject} · ${lecture.video} · ${isScript ? "Full Script ฉบับเกลาคำ" : "สรุปคาบ"}`;
+  el.copySummary.textContent = "คัดลอก" + title;
+  el.summaryContent.classList.remove("markdown-body", "quiz-notes", "class-outline");
+  if (isOutline) el.summaryContent.classList.add("markdown-body", "class-outline");
+  el.readerMeta.textContent = `${lecture.subject} · ${lecture.video} · ${isScript ? "Full Script ฉบับเกลาคำ" : isOutline ? title : "สรุปคาบ"}`;
   el.readerTitle.textContent = lecture.dateLabelTh;
   el.readingCourseCode.textContent = lecture.subject;
   el.readingCourseTitle.textContent = lecture.courseTitle;
@@ -280,32 +302,33 @@ async function openLecture(lecture, scrollToReader, view = "summary") {
     el.readerVideoLink.removeAttribute("href");
     el.readerVideoLink.hidden = true;
   }
-  el.readerStatus.textContent = isScript ? "กำลังโหลด Full Script..." : "กำลังโหลดสรุป...";
+  el.readerStatus.textContent = "กำลังโหลด" + title + "...";
   el.summaryContent.innerHTML = "";
   renderLectureList();
-  const viewParam = isScript ? "&view=script" : "";
+  const viewParam = view === "summary" ? "" : "&view=" + view;
   const notesAnchor = !scrollToReader && ["#personalNotes", "#examPreparation"].includes(window.location.hash) ? window.location.hash : "";
   window.history.replaceState(null, "", `course.html?subject=${encodeURIComponent(lecture.subject)}${semesterParam}&lecture=${encodeURIComponent(lecture.id)}${viewParam}${notesAnchor}`);
 
   try {
-    const contentPath = isScript ? lecture.transcriptPath : lecture.summaryPath;
     const response = await fetch(contentPath);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const text = await response.text();
+    if (request !== state.readerRequest) return;
     state.rawText = text;
-    state.paragraphs = parseParagraphs(text);
+    if (!isOutline) state.paragraphs = parseParagraphs(text);
     el.copySummary.disabled = false;
     renderSummary();
     if (scrollToReader) document.querySelector("#reader").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (error) {
-    const contentPath = isScript ? lecture.transcriptPath : lecture.summaryPath;
-    el.readerStatus.textContent = isScript ? "โหลด Full Script ไม่สำเร็จ" : "โหลดสรุปไม่สำเร็จ";
+    if (request !== state.readerRequest) return;
+    el.readerStatus.textContent = "โหลด" + title + "ไม่สำเร็จ";
     el.summaryContent.innerHTML = `<p class="empty-state">ไม่พบไฟล์ ${escapeHtml(contentPath)}</p>`;
     console.error(error);
   }
 }
 
 async function openQuiz(scrollToReader) {
+  const request = ++state.readerRequest;
   state.activeLectureId = "";
   state.activeView = "quiz";
   state.paragraphs = [];
@@ -326,12 +349,14 @@ async function openQuiz(scrollToReader) {
   el.readerVideoLink.hidden = true;
   el.readerStatus.textContent = "กำลังโหลดสรุป Quiz 1...";
   el.summaryContent.innerHTML = "";
+  el.summaryContent.classList.remove("class-outline");
   el.summaryContent.classList.add("markdown-body", "quiz-notes");
   renderLectureList();
   window.history.replaceState(null, "", "course.html?subject=POL2129&quiz=1");
 
   try {
     const text = await fetchText("quiz-1-POL2129.md");
+    if (request !== state.readerRequest) return;
     if (!text) throw new Error("Quiz notes unavailable");
     state.rawText = text;
     el.summaryContent.innerHTML = markdownToHtml(text);
@@ -339,6 +364,7 @@ async function openQuiz(scrollToReader) {
     el.copySummary.disabled = false;
     if (scrollToReader) document.querySelector("#reader").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (error) {
+    if (request !== state.readerRequest) return;
     el.readerStatus.textContent = "โหลดสรุป Quiz 1 ไม่สำเร็จ";
     el.summaryContent.innerHTML = '<p class="empty-state">ไม่พบไฟล์ quiz-1-POL2129.md</p>';
     console.error(error);
@@ -358,6 +384,10 @@ function parseParagraphs(text) {
 }
 
 function renderSummary() {
+  if (state.activeView === "outline") {
+    renderOutline();
+    return;
+  }
   const query = state.summaryQuery.toLowerCase();
   const unit = state.activeView === "script" ? "ช่วงข้อความ" : "ย่อหน้า";
   const matches = query
@@ -374,6 +404,33 @@ function renderSummary() {
       return `<p class="${classes}" id="${paragraph.id}">${highlight(paragraph.text, state.summaryQuery)}</p>`;
     })
     .join("");
+}
+
+function renderOutline() {
+  const html = [];
+  const query = state.summaryQuery;
+  const pattern = query ? new RegExp("(" + escapeRegExp(query) + ")", "gi") : null;
+  let depth = 0;
+  let matches = 0;
+
+  for (const line of state.rawText.split(/\r?\n/)) {
+    const bullet = /^( *)- (.+)$/.exec(line);
+    if (!bullet) continue;
+    const [, indent, label] = bullet;
+    const nextDepth = Math.min(Math.floor(indent.length / 2) + 1, depth + 1);
+    while (depth > nextDepth) {
+      html.push("</li></ul>");
+      depth--;
+    }
+    html.push(nextDepth > depth ? "<ul>" : "</li>");
+    const parts = pattern ? label.split(pattern) : [label];
+    matches += Math.floor(parts.length / 2);
+    const text = parts.map((part, index) => index % 2 ? "<mark>" + escapeHtml(part) + "</mark>" : escapeHtml(part)).join("");
+    html.push("<li>" + text);
+    depth = nextDepth;
+  }
+  el.summaryContent.innerHTML = html.join("") + "</li></ul>".repeat(depth);
+  el.readerStatus.textContent = query ? "พบ " + matches.toLocaleString("th-TH") + " จุด" : "สรุปแบบหัวข้อ";
 }
 
 async function copySummary() {
