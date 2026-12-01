@@ -2,6 +2,51 @@
   "version": 1,
   "trackingStartedAt": "2026-12-01T04:30:55+00:00",
   "attempts": [],
-  "scan": null,
-  "updatedAt": "2026-12-01T04:30:55+00:00"
+  "scan": {
+    "checkedAt": "2026-12-01T04:33:53+00:00",
+    "datePages": 5,
+    "embeddedVideos": 18,
+    "allowedVideos": 5,
+    "remaining": [
+      {
+        "videoId": "0ckS5IUCWno",
+        "subject": "POL2110",
+        "classDate": "2026-11-23",
+        "title": "POL2110  วันที่  23/11/69",
+        "url": "https://www.youtube.com/watch?v=0ckS5IUCWno",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/231169",
+        "archiveDateRaw": "23/11/69"
+      },
+      {
+        "videoId": "6RYoTWzjdSY",
+        "subject": "POL2128",
+        "classDate": "2026-11-24",
+        "title": "POL2128  วันที่  24/11/69",
+        "url": "https://www.youtube.com/watch?v=6RYoTWzjdSY",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/241169",
+        "archiveDateRaw": "24/11/69"
+      },
+      {
+        "videoId": "F7OkJCLnu4c",
+        "subject": "POL2300",
+        "classDate": "2026-11-25",
+        "title": "POL2300  วันที่  25/11/69",
+        "url": "https://www.youtube.com/watch?v=F7OkJCLnu4c",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/251169",
+        "archiveDateRaw": "25/11/69"
+      },
+      {
+        "videoId": "rC0_nSM60UA",
+        "subject": "POL2109",
+        "classDate": "2026-11-26",
+        "title": "POL2109  วันที่ 26/11/69",
+        "url": "https://www.youtube.com/watch?v=rC0_nSM60UA",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/261169",
+        "archiveDateRaw": "26/11/69"
+      }
+    ],
+    "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
+  },
+  "updatedAt": "2026-12-01T04:33:53+00:00",
+  "scanError": null
 }
