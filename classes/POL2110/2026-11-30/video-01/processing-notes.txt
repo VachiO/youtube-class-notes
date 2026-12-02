@@ -1,0 +1,35 @@
+URL: https://www.youtube.com/watch?v=XmhDZN5GxAI
+Video title: POL  2110 วันที่ 30/11/69
+Subject: POL2110
+Class date: 2026-11-30
+Task folder: classes/POL2110/2026-11-30/video-01
+Created at: 2026-12-02T10:26:47
+Status: task folder created
+Video id: XmhDZN5GxAI
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (XmhDZN5GxAI.th.vtt)
+Raw transcript characters: 580886
+Original transcript characters: 49270
+
+Source verification: the live course archive page labeled 30/11/69 embeds XmhDZN5GxAI, and the YouTube title matches POL2110 and 2026-11-30.
+Semestral policy: 2-2569. Runtime: gpt-6.2-sol with high reasoning. One video in the chat.
+Environment: Python 3.12.7, yt-dlp 2026.6.9, youtube-transcript-api 1.2.4. Repository preflight passed.
+Date input: 30.11.2026, converted from the requested Buddhist year 2569 for the task initializer.
+The HTTP 429 affected the additional English subtitle request. The Thai VTT downloaded and was used for every transcript and note.
+Completed six original, revised, and summary chunks. Combined revised transcript: 49,526 characters. Combined notes: 22,352 characters of natural Thai prose, including punctuation and spacing.
+Audit: reviewed all six sections in order against the revised transcript, checking examples, digressions, the empire comparison, the questions about caste and diversity, and the closing course instructions and Q&A. Recovered substantive repeated caption lines from the raw VTT where the readable extractor deduplicated them globally. Unclear words are marked in the revision.
+Class schedule: the lecturer used relative weeks. 7 and 14 December 2569 are the next two Mondays after the recording, corresponding to the announced break and resumption. The series-viewing exercise had no stated submission date or score.
+Proper-name check: the lecturer credits Somkiat Wanthana. Thai spelling checked with Kasetsart University (https://research.ku.ac.th/forest/Person.aspx?id=480072).
+Historical cross-check: the transcript retains the lecture association between Kautilya (Chanakya) and Ashoka. The Metropolitan Museum of Art identifies Kautilya as the adviser and mentor to Chandragupta Maurya and describes Ashoka as his grandson (https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c). The lecturer uses Ashoka as the apex of the Mauryan case.
+Created the Thai class outline and updated the course logistics, exam hints, and term events from the lecture.
+Status: lecture files completed and checked locally.

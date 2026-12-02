@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T02:49:16+00:00",
-  "totalLectures": 5,
+  "generatedAt": "2026-12-02T03:35:03+00:00",
+  "totalLectures": 6,
   "subjects": [
     {
       "code": "POL2200",
@@ -19,8 +19,9 @@
       "title": "ทฤษฎีและจริยธรรมทางการเมืองตะวันออก",
       "order": 2,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-11-30",
         "2026-11-23"
       ],
       "readmePath": "readme-POL2110.md",
@@ -84,6 +85,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2110-2026-11-30-video-01",
+      "subject": "POL2110",
+      "courseTitle": "ทฤษฎีและจริยธรรมทางการเมืองตะวันออก",
+      "noExam": false,
+      "date": "2026-11-30",
+      "dateLabelTh": "วันจันทร์ที่ 30 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2110/2026-11-30/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2110/2026-11-30/class-outline.md",
+      "sourcePath": "classes/POL2110/2026-11-30/video-01/source.txt",
+      "transcriptPath": "classes/POL2110/2026-11-30/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2110.md",
+      "hintPath": "hint-POL2110.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=XmhDZN5GxAI",
+      "paragraphCount": 41,
+      "wordCount": 631,
+      "importantCount": 18,
+      "excerpt": "คาบที่สองต่อจากคาบเปิดวิชาทฤษฎีและจริยธรรมทางการเมืองตะวันออก คาบก่อนกำหนดขอบเขตเบื้องต้นของคำว่า “ตะวันออก” ว่าหมายถึงวิธีคิดหรือข้อเสนอทางปรัชญาการเมืองที่ต่างจากตะวันตก ส่วนคาบนี้ถามต่อว่าความสนใจเฉพาะของแนวคิดเหล่านั..."
+    },
     {
       "id": "POL2109-2026-11-26-video-01",
       "subject": "POL2109",
