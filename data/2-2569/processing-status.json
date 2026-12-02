@@ -31,20 +31,11 @@
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-01T06:07:50+00:00",
-    "datePages": 5,
-    "embeddedVideos": 18,
-    "allowedVideos": 5,
+    "checkedAt": "2026-12-02T02:33:06+00:00",
+    "datePages": 6,
+    "embeddedVideos": 22,
+    "allowedVideos": 8,
     "remaining": [
-      {
-        "videoId": "F7OkJCLnu4c",
-        "subject": "POL2300",
-        "classDate": "2026-11-25",
-        "title": "POL2300  วันที่  25/11/69",
-        "url": "https://www.youtube.com/watch?v=F7OkJCLnu4c",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/251169",
-        "archiveDateRaw": "25/11/69"
-      },
       {
         "videoId": "rC0_nSM60UA",
         "subject": "POL2109",
@@ -53,10 +44,37 @@
         "url": "https://www.youtube.com/watch?v=rC0_nSM60UA",
         "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/261169",
         "archiveDateRaw": "26/11/69"
+      },
+      {
+        "videoId": "XmhDZN5GxAI",
+        "subject": "POL2110",
+        "classDate": "2026-11-30",
+        "title": "POL  2110 วันที่ 30/11/69",
+        "url": "https://www.youtube.com/watch?v=XmhDZN5GxAI",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/301169",
+        "archiveDateRaw": "30/11/69"
+      },
+      {
+        "videoId": "tXSisOtEHuE",
+        "subject": "POL2200",
+        "classDate": "2026-11-30",
+        "title": "POL2200   30 วันที่ 30/11/69",
+        "url": "https://www.youtube.com/watch?v=tXSisOtEHuE",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/301169",
+        "archiveDateRaw": "30/11/69"
+      },
+      {
+        "videoId": "spL4Akp111M",
+        "subject": "POL2106",
+        "classDate": "2026-12-01",
+        "title": "POL 2106 วันที่ 1/12/69",
+        "url": "https://www.youtube.com/watch?v=spL4Akp111M",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/11269",
+        "archiveDateRaw": "1/12/69"
       }
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-01T06:07:50+00:00",
+  "updatedAt": "2026-12-02T02:33:06+00:00",
   "scanError": null
 }
