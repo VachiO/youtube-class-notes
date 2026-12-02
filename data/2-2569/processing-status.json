@@ -31,20 +31,11 @@
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-02T02:33:06+00:00",
+    "checkedAt": "2026-12-02T02:50:55+00:00",
     "datePages": 6,
     "embeddedVideos": 22,
     "allowedVideos": 8,
     "remaining": [
-      {
-        "videoId": "rC0_nSM60UA",
-        "subject": "POL2109",
-        "classDate": "2026-11-26",
-        "title": "POL2109  วันที่ 26/11/69",
-        "url": "https://www.youtube.com/watch?v=rC0_nSM60UA",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/261169",
-        "archiveDateRaw": "26/11/69"
-      },
       {
         "videoId": "XmhDZN5GxAI",
         "subject": "POL2110",
@@ -75,6 +66,6 @@
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-02T02:33:06+00:00",
+  "updatedAt": "2026-12-02T02:50:55+00:00",
   "scanError": null
 }
