@@ -28,44 +28,34 @@
       "startedAt": "2026-12-01T05:53:41+00:00",
       "status": "succeeded",
       "finishedAt": "2026-12-01T06:07:50+00:00"
+    },
+    {
+      "id": "191a046c25aa4080b96abf5dc939e519",
+      "videoId": "eIrehp7JLm4",
+      "subject": "POL2128",
+      "classDate": "2026-12-01",
+      "startedAt": "2026-12-02T09:31:40+00:00",
+      "status": "running"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-02T02:50:55+00:00",
+    "checkedAt": "2026-12-02T09:30:55+00:00",
     "datePages": 6,
-    "embeddedVideos": 22,
-    "allowedVideos": 8,
+    "embeddedVideos": 25,
+    "allowedVideos": 9,
     "remaining": [
       {
-        "videoId": "XmhDZN5GxAI",
-        "subject": "POL2110",
-        "classDate": "2026-11-30",
-        "title": "POL  2110 วันที่ 30/11/69",
-        "url": "https://www.youtube.com/watch?v=XmhDZN5GxAI",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/301169",
-        "archiveDateRaw": "30/11/69"
-      },
-      {
-        "videoId": "tXSisOtEHuE",
-        "subject": "POL2200",
-        "classDate": "2026-11-30",
-        "title": "POL2200   30 วันที่ 30/11/69",
-        "url": "https://www.youtube.com/watch?v=tXSisOtEHuE",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/301169",
-        "archiveDateRaw": "30/11/69"
-      },
-      {
-        "videoId": "spL4Akp111M",
-        "subject": "POL2106",
+        "videoId": "eIrehp7JLm4",
+        "subject": "POL2128",
         "classDate": "2026-12-01",
-        "title": "POL 2106 วันที่ 1/12/69",
-        "url": "https://www.youtube.com/watch?v=spL4Akp111M",
+        "title": "POL 2128  วันที่ 1/12/69",
+        "url": "https://www.youtube.com/watch?v=eIrehp7JLm4",
         "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/11269",
         "archiveDateRaw": "1/12/69"
       }
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-02T02:50:55+00:00",
+  "updatedAt": "2026-12-02T09:31:40+00:00",
   "scanError": null
 }
