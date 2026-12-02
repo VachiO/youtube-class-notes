@@ -1,0 +1,35 @@
+URL: https://www.youtube.com/watch?v=rC0_nSM60UA
+Video title: POL2109  วันที่ 26/11/69
+Subject: POL2109
+Class date: 2026-11-26
+Task folder: classes/POL2109/2026-11-26/video-01
+Created at: 2026-12-02T09:40:25
+Status: task folder created
+Video id: rC0_nSM60UA
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (rC0_nSM60UA.th.vtt)
+Raw transcript characters: 206370
+Original transcript characters: 16026
+Archive entry: https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/261169
+Verified identity: live archive embed and YouTube oEmbed title both match POL2109, 26 November 2026, rC0_nSM60UA.
+Model: gpt-6.2-sol, high, verified from this turn's runtime metadata. One recording processed in the chat.
+Official course title source: https://www.service.ru.ac.th/workstatus/work/show/id/2528.html
+
+Source: Thai VTT from 00:00:00.200 to 00:39:37.017. The optional English caption returned HTTP 429. The Thai VTT was downloaded and retained. The readable extractor skips digits-only rows and repeated lines. Restored the spoken contact from the Thai VTT at 00:38:18–00:38:34 and split the complete readable original again before assembling the revised transcript. The course reference and summary point to the contact timestamp.
+Workflow: two original chunks, two corrected chunks, and two detailed summary chunks. Revised transcript preserves speech order and marks a few ambiguous caption phrases as unclear.
+Completeness audit: applied prompts/audit-summary-completeness.md sequentially against both revised chunks. Rechecked exam conditions, previous-course results, the rollout and competition, hiring-exam anecdote, budget and Bangkok examples, Pattaya, local tax examples, comparisons abroad, Thai local institutions, former students and the closing contact instructions. Restored clarifications about the canal, Bangkok spending and country-comparison order. Checked the outline against the audited summary and the source transcript.
+Length: 12,765 revised characters and 13,110 summary characters. The notes use natural Thai prose. This is a short introductory recording, and the notes preserve the substantive examples and conditions even where connecting prose makes them about as long as the corrected speech.
+Verification notes: the class list of provincial groups is the lecturer's wording. The project has not confirmed exam venues, question count or exam date from this recording. Unverified anecdotes and institutional descriptions are attributed to the lecturer. The tax examples include the historical housing and land tax and local maintenance tax, replaced from 1 January 2020 under the 2019 Land and Buildings Tax Act. See https://banped.go.th/view/1035/
+The U.S. example about a federal appointee was preserved as a lecture claim with its formal title unresolved. U.S. state governors are state executive offices covered by state elections. See https://www.usa.gov/state-local-elections
+Updated course logistics, exam guidance, the term agenda and the course-date outline.
+Status: Thai transcript, audited detailed summary and class outline prepared.

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T02:30:16+00:00",
-  "totalLectures": 4,
+  "generatedAt": "2026-12-02T02:49:16+00:00",
+  "totalLectures": 5,
   "subjects": [
     {
       "code": "POL2200",
@@ -72,16 +72,41 @@
     },
     {
       "code": "POL2109",
-      "title": "POL2109",
+      "title": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
       "order": 7,
       "noExam": false,
-      "lectureCount": 0,
-      "dates": [],
+      "lectureCount": 1,
+      "dates": [
+        "2026-11-26"
+      ],
       "readmePath": "readme-POL2109.md",
       "hintPath": "hint-POL2109.md"
     }
   ],
   "lectures": [
+    {
+      "id": "POL2109-2026-11-26-video-01",
+      "subject": "POL2109",
+      "courseTitle": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
+      "noExam": false,
+      "date": "2026-11-26",
+      "dateLabelTh": "วันพฤหัสบดีที่ 26 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2109/2026-11-26/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2109/2026-11-26/class-outline.md",
+      "sourcePath": "classes/POL2109/2026-11-26/video-01/source.txt",
+      "transcriptPath": "classes/POL2109/2026-11-26/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2109.md",
+      "hintPath": "hint-POL2109.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=rC0_nSM60UA",
+      "paragraphCount": 21,
+      "wordCount": 383,
+      "importantCount": 16,
+      "excerpt": "คาบเปิด POL2109 การเมืองและการปกครองท้องถิ่นในประเทศไทย เริ่มจากคำถามว่าประกาศผลวิชาที่เรียนไปก่อนหน้านี้หรือยัง ผู้สอนตอบว่ายังและให้รอถึงสัปดาห์หน้า โดยไม่ได้ระบุชื่อวิชาเดิมหรือวันประกาศที่แน่นอน สำหรับ POL2109 คาบแรก..."
+    },
     {
       "id": "POL2300-2026-11-25-video-01",
       "subject": "POL2300",
