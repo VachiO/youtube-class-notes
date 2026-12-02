@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T06:18:02+00:00",
-  "totalLectures": 3,
+  "generatedAt": "2026-12-02T02:30:16+00:00",
+  "totalLectures": 4,
   "subjects": [
     {
       "code": "POL2200",
@@ -50,11 +50,13 @@
     },
     {
       "code": "POL2300",
-      "title": "POL2300",
+      "title": "การบริหารรัฐกิจเบื้องต้น",
       "order": 5,
       "noExam": false,
-      "lectureCount": 0,
-      "dates": [],
+      "lectureCount": 1,
+      "dates": [
+        "2026-11-25"
+      ],
       "readmePath": "readme-POL2300.md",
       "hintPath": "hint-POL2300.md"
     },
@@ -80,6 +82,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2300-2026-11-25-video-01",
+      "subject": "POL2300",
+      "courseTitle": "การบริหารรัฐกิจเบื้องต้น",
+      "noExam": false,
+      "date": "2026-11-25",
+      "dateLabelTh": "วันพุธที่ 25 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2300/2026-11-25/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2300/2026-11-25/class-outline.md",
+      "sourcePath": "classes/POL2300/2026-11-25/video-01/source.txt",
+      "transcriptPath": "classes/POL2300/2026-11-25/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2300.md",
+      "hintPath": "hint-POL2300.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=F7OkJCLnu4c",
+      "paragraphCount": 30,
+      "wordCount": 601,
+      "importantCount": 23,
+      "excerpt": "คาบเปิด POL2300 การบริหารรัฐกิจเบื้องต้น วันที่ 25 พฤศจิกายน 2569 ผู้ช่วยศาสตราจารย์ ดร. ปะการัง ชื่นจิตร พบกับนักศึกษาทางออนไลน์เพื่อแนะนำรายวิชา วิธีอ่านตำรา และเกณฑ์ประเมินผลก่อนเริ่มเรียนเนื้อหาทีละบท การบริหารรัฐกิจ..."
+    },
     {
       "id": "POL2128-2026-11-24-video-01",
       "subject": "POL2128",

@@ -1,0 +1,33 @@
+URL: https://www.youtube.com/watch?v=F7OkJCLnu4c
+Video title: POL2300  วันที่  25/11/69
+Subject: POL2300
+Class date: 2026-11-25
+Task folder: classes/POL2300/2026-11-25/video-01
+Created at: 2026-12-02T09:09:09
+Status: task folder created
+Video id: F7OkJCLnu4c
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (F7OkJCLnu4c.th.vtt)
+Raw transcript characters: 427459
+Original transcript characters: 37040
+Archive entry: https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/251169
+Verified identity: archive iframe and YouTube oEmbed both match POL2300, 25 November 2026, F7OkJCLnu4c.
+Official course name checked against the Ramkhamhaeng Bang Na campus library and official Faculty of Political Science curriculum. Instructor name spelling cross-checked against the Ramkhamhaeng Public Administration Journal: https://so16.tci-thaijo.org/index.php/RJPA/article/download/2279/1474/23786#page=1
+Model: gpt-6.2-sol, high. This chat processed one recording.
+Source: Thai VTT through approximately 00:52:45. The optional English caption returned HTTP 429, while the Thai caption file was downloaded successfully. All distinct timed Thai text lines were present in the readable original.
+Workflow: five original chunks, five corresponding corrected chunks, and five detailed summary chunks. Revised transcript reconciles open sentences across chunk boundaries.
+Completeness audit: compared each revised chunk against its detailed summary in lecture order, including the ministry examples, professional-status aside, historical analogy, home layout and bedroom lighting, authority and right, spending balance, oversight, PEST/MIS, justice, local forms, class plans, and closing exam guidance. Restored details from the audit and rechecked the assembled notes and outline.
+Length check: 28,932 revised characters and 14,023 summary characters (48.5%). Summary is natural Thai prose.
+Uncertainty: the teacher corrected the next lesson to chapter 1 on 2 December. The plan uses 10 and 17 February from the spoken weekly sequence, with conflicting auto-caption numbers preserved in the corrected transcript. The month of the detailed exam briefing and parts of the coordinator name were unclear. The notes distinguish the March review plan from any actual exam date.
+Course logistics, exam hints, and the term agenda were updated from this lesson. The day outline was checked against the summary and revised transcript.
+Status: Thai transcript, audited detailed summary, and class outline prepared.
