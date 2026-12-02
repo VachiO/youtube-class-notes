@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T03:35:03+00:00",
+  "generatedAt": "2026-12-02T04:15:51+00:00",
   "semester": "2/2569",
   "totals": {
-    "taskFolders": 6,
-    "complete": 6,
+    "taskFolders": 7,
+    "complete": 7,
     "needsAttention": 0
   },
   "courses": [
@@ -74,10 +74,11 @@
       "code": "POL2200",
       "title": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
       "personalExamStatus": "สอบ",
-      "taskCount": 1,
-      "completeCount": 1,
-      "latestClassDate": "2026-11-23",
+      "taskCount": 2,
+      "completeCount": 2,
+      "latestClassDate": "2026-11-30",
       "classDates": [
+        "2026-11-30",
         "2026-11-23"
       ],
       "readmePath": "readme-POL2200.md",
@@ -151,7 +152,7 @@
       {
         "when": "วันจันทร์ที่ 7 ธันวาคม 2569",
         "courses": "POL2200",
-        "action": "งดเรียนตามที่อาจารย์แจ้ง เนื่องจากเป็นวันหยุดราชการชดเชย"
+        "action": "ยืนยันงดเรียนและมหาวิทยาลัยปิด เนื่องจากเป็นวันหยุดชดเชยวันพ่อแห่งชาติ ผู้สอนให้พบกันหลังวันหยุดโดยยังไม่ระบุวันเรียนถัดไป"
       },
       {
         "when": "วันจันทร์ที่ 7 ธันวาคม 2569",

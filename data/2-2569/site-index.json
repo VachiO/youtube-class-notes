@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-02T03:35:03+00:00",
-  "totalLectures": 6,
+  "generatedAt": "2026-12-02T04:15:46+00:00",
+  "totalLectures": 7,
   "subjects": [
     {
       "code": "POL2200",
       "title": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
       "order": 1,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-11-30",
         "2026-11-23"
       ],
       "readmePath": "readme-POL2200.md",
@@ -85,6 +86,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2200-2026-11-30-video-01",
+      "subject": "POL2200",
+      "courseTitle": "ความสัมพันธ์ระหว่างประเทศเบื้องต้น",
+      "noExam": false,
+      "date": "2026-11-30",
+      "dateLabelTh": "วันจันทร์ที่ 30 พฤศจิกายน 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2200/2026-11-30/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2200/2026-11-30/class-outline.md",
+      "sourcePath": "classes/POL2200/2026-11-30/video-01/source.txt",
+      "transcriptPath": "classes/POL2200/2026-11-30/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2200.md",
+      "hintPath": "hint-POL2200.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=tXSisOtEHuE",
+      "paragraphCount": 41,
+      "wordCount": 750,
+      "importantCount": 19,
+      "excerpt": "⚠️ POL2200 คาบวันที่ 30 พฤศจิกายน 2569 ย้ำเงื่อนไขที่แจ้งไปในคาบเปิดว่าไม่มีควิซและไม่มีรายงาน สอบปลายภาคอย่างเดียว 2 ข้อ ข้อละ 50 คะแนน ใครติดภารกิจเลือกติดตามคลิปแทนการเข้าห้องได้ตามความสะดวกและวิธีเรียนที่เหมาะกับตนเอ..."
+    },
     {
       "id": "POL2110-2026-11-30-video-01",
       "subject": "POL2110",
