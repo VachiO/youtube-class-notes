@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T04:29:58+00:00",
-  "totalLectures": 8,
+  "generatedAt": "2026-12-02T09:40:20+00:00",
+  "totalLectures": 9,
   "subjects": [
     {
       "code": "POL2200",
@@ -45,8 +45,9 @@
       "title": "การเลือกตั้ง",
       "order": 4,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-12-01",
         "2026-11-24"
       ],
       "readmePath": "readme-POL2128.md",
@@ -88,6 +89,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2128-2026-12-01-video-01",
+      "subject": "POL2128",
+      "courseTitle": "การเลือกตั้ง",
+      "noExam": false,
+      "date": "2026-12-01",
+      "dateLabelTh": "วันอังคารที่ 1 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2128/2026-12-01/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2128/2026-12-01/class-outline.md",
+      "sourcePath": "classes/POL2128/2026-12-01/video-01/source.txt",
+      "transcriptPath": "classes/POL2128/2026-12-01/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2128.md",
+      "hintPath": "hint-POL2128.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=eIrehp7JLm4",
+      "paragraphCount": 36,
+      "wordCount": 894,
+      "importantCount": 27,
+      "excerpt": "⚠️ คาบนี้ต่อจากคาบเปิดซึ่งแนะนำรายวิชาและแจ้งหัวข้อบรรยายแล้ว ผู้สอนย้ำว่า POL2128 การเลือกตั้ง เทอม 2/2569 ใช้การสอบไล่ครั้งเดียวคิด 100% คาดว่าประมาณเดือนมีนาคม เทอมนี้ไม่มีงานส่งเพื่อเก็บคะแนนและไม่มีควิซ เป็นนโยบายขอ..."
+    },
     {
       "id": "POL2106-2026-12-01-video-01",
       "subject": "POL2106",

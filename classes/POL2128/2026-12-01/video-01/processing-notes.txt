@@ -1,0 +1,11 @@
+URL: https://www.youtube.com/watch?v=eIrehp7JLm4
+Video title: POL 2128  วันที่ 1/12/69
+Subject: POL2128
+Class date: 2026-12-01
+Task folder: classes/POL2128/2026-12-01/video-01
+Semester: 2-2569
+Archive: https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/11269
+
+The YouTube title and class date matched the live archive. The repository transcript script retrieved Thai VTT captions through yt-dlp. Its initial English subtitle download returned HTTP 429, and the available Thai VTT supplied the complete readable transcript. There were seven original chunks, seven corrected chunks and seven corresponding lecture-note chunks. The correction retained spoken sequence and caption breaks where practical. Audible terms and names were corrected from context, and a few ambiguous references were marked or left at the level supported by the captions. The captions were the basis for the revision and were not independently transcribed from audio.
+
+The first completeness pass compared each note chunk in lecture order with its corrected transcript. It covered all seven principles of democracy, the two types and two approaches to measuring democracy, Huntington's four criteria, the five questions about elections, the seven functions, and the six basic electoral principles. It recovered examples and qualifications about the Clean Air Bill consultation, the two ballots and distribution of seats, party dissolutions and nominal electoral terms, and the plan to work through the electoral systems in sequence. The second pass checked how the seven chunks read together, especially examples crossing chunk boundaries, the exam and reading announcements, estimates and disputed political claims. The final notes include the lecture examples and attributed claims, including the in-class hypothetical about exam length and question count. The class outline and course logistics preserve the actual exam format from the opening class, the renewed 100% final exam reminder and reading for the next session. The date 8 December follows the usual Tuesday timetable and was not stated as a calendar date in the recording.
