@@ -10,13 +10,15 @@ import re
 from pathlib import Path
 from typing import Any
 
+from project_policy import ACTIVE_SEMESTER
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CLASSES_DIR = PROJECT_ROOT / "classes"
 DATA_DIR = PROJECT_ROOT / "data"
 COURSE_META_PATH = DATA_DIR / "course-meta.json"
 SITE_INDEX_PATH = DATA_DIR / "site-index.json"
-NEW_TERM_DATA = DATA_DIR / "2-2569"
+NEW_TERM_DATA = DATA_DIR / ACTIVE_SEMESTER
 
 DEFAULT_META: dict[str, dict[str, Any]] = {
     "POL1101": {
@@ -239,13 +241,13 @@ def build_subjects(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--semester", choices=("1-2569", "2-2569"), default="1-2569")
+    parser.add_argument("--semester", choices=("1-2569", ACTIVE_SEMESTER), default=ACTIVE_SEMESTER)
     args = parser.parse_args()
-    new_term = args.semester == "2-2569"
+    new_term = args.semester == ACTIVE_SEMESTER
     new_meta = read_json(NEW_TERM_DATA / "course-meta.json")
     if new_term:
         if not new_meta:
-            parser.error("No course metadata for semester 2-2569")
+            parser.error("No course metadata for the active semester")
         meta = new_meta
         output = NEW_TERM_DATA / "site-index.json"
     else:

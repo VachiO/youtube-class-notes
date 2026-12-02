@@ -1,18 +1,15 @@
 # Scheduled processing and public status
 
-Effective 30 September 2026, first processing run at 16:00 Asia/Bangkok.
-Run hourly at 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00 and 23:00
-Thai time. Each run is a separate chat and may process at most ONE video.
-This allows up to eight videos per day without violating the one-video-per-chat rule.
-Launch each processing session with `gpt-6.2-sol` and reasoning effort
-`high` only. If either setting differs, stop before processing any video.
+The Codex automation settings control the schedule and whether it is active.
+Each scheduled run is a separate chat.
+Apply the model, reasoning effort and video-per-chat rules from the project policy in AGENTS.md. If the runtime settings differ, stop before processing any video.
 The local machine and Codex must be running.
 
 ## Source of truth and coverage
 
-For active term 2/2569, run `python scripts/processing_status.py scan --semester 2-2569` at the start of every run.
+For the active term, run `python scripts/processing_status.py scan` at the start of every run.
 This reads the live archive navigation, every linked date page, and YouTube titles
-for every distinct embedded video. Only the seven allowed courses count. Match
+for every distinct embedded video. Only courses in the active semester metadata count. Match
 the class date in the title to the archive page, then compare against the LIVE
 published site index and nonempty published summary files, by YouTube video ID.
 Never claim up-to-date from local files, Git, the generated site index alone,
@@ -48,7 +45,7 @@ outcomes over running entries; stop on conflicting final outcomes.
 5. Upsert the selected video through scripts/automation_state.py with the exact
    live-validated identity and acquire its per-video lock. Immediately BEFORE
    transcript retrieval or lecture processing, run:
-   `python scripts/processing_status.py start --semester 2-2569 --video VIDEO_ID`
+   `python scripts/processing_status.py start --video VIDEO_ID`
    Save the returned attempt ID. Publish data/2-2569/processing-status.json in a scoped
    commit and push so an interruption still leaves the attempt visible.
    If that push fails, finalize failed locally and stop; retain it for publication
@@ -62,7 +59,7 @@ outcomes over running entries; stop on conflicting final outcomes.
    Use a temporary Git index based on origin/main if the dirty local branch is
    behind; never force-push, reset, discard, or include unrelated user edits.
 7. After verification and publication of the lecture, run:
-   `python scripts/processing_status.py finish --semester 2-2569 --attempt ATTEMPT_ID --status succeeded`
+   `python scripts/processing_status.py finish --attempt ATTEMPT_ID --status succeeded`
    This rechecks the live archive and published output. If publication is delayed,
    retain running and report the delay; retry finalization without processing again.
    On actual processing failure/blocked captions, run the same finish command with

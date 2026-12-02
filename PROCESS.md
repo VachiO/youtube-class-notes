@@ -38,8 +38,7 @@ When the user says:
 process <youtube-url> as "<subject>" from <dd.mm.yyyy>
 ```
 
-Use the course list and source for the applicable term in AGENTS.md. The active
-term 2/2569 uses [the 2/2569 archive](https://sites.google.com/rumail.ru.ac.th/2-2569).
+Resolve the active semester, archive and course list using the policy and metadata referenced in AGENTS.md.
 For natural-language freshness questions and catch-up commands, follow PROJECT_UPDATES.md.
 
 Process the video end to end using the same repo scripts and prompts:
@@ -88,8 +87,8 @@ Run:
 
 ```powershell
 python scripts/check_environment.py
-python scripts/build_site_index.py --semester 2-2569
-python scripts/project_memory.py --semester 2-2569 build
+python scripts/build_site_index.py
+python scripts/project_memory.py build
 git status --short
 ```
 

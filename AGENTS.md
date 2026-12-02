@@ -12,53 +12,34 @@ python scripts/check_environment.py
 
 If the environment check fails, fix the setup before processing.
 
-The normal user command is:
+## Current Project Policy
 
-```text
-process <youtube-url> as "<subject>" from <dd.mm.yyyy>
-```
+Read [data/project-policy.json](data/project-policy.json) for the active
+semester, lecture archive, required model and reasoning effort, and maximum
+number of videos per chat. Use the active semester for ordinary project requests.
+For the course list and personal exam status, read the active semester's
+`data/<semester>/course-meta.json`. Confirm a subject only if it is absent there.
 
-Example:
+Accept either a YouTube URL with course and date or a short request such as
+`Process POL2300 — 25 November 2569`. For a short request, locate the exact
+recording in the configured live archive and verify its subject and class date
+against its YouTube title. Ask only if its identity cannot be established.
 
-```text
-process https://www.youtube.com/watch?v=fzGMIZ-5XuU as "POL3179" from 01.06.2026
-```
-
-For เทอม 1/2569, the project focuses only on these subjects:
-
-```text
-POL3128
-POL1101
-POL2129
-POL2107
-POL3179
-POL2100
-POL2102
-```
-
-The active term is 2/2569. Its seven courses are POL2200, POL2110, POL2106,
-POL2128, POL2300, POL2104 and POL2109, and the learner takes all seven exams.
-Use [the 2/2569 lecture archive](https://sites.google.com/rumail.ru.ac.th/2-2569).
-For a subject outside the course list for the applicable term, confirm the subject
-with the user before processing. The 1/2569 list above applies to the archived term.
-
-## One Video Per Chat/Task
-
-- Trigger exactly one separate Codex chat for each video. Each processing chat handles one YouTube recording across its entire history.
-- Launch each processing chat with model `gpt-6.2-sol` and reasoning effort `high`. If those settings are unavailable, do not start video processing.
-- A status or coordination chat may discover multiple videos. Each processing chat receives only its assigned video URL, course and date. Never delegate additional videos to subagents.
+Before processing, enforce the model, reasoning effort, and one-video-per-chat
+policy. Check the entire chat history for any previous processing. For multiple
+recordings use separate top-level chats, never subagents. Follow PROCESS.md and
+PROCESSING_AUTOMATION.md for output, quality, status and publication.
 
 ## Finding and Publishing Term Information
 
 - For freshness and catch-up, follow PROJECT_UPDATES.md.
-- For exam, event, health and duplicate checks in the active term, use `python scripts/project_memory.py --semester 2-2569` with the needed subcommand. The sources of truth are `exam-and-events-2-2569.md` for course announcements and `data/2-2569/course-meta.json` for personal exam status.
-- After processing an active-term lecture, run `python scripts/build_site_index.py --semester 2-2569` and `python scripts/project_memory.py --semester 2-2569 build`. Verify the corresponding files under `data/2-2569/`.
+- For exam, event, health and duplicate checks in the active term, use `python scripts/project_memory.py` with the needed subcommand. The sources of truth are `exam-and-events-2-2569.md` for course announcements and the active semester course metadata for personal exam status.
+- After processing an active-term lecture, run `python scripts/build_site_index.py` and `python scripts/project_memory.py build`. Verify the corresponding files under the active semester data directory.
 
 When this command is used, do the work end to end unless blocked by YouTube access, missing dependencies, or a transcript that cannot be obtained.
 
 ## User Processing Preferences
 
-- Use `gpt-6.2-sol` with reasoning effort `high` exclusively for video processing.
 - When deciding whether lecture detail is useful or excessive, preserve the extra supported detail first. Do not invent facts or treat uncertain claims as confirmed.
 - After processing and verification are complete, commit and push the finished task outputs without waiting for a separate request. Keep unrelated unfinished work outside the task commit.
 

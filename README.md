@@ -5,14 +5,13 @@
 หน้าแรกเปิดคลังเทอม 2/2569 กดปุ่ม **1/2569** เพื่อดูคลังเทอมก่อน หรือเปิด
 [`1-2569.html`](1-2569.html) โดยตรง
 
-รายวิชาที่ลงเรียนและต้องสอบทั้งเจ็ดวิชาคือ POL2200, POL2110, POL2106, POL2128,
-POL2300, POL2104 และ POL2109 ดู [กำหนดการและข้อมูลสอบ](exam-and-events-2-2569.md)
-และ [คลังเทปบรรยายของมหาวิทยาลัย](https://sites.google.com/rumail.ru.ac.th/2-2569)
+ดู [รายวิชาและสถานะสอบ](data/2-2569/course-meta.json), [กำหนดการและข้อมูลสอบ](exam-and-events-2-2569.md)
+และ [ค่ากลางของโปรเจกต์](data/project-policy.json)
 
 ```powershell
-python scripts/build_site_index.py --semester 2-2569
-python scripts/project_memory.py --semester 2-2569 build
-python scripts/processing_status.py check --semester 2-2569
+python scripts/build_site_index.py
+python scripts/project_memory.py build
+python scripts/processing_status.py check
 ```
 
 ดัชนีและสถานะของเทอม 2/2569 อยู่ใน `data/2-2569/`

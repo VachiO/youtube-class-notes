@@ -7,7 +7,7 @@ Examples: "บอกผมที ว่าตอนนี้ uptodate หรื�
 
 1. Rename this task to `ตรวจสถานะ YouTube | YYYY-MM-DD HH:mm ICT` using
    the actual start time in Asia/Bangkok. Do not rename an unrelated ongoing task.
-2. Run `python scripts/processing_status.py check --semester 2-2569`. It performs the same complete
+2. Run `python scripts/processing_status.py check`. It performs the same complete
    live archive/title/published-summary validation as scan, without saving files,
    creating attempts, committing, pushing, or processing lectures.
 3. Report checkedAt in Thai time, allowed video count, remaining video count,
@@ -30,7 +30,7 @@ Examples: "make this project up to date", "update this project",
 4. A catch-up request authorizes creating separate top-level processing tasks for
    genuinely missing videos. Keep the current chat as coordinator; it processes
    no lecture. Use create_thread, never subagents, with one exact live-validated
-   URL, subject and class date per task. Launch only with `gpt-6.2-sol` and reasoning effort `high`. If those settings are unavailable, do not start the video.
+   URL, subject and class date per task. Launch only with the model and reasoning effort required by the project policy in AGENTS.md. If those settings are unavailable, do not start the video.
 5. Run workers sequentially. Each worker follows the locking, durable start,
    retry, revision, audit, scoped publication and finish procedure in
    PROCESSING_AUTOMATION.md, but may not create another worker or process a second

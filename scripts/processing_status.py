@@ -14,6 +14,7 @@ import urllib.request
 import uuid
 
 from automation_state import video_id
+from project_policy import ACTIVE_SEMESTER, POLICY
 from video_identity import fetch_youtube_title, title_class_date
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,7 +24,6 @@ SITE = 'https://vachio.github.io/youtube-class-notes/'
 ALLOWED = {'POL3128', 'POL1101', 'POL2129', 'POL2107', 'POL3179', 'POL2100', 'POL2102'}
 THAI = dt.timezone(dt.timedelta(hours=7))
 LEGACY_TERM = '1-2569'
-NEW_TERM = '2-2569'
 
 
 def site_data_dir(semester):
@@ -68,9 +68,9 @@ class DateLinks(HTMLParser):
             self.href = None
 
 
-def snapshot(semester=LEGACY_TERM):
+def snapshot(semester=ACTIVE_SEMESTER):
     data_dir = site_data_dir(semester)
-    archive = ARCHIVE if semester == LEGACY_TERM else ARCHIVE.rsplit('/', 1)[0] + '/' + semester
+    archive = ARCHIVE if semester == LEGACY_TERM else POLICY['lectureArchiveUrl']
     allowed = ALLOWED if semester == LEGACY_TERM else set(
         json.loads((ROOT / data_dir / 'course-meta.json').read_text(encoding='utf-8'))
     )
@@ -164,7 +164,7 @@ def start(data, key):
     return attempt
 
 
-def finish(data, attempt_id, status, semester=LEGACY_TERM):
+def finish(data, attempt_id, status, semester=ACTIVE_SEMESTER):
     attempt = next((a for a in data['attempts'] if a['id'] == attempt_id), None)
     if not attempt:
         raise ValueError('Unknown attempt ID')
@@ -200,7 +200,7 @@ def main():
             stream.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['check', 'scan', 'start', 'finish', 'show'])
-    parser.add_argument('--semester', choices=[LEGACY_TERM, NEW_TERM], default=LEGACY_TERM)
+    parser.add_argument('--semester', choices=[LEGACY_TERM, ACTIVE_SEMESTER], default=ACTIVE_SEMESTER)
     parser.add_argument('--video')
     parser.add_argument('--attempt')
     parser.add_argument('--status', choices=['succeeded', 'failed'])

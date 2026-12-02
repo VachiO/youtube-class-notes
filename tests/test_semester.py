@@ -19,6 +19,7 @@ class SemesterTests(unittest.TestCase):
             shutil.copytree(ROOT / "scripts", root / "scripts")
             data = root / "data" / "2-2569"
             data.mkdir(parents=True)
+            shutil.copy2(ROOT / "data" / "project-policy.json", root / "data")
             (data / "course-meta.json").write_text(
                 '{"POL2200":{"title":"Course 1"},"POL2110":{"title":"Course 2"}}',
                 encoding="utf-8",
@@ -28,7 +29,7 @@ class SemesterTests(unittest.TestCase):
                 path.mkdir(parents=True)
                 (path / "lecture-summary.txt").write_text("summary", encoding="utf-8")
             result = subprocess.run(
-                [sys.executable, "scripts/build_site_index.py", "--semester", "2-2569"],
+                [sys.executable, "scripts/build_site_index.py"],
                 cwd=root, capture_output=True, text=True,
             )
             index = data / "site-index.json"

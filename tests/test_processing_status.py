@@ -12,6 +12,12 @@ import processing_status as p
 
 
 def check():
+    with patch.object(p, 'snapshot', return_value={}) as snapshot, patch.object(
+        sys, 'argv', ['processing_status.py', 'check']
+    ):
+        p.main()
+        snapshot.assert_called_once_with(p.ACTIVE_SEMESTER)
+
     parser = p.DateLinks()
     parser.feed('<a href="/rumail.ru.ac.th/1-2569/tapes/21969"><span>21/9/69</span></a>'
                 '<a href="https://example.org/21969">21/9/69</a>')
@@ -30,7 +36,7 @@ def check():
         old = dict(version=1, attempts=[], scan=dict(checkedAt=p.now(), remaining=[item]))
         path.write_text(json.dumps(old), encoding='utf-8')
         with patch.object(p, 'PATH', path), patch.object(p, 'snapshot', side_effect=ValueError('offline')), \
-                patch.object(sys, 'argv', ['processing_status.py', 'scan']):
+                patch.object(sys, 'argv', ['processing_status.py', 'scan', '--semester', p.LEGACY_TERM]):
             try:
                 p.main()
                 raise AssertionError('Failed scan reported success')
@@ -72,12 +78,12 @@ def check():
                  p.SITE + 'data/site-index.json': '{"lectures":[]}'}
     with patch.object(p, 'fetch', side_effect=lambda url: responses[url]), patch.object(
             p, 'fetch_youtube_title', return_value='POL3128 21/09/69'):
-        scan = p.snapshot()
+        scan = p.snapshot(p.LEGACY_TERM)
         assert scan['datePages'] == 1 and scan['remaining'][0]['videoId'] == key
     with patch.object(p, 'fetch', side_effect=lambda url: responses[url]), patch.object(
             p, 'fetch_youtube_title', return_value='POL3128 22/09/69'):
         try:
-            p.snapshot()
+            p.snapshot(p.LEGACY_TERM)
             raise AssertionError('Mismatched date accepted')
         except ValueError:
             pass

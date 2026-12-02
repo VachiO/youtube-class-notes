@@ -15,13 +15,15 @@ from typing import Any
 
 from video_identity import youtube_video_id
 
+from project_policy import ACTIVE_SEMESTER
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CLASSES_DIR = PROJECT_ROOT / "classes"
 COURSE_META_PATH = PROJECT_ROOT / "data" / "course-meta.json"
 MEMORY_PATH = PROJECT_ROOT / "data" / "project-memory.json"
 STATUS_PATH = PROJECT_ROOT / "exam-and-events-1-2569.md"
-NEW_TERM_DATA = PROJECT_ROOT / "data" / "2-2569"
+NEW_TERM_DATA = PROJECT_ROOT / "data" / ACTIVE_SEMESTER
 
 
 def status_path(semester: str) -> Path:
@@ -84,7 +86,7 @@ def markdown_table(text: str, heading: str) -> list[dict[str, str]]:
     return [dict(zip(headers, row)) for row in rows[2:] if len(row) == len(headers)]
 
 
-def status_memory(semester: str = "1-2569") -> dict[str, Any]:
+def status_memory(semester: str = ACTIVE_SEMESTER) -> dict[str, Any]:
     path = status_path(semester)
     if not path.exists():
         return {"source": relative(path), "updated": "", "courses": [], "agenda": [], "schedule": []}
@@ -243,11 +245,11 @@ def duplicate_groups(records: list[dict[str, Any]]) -> dict[str, list[dict[str, 
     return {"reprocessed": reprocessed, "conflicts": conflicts, "identicalTranscripts": content}
 
 
-def build_memory(semester: str = "1-2569") -> dict[str, Any]:
+def build_memory(semester: str = ACTIVE_SEMESTER) -> dict[str, Any]:
     new_meta = read_json(NEW_TERM_DATA / "course-meta.json")
-    if semester == "2-2569":
+    if semester == ACTIVE_SEMESTER:
         if not new_meta:
-            raise SystemExit("No course metadata for semester 2-2569")
+            raise SystemExit("No course metadata for the active semester")
         meta = new_meta
         records = task_records(only=set(meta))
     else:
@@ -290,7 +292,7 @@ def build_memory(semester: str = "1-2569") -> dict[str, Any]:
     return memory
 
 
-def load_memory(semester: str = "1-2569") -> dict[str, Any]:
+def load_memory(semester: str = ACTIVE_SEMESTER) -> dict[str, Any]:
     path = memory_path(semester)
     if not path.exists():
         raise SystemExit(f"Project memory is missing. Run: python scripts/project_memory.py --semester {semester} build")
@@ -310,14 +312,14 @@ def query_course(memory: dict[str, Any], code: str) -> None:
     print_json({"catalog": course, "currentStatus": status, "source": memory["status"]["source"]})
 
 
-def find_lines(query: str, semester: str = "1-2569") -> None:
+def find_lines(query: str, semester: str = ACTIVE_SEMESTER) -> None:
     query_lower = query.casefold()
     paths = [status_path(semester)]
     new_courses = read_json(NEW_TERM_DATA / "course-meta.json")
     for note_type in ("readme", "hint"):
         for path in sorted(PROJECT_ROOT.glob(f"{note_type}-POL*.md")):
             subject = path.stem.split("-", 1)[1]
-            if (subject in new_courses) == (semester == "2-2569"):
+            if (subject in new_courses) == (semester == ACTIVE_SEMESTER):
                 paths.append(path)
     found = False
     for path in paths:
@@ -347,7 +349,7 @@ def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--semester", choices=("1-2569", "2-2569"), default="1-2569")
+    parser.add_argument("--semester", choices=("1-2569", ACTIVE_SEMESTER), default=ACTIVE_SEMESTER)
     subparsers = parser.add_subparsers(dest="command")
     subparsers.add_parser("build", help="Rebuild data/project-memory.json")
     subparsers.add_parser("summary", help="Show compact project totals and course statuses")

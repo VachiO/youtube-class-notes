@@ -14,6 +14,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+from project_policy import ACTIVE_SEMESTER
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
@@ -106,7 +108,7 @@ def completed_folder(item: dict[str, Any]) -> Path | None:
 
 def index_contains(item: dict[str, Any]) -> bool:
     data_dir = PROJECT_ROOT / "data"
-    for path in (data_dir / "site-index.json", data_dir / "2-2569" / "site-index.json"):
+    for path in (data_dir / "site-index.json", data_dir / ACTIVE_SEMESTER / "site-index.json"):
         if not path.is_file():
             continue
         try:
