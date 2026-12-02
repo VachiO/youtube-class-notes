@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T04:15:46+00:00",
-  "totalLectures": 7,
+  "generatedAt": "2026-12-02T04:29:58+00:00",
+  "totalLectures": 8,
   "subjects": [
     {
       "code": "POL2200",
@@ -30,11 +30,13 @@
     },
     {
       "code": "POL2106",
-      "title": "POL2106",
+      "title": "ปรัชญาการเมืองเบื้องต้น",
       "order": 3,
       "noExam": false,
-      "lectureCount": 0,
-      "dates": [],
+      "lectureCount": 1,
+      "dates": [
+        "2026-12-01"
+      ],
       "readmePath": "readme-POL2106.md",
       "hintPath": "hint-POL2106.md"
     },
@@ -86,6 +88,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2106-2026-12-01-video-01",
+      "subject": "POL2106",
+      "courseTitle": "ปรัชญาการเมืองเบื้องต้น",
+      "noExam": false,
+      "date": "2026-12-01",
+      "dateLabelTh": "วันอังคารที่ 1 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2106/2026-12-01/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2106/2026-12-01/class-outline.md",
+      "sourcePath": "classes/POL2106/2026-12-01/video-01/source.txt",
+      "transcriptPath": "classes/POL2106/2026-12-01/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2106.md",
+      "hintPath": "hint-POL2106.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=spL4Akp111M",
+      "paragraphCount": 30,
+      "wordCount": 547,
+      "importantCount": 14,
+      "excerpt": "คาบแรกของ POL2106 ปรัชญาการเมืองเบื้องต้น ภาคเรียนที่ 2 ปีการศึกษา 2569 เปิดด้วยการอธิบายรหัสและตำแหน่งของวิชาในหลักสูตร อาจารย์ศุภชัย ศุภผล อธิบายว่าในมหาวิทยาลัยทั่วไป รหัสขึ้นต้นด้วย 1 เช่น 1101 มักสื่อถึงวิชาเบื้องต้..."
+    },
     {
       "id": "POL2200-2026-11-30-video-01",
       "subject": "POL2200",

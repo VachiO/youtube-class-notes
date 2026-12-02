@@ -1,0 +1,32 @@
+URL: https://www.youtube.com/watch?v=spL4Akp111M
+Video title: POL 2106 วันที่ 1/12/69
+Subject: POL2106
+Class date: 2026-12-01
+Task folder: classes/POL2106/2026-12-01/video-01
+Created at: 2026-12-02T11:20:59
+Status: task folder created
+Video id: spL4Akp111M
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (spL4Akp111M.th.vtt)
+Raw transcript characters: 471043
+Original transcript characters: 39042
+
+Semester: 2-2569
+Archive page: https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/11269
+Identity verified against live archive date page and YouTube oEmbed title.
+Runtime verified for this chat: gpt-6.2-sol; reasoning effort high; one video.
+Thai automatic VTT downloaded successfully. The yt-dlp exit code refers to the separate English subtitle request returning 429. The Thai track was saved and used by the repository script. Last Thai cue ends at 01:01:27.832, mid-phrase; no missing speech was inferred.
+Split transcript-original into five original chunks before revising. Corrected Thai speech recognition and preserved conversational examples and class announcements. Verified spelling of the course lead against the university executive directory (https://ram.ru.ac.th/executives/). Unclear co-instructor spelling and tentative co-instructor count remain qualified.
+Wrote five matching summary chunks from the revised text, combined in teaching order. Audited each revised/summary pair sequentially with prompts/audit-summary-completeness.md. Rechecked anecdotes, methodology examples, philosophical comparisons, exact exam guidance, and the closing next-class announcement. Restored the lecturer's uncertain mention of the ideology-course code and the grading encouragement; no additional substantial omissions identified in the second pass.
+Class outline follows prompts/class-outline.md. Added course logistics, exam hints, and the term exam/events entry. Treated the suggested answer length as guidance and the sample prompts as examples. No official question count or exam date inferred.
+Status: transcript revision, detailed notes, completeness audit and class outline prepared.
