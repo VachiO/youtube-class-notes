@@ -40,13 +40,13 @@
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-02T09:43:20+00:00",
-    "datePages": 6,
-    "embeddedVideos": 25,
+    "checkedAt": "2026-12-03T09:26:19+00:00",
+    "datePages": 7,
+    "embeddedVideos": 26,
     "allowedVideos": 9,
     "remaining": [],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-02T09:43:20+00:00",
+  "updatedAt": "2026-12-03T09:26:19+00:00",
   "scanError": null
 }
