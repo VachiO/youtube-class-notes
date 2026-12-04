@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T09:40:20+00:00",
-  "totalLectures": 9,
+  "generatedAt": "2026-12-04T09:36:49+00:00",
+  "totalLectures": 10,
   "subjects": [
     {
       "code": "POL2200",
@@ -58,8 +58,9 @@
       "title": "การบริหารรัฐกิจเบื้องต้น",
       "order": 5,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-12-02",
         "2026-11-25"
       ],
       "readmePath": "readme-POL2300.md",
@@ -89,6 +90,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2300-2026-12-02-video-01",
+      "subject": "POL2300",
+      "courseTitle": "การบริหารรัฐกิจเบื้องต้น",
+      "noExam": false,
+      "date": "2026-12-02",
+      "dateLabelTh": "วันพุธที่ 2 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2300/2026-12-02/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2300/2026-12-02/class-outline.md",
+      "sourcePath": "classes/POL2300/2026-12-02/video-01/source.txt",
+      "transcriptPath": "classes/POL2300/2026-12-02/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2300.md",
+      "hintPath": "hint-POL2300.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=7q0U2NuM1nU",
+      "paragraphCount": 33,
+      "wordCount": 690,
+      "importantCount": 23,
+      "excerpt": "คาบที่สองของ POL2300 เริ่มเข้าสู่ตัวเนื้อหาหลังจากคาบแรกแนะนำภาพรวมไปแล้ว ผู้ที่ดูคลิปคาบแรกจะเห็นว่าตำราจัดเรื่องไว้หลายส่วน ชุดแรกเป็นพื้นฐานและวิวัฒนาการของการบริหารรัฐกิจ อาจารย์ให้เริ่มจากบทที่ 1 เพื่อให้รู้ว่าวิชาน..."
+    },
     {
       "id": "POL2128-2026-12-01-video-01",
       "subject": "POL2128",

@@ -1,0 +1,22 @@
+URL: https://www.youtube.com/watch?v=7q0U2NuM1nU
+Video title: POL2300   วันที่ 2/12/69
+Subject: POL2300
+Class date: 2026-12-02
+Task folder: classes/POL2300/2026-12-02/video-01
+Created at: 2026-12-04T16:30:15
+Status: task folder created
+Video id: 7q0U2NuM1nU
+yt-dlp exit code: 1
+yt-dlp stderr:
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (7q0U2NuM1nU.th.vtt)
+Raw transcript characters: 558941
+Original transcript characters: 49160
+
+The repository downloader retrieved the original Thai WebVTT after the English subtitle request returned HTTP 429. The Thai caption ends mid-sentence at 01:07:55.836 after both NPM and NPS had already been named.
+Split the original into six ordered chunks. Corrected identifiable caption errors while preserving utterance order, examples, announcements, and substantive spoken detail. Uncertain names and the ambiguous reference to “ปี 70” are marked.
+Compared the detailed Thai notes sequentially against the six revised chunks. Restored the two name readings with uncertainty markers, the ambiguous year reference, and the distinction between the caption cutoff and the complete list of next topics. Rechecked the full sequence, including the coffee-shop analogy, five forces, the four work domains, and the 3/4/5 ป. framework.
+Created the per-class outline and updated the course logistics, study guidance, and semester schedule. The recording added a reading focus for the next class. There was no new exam date, assignment, or score rule in the available caption.
