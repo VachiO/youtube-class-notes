@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:36:49+00:00",
+  "generatedAt": "2026-12-05T09:38:53+00:00",
   "semester": "2/2569",
   "totals": {
-    "taskFolders": 10,
-    "complete": 10,
+    "taskFolders": 11,
+    "complete": 11,
     "needsAttention": 0
   },
   "courses": [
@@ -12,10 +12,12 @@
       "code": "POL2104",
       "title": "POL2104",
       "personalExamStatus": "สอบ",
-      "taskCount": 0,
-      "completeCount": 0,
-      "latestClassDate": null,
-      "classDates": [],
+      "taskCount": 1,
+      "completeCount": 1,
+      "latestClassDate": "2026-12-03",
+      "classDates": [
+        "2026-12-03"
+      ],
       "readmePath": "readme-POL2104.md",
       "hintPath": "hint-POL2104.md"
     },
@@ -104,7 +106,7 @@
   ],
   "status": {
     "source": "exam-and-events-2-2569.md",
-    "updated": "4 ธันวาคม 2569",
+    "updated": "5 ธันวาคม 2569",
     "courses": [
       {
         "code": "POL2200",
@@ -140,6 +142,13 @@
         "exam": "สอบปลายภาค 100% ผู้สอนกล่าวถึงข้อสอบอัตนัย จำนวนข้อ ขอบเขต และวันสอบยังรอคำชี้แจง",
         "coursework": "ไม่มีคะแนนเก็บ",
         "notes": "ใช้ตำราปกสีส้ม ทบทวนบทที่ 1 เรื่องการเมืองกับการบริหาร แยกองค์การ งาน เงิน คน และเตรียมดูหลัก 3 ป. ในบทที่ 2"
+      },
+      {
+        "code": "POL2104",
+        "personalExamStatus": "ต้องสอบ",
+        "exam": "ปรนัย 100 ข้อ แต่ละข้อมี 5 ตัวเลือกและถูกเพียงข้อเดียว วัน เวลา และสถานที่สอบยังรอคำชี้แจง",
+        "coursework": "ยังไม่มีคำชี้แจงเรื่องควิซหรือคะแนนเก็บในคาบเปิด",
+        "notes": "วางสรุปเตรียมสอบไล่ไว้ท้ายวิชา ตรวจตารางนัดถัดไปหลังวันรัฐธรรมนูญ"
       },
       {
         "code": "POL2109",

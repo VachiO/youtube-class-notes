@@ -1,0 +1,28 @@
+URL: https://www.youtube.com/watch?v=GEaa2UgjeGg
+Video title: POL2104 วันที่ 3/12/69
+Subject: POL2104
+Class date: 2026-12-03
+Task folder: classes/POL2104/2026-12-03/video-01
+Created at: 2026-12-05T16:29:27
+Status: transcript, detailed study notes and class outline prepared
+Video id: GEaa2UgjeGg
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (GEaa2UgjeGg.th.vtt)
+Raw transcript characters: 557974
+Original transcript characters: 43210
+
+Thai WebVTT succeeded after HTTP 429 on the English subtitle request. The last caption ended at 01:35:17.554, during the closing Q&A invitation.
+Split the readable Thai captions into six original chunks and revised each in sequence. Corrected recognizable names, political-science terminology and broken caption boundaries. Retained uncertain readings when the captions did not support a confident correction.
+Wrote six summary chunks and audited them sequentially against the revised transcript. The second check restored the direct-democracy comparison, the explanation about national identities in Britain, and the prompts about monarchy and the Thai upper house. Preserved the photo examples, anecdotes, political observations and the closing schedule exchange.
+Exam format: 100 multiple-choice questions with five options and one correct answer. The instructor proposed a final review session. The recording does not give the exam date, place, scoring details or an exact next class date after Constitution Day.
+Separated incidental classroom claims from the assessed concepts. Checked the historical description of Magna Carta against the UK Parliament and the number of the Japanese constitutional article against the National Diet Library. Personal names missing or uncertain in the captions remain identified as such.
