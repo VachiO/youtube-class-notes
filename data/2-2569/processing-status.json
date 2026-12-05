@@ -53,24 +53,16 @@
       "subject": "POL2104",
       "classDate": "2026-12-03",
       "startedAt": "2026-12-05T09:29:13+00:00",
-      "status": "running"
+      "status": "succeeded",
+      "finishedAt": "2026-12-05T09:40:30+00:00"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-05T09:28:38+00:00",
+    "checkedAt": "2026-12-05T09:40:30+00:00",
     "datePages": 8,
     "embeddedVideos": 35,
     "allowedVideos": 12,
     "remaining": [
-      {
-        "videoId": "GEaa2UgjeGg",
-        "subject": "POL2104",
-        "classDate": "2026-12-03",
-        "title": "POL2104 วันที่ 3/12/69",
-        "url": "https://www.youtube.com/watch?v=GEaa2UgjeGg",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/31269",
-        "archiveDateRaw": "3/12/69"
-      },
       {
         "videoId": "d51DzJAscwU",
         "subject": "POL2109",
@@ -83,6 +75,6 @@
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-05T09:29:13+00:00",
+  "updatedAt": "2026-12-05T09:40:30+00:00",
   "scanError": null
 }
