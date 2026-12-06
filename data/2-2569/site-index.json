@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:38:53+00:00",
-  "totalLectures": 11,
+  "generatedAt": "2026-12-06T09:38:15+00:00",
+  "totalLectures": 12,
   "subjects": [
     {
       "code": "POL2200",
@@ -83,8 +83,9 @@
       "title": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
       "order": 7,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-12-03",
         "2026-11-26"
       ],
       "readmePath": "readme-POL2109.md",
@@ -92,6 +93,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2109-2026-12-03-video-01",
+      "subject": "POL2109",
+      "courseTitle": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
+      "noExam": false,
+      "date": "2026-12-03",
+      "dateLabelTh": "วันพฤหัสบดีที่ 3 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2109/2026-12-03/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2109/2026-12-03/class-outline.md",
+      "sourcePath": "classes/POL2109/2026-12-03/video-01/source.txt",
+      "transcriptPath": "classes/POL2109/2026-12-03/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2109.md",
+      "hintPath": "hint-POL2109.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=d51DzJAscwU",
+      "paragraphCount": 36,
+      "wordCount": 615,
+      "importantCount": 28,
+      "excerpt": "⚠️ คาบวันที่ 3 ธันวาคม 2569 ผู้สอนเปิดด้วยการถามว่าคาบก่อนหน้าของอาจารย์สุพลพูดถึงข้อสอบหรือไม่ และผู้เรียนชอบปรนัยเพราะเลือกคำตอบได้ใช่หรือไม่ สำหรับ POL2109 รูปแบบสอบยังอยู่ระหว่างหารือกับกรรมการผู้ดูแลหลักสูตร ผู้สอนพ..."
+    },
     {
       "id": "POL2104-2026-12-03-video-01",
       "subject": "POL2104",

@@ -1,0 +1,29 @@
+URL: https://www.youtube.com/watch?v=d51DzJAscwU
+Video title: POL2109  วันที่ 3/12/69
+Subject: POL2109
+Class date: 2026-12-03
+Task folder: classes/POL2109/2026-12-03/video-01
+Created at: 2026-12-06T16:31:13
+Status: task folder created
+Video id: d51DzJAscwU
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (d51DzJAscwU.th.vtt)
+Raw transcript characters: 493025
+Original transcript characters: 38015
+
+Processing complete for video d51DzJAscwU, POL2109, class date 2026-12-03.
+The English subtitle request returned HTTP 429; the Thai-original WebVTT fallback succeeded in the same retrieval. The final cue ends at 01:26:40.448 after the closing remarks.
+Split the 38,015-character readable source into five original chunks before revision. Corrected evident caption errors conservatively in matching revised chunks, retained speaking order, and marked unclear phrases where a confident correction was unavailable. Some school and institution examples are the lecturer's own descriptions; notes attribute those to the lecture.
+Audited all five Thai summary sections in sequence against the revised transcript. The second review checked the tentative exam-format timetable, example marks versus announced grades, audit and vote-buying anecdotes, role of the provincial treasury, both village-funding examples, and the opening and closing remarks. Restored or clarified these details in place. The summary contains 21,085 characters against 39,285 revised characters. Thai prose uses natural spacing.
+The full name of the researcher introduced as Vincent is unclear. The exact exam format, number of questions, passing mark, and next class date were not established in this recording.
+Created the course-date outline and updated course logistics, exam guidance and semester events.
