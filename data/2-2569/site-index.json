@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T09:38:15+00:00",
-  "totalLectures": 12,
+  "generatedAt": "2026-12-08T09:39:59+00:00",
+  "totalLectures": 13,
   "subjects": [
     {
       "code": "POL2200",
@@ -33,8 +33,9 @@
       "title": "ปรัชญาการเมืองเบื้องต้น",
       "order": 3,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-12-08",
         "2026-12-01"
       ],
       "readmePath": "readme-POL2106.md",
@@ -93,6 +94,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2106-2026-12-08-video-01",
+      "subject": "POL2106",
+      "courseTitle": "ปรัชญาการเมืองเบื้องต้น",
+      "noExam": false,
+      "date": "2026-12-08",
+      "dateLabelTh": "วันอังคารที่ 8 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2106/2026-12-08/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2106/2026-12-08/class-outline.md",
+      "sourcePath": "classes/POL2106/2026-12-08/video-01/source.txt",
+      "transcriptPath": "classes/POL2106/2026-12-08/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2106.md",
+      "hintPath": "hint-POL2106.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=QvQXZTmz6xc",
+      "paragraphCount": 23,
+      "wordCount": 423,
+      "importantCount": 11,
+      "excerpt": "คาบนี้ต่อจากบทที่ 1 ซึ่งปูความหมาย ที่มา และความแตกต่างระหว่างปรัชญาการเมืองกับศัพท์ใกล้เคียง บทที่ 2 เข้าสู่คำถามอมตะข้อแรกว่า “ทำไมเราต้องอยู่ในสังคมการเมือง” ผู้สอนใช้ Political Society (สังคมการเมือง) เป็นคำกลางเพื่อ..."
+    },
     {
       "id": "POL2109-2026-12-03-video-01",
       "subject": "POL2109",

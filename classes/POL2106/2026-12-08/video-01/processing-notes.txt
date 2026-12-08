@@ -1,0 +1,26 @@
+URL: https://www.youtube.com/watch?v=QvQXZTmz6xc
+Video title: POL2106 วันที่ 8/12/69
+Subject: POL2106
+Class date: 2026-12-08
+Task folder: classes/POL2106/2026-12-08/video-01
+Created at: 2026-12-08T16:33:12
+Status: task folder created
+Video id: QvQXZTmz6xc
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (QvQXZTmz6xc.th.vtt)
+Raw transcript characters: 459487
+Original transcript characters: 40168
+
+Completed with the Thai YouTube WebVTT track. The English request returned HTTP 429, but the Thai caption file was available from the same run. Last cue ends at 01:03:20.039 during the lecturer’s closing. Caption timing alone does not confirm audio coverage.
+Split original into five source chunks, corrected the Thai transcript in source order, then wrote five summary chunks. Compared the notes sequentially against the revised transcript with the completeness prompt and restored the direction to annotate the textbook and the context of the convenience-store example. Preserved spoken examples, researcher names, the lecture's two explanations and exam-related phrasing. The Japanese word-order explanation is marked as unconfirmed, as in the lecture.
+Created the course-date outline and updated the course logistics, exam hints and term event notes. The lecture adds study guidance, with no new exam date, question count, score rule, quiz or assignment.
