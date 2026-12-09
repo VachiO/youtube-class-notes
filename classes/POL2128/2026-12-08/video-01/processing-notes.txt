@@ -1,0 +1,28 @@
+URL: https://www.youtube.com/watch?v=x3c-maWCWvw
+Video title: POL 2128 วันที่ 8/12/69
+Subject: POL2128
+Class date: 2026-12-08
+Task folder: C:\Users\Admin\.codex\worktrees\semester-2-2569\youtube-class-notes\classes\POL2128\2026-12-08\video-01
+Created at: 2026-12-09T16:34:25
+Status: task folder created
+Video id: x3c-maWCWvw
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (x3c-maWCWvw.th.vtt)
+Raw transcript characters: 634491
+Original transcript characters: 55347
+
+Quality checks: Thai-original WebVTT reached the closing at 01:55:18.887. The English subtitle HTTP 429 did not prevent retrieval of Thai captions.
+Split into 7 source chunks. Reviewed each in order and corrected contextual spellings, terms and obvious recognition errors. The revised transcript retains the source's spoken order and uncertain passages.
+Wrote 7 Thai lecture-note chunks and audited them sequentially against the revised transcript. Restored the voting-booth demonstration, chronology ambiguities, alternative no-confidence scenario and the difference between plurality and crossing a threshold. Rechecked the merged sections against the source.
+Preserved the 2549 and 2557 cases, campaign examples, election-system taxonomy, teaching examples and closing schedule. Political forecasts, disputed claims, uncertain dates and illustrative headcounts or thresholds are attributed and marked where relevant.
+Created the course-date outline and updated course logistics, study guidance and the semester event record. No new exam date, quiz, assignment or scoring rule was announced.
