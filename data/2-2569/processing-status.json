@@ -73,16 +73,34 @@
       "startedAt": "2026-12-08T09:32:55+00:00",
       "status": "succeeded",
       "finishedAt": "2026-12-08T09:41:39+00:00"
+    },
+    {
+      "id": "0d4323697e6341bc891a30ddfae27a5b",
+      "videoId": "x3c-maWCWvw",
+      "subject": "POL2128",
+      "classDate": "2026-12-08",
+      "startedAt": "2026-12-09T09:34:09+00:00",
+      "status": "running"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-08T09:41:39+00:00",
+    "checkedAt": "2026-12-09T09:33:26+00:00",
     "datePages": 9,
-    "embeddedVideos": 36,
-    "allowedVideos": 13,
-    "remaining": [],
+    "embeddedVideos": 39,
+    "allowedVideos": 14,
+    "remaining": [
+      {
+        "videoId": "x3c-maWCWvw",
+        "subject": "POL2128",
+        "classDate": "2026-12-08",
+        "title": "POL 2128 วันที่ 8/12/69",
+        "url": "https://www.youtube.com/watch?v=x3c-maWCWvw",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/81269",
+        "archiveDateRaw": "8/12/69"
+      }
+    ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-08T09:41:39+00:00",
+  "updatedAt": "2026-12-09T09:34:09+00:00",
   "scanError": null
 }
