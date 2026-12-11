@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T09:41:43+00:00",
-  "totalLectures": 14,
+  "generatedAt": "2026-12-11T09:39:17+00:00",
+  "totalLectures": 15,
   "subjects": [
     {
       "code": "POL2200",
@@ -60,8 +60,9 @@
       "title": "การบริหารรัฐกิจเบื้องต้น",
       "order": 5,
       "noExam": false,
-      "lectureCount": 2,
+      "lectureCount": 3,
       "dates": [
+        "2026-12-09",
         "2026-12-02",
         "2026-11-25"
       ],
@@ -95,6 +96,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2300-2026-12-09-video-01",
+      "subject": "POL2300",
+      "courseTitle": "การบริหารรัฐกิจเบื้องต้น",
+      "noExam": false,
+      "date": "2026-12-09",
+      "dateLabelTh": "วันพุธที่ 9 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2300/2026-12-09/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2300/2026-12-09/class-outline.md",
+      "sourcePath": "classes/POL2300/2026-12-09/video-01/source.txt",
+      "transcriptPath": "classes/POL2300/2026-12-09/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2300.md",
+      "hintPath": "hint-POL2300.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=6OYMgWMmXyQ",
+      "paragraphCount": 40,
+      "wordCount": 838,
+      "importantCount": 30,
+      "excerpt": "บทที่ 2 ว่าด้วยกระบวนทัศน์ของการบริหารรัฐกิจในยุคคลาสสิก เป็นบทคู่กับบทที่ 10 ซึ่งจะพาไปดูแนวคิดในยุคใหม่ ในบทที่ 2 มีทั้งที่มาของคำว่ากระบวนทัศน์ ลักษณะของกระบวนทัศน์ และรายละเอียดของแต่ละยุค ⚠️ ผู้สอนให้จับสาระสำคัญที่..."
+    },
     {
       "id": "POL2128-2026-12-08-video-01",
       "subject": "POL2128",
