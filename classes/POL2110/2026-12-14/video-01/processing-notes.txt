@@ -1,0 +1,11 @@
+URL: https://www.youtube.com/watch?v=5UUDzSm7I54
+Video title: POL2110 วันที่ 14/12/69
+Subject: POL2110
+Class date: 2026-12-14
+Task folder: classes/POL2110/2026-12-14/video-01
+Status: Captions, revised transcript, audited lecture notes and class outline completed.
+
+Thai automatic WebVTT was retrieved using yt-dlp. The English subtitle request returned HTTP 429 during the same invocation; the Thai file was usable. Its final cue ends at 01:23:50.267, after the closing and next-week reminder. The raw WebVTT and readable untimed captions are preserved.
+The readable transcript was split before correction into six chunks. Revised chunks preserve the order, questions, examples and digressions. Corrected recognizable ASR errors and marked unclear wording where the exact text mattered. No outside material was added as lecture speech.
+Compared each summary chunk against the revised transcript in teaching order. Rechecked the archive-map examples, agriculture examples, ritual digressions, alternative hypotheses, Ramayana variants, social functions and divine functions, cross-caste marriage, final questions, and the next class. Restored details where needed. The notes preserve uncertainty around Indus history, specific claims made in lecture, and the teacher's quick lookup of Modi's caste and biography.
+Next week indicates 2026-12-21 by the usual Monday schedule; the lecturer did not specify a calendar date. The class gave no new exam format, graded work, quiz, or submission deadline. The earlier confirmed exam hint on the term วรรณะ remains applicable.
