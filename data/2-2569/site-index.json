@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T09:41:35+00:00",
-  "totalLectures": 16,
+  "generatedAt": "2026-12-16T09:44:30+00:00",
+  "totalLectures": 17,
   "subjects": [
     {
       "code": "POL2200",
@@ -34,8 +34,9 @@
       "title": "ปรัชญาการเมืองเบื้องต้น",
       "order": 3,
       "noExam": false,
-      "lectureCount": 2,
+      "lectureCount": 3,
       "dates": [
+        "2026-12-15",
         "2026-12-08",
         "2026-12-01"
       ],
@@ -97,6 +98,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2106-2026-12-15-video-01",
+      "subject": "POL2106",
+      "courseTitle": "ปรัชญาการเมืองเบื้องต้น",
+      "noExam": false,
+      "date": "2026-12-15",
+      "dateLabelTh": "วันอังคารที่ 15 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2106/2026-12-15/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2106/2026-12-15/class-outline.md",
+      "sourcePath": "classes/POL2106/2026-12-15/video-01/source.txt",
+      "transcriptPath": "classes/POL2106/2026-12-15/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2106.md",
+      "hintPath": "hint-POL2106.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=VtmfY5yRKWo",
+      "paragraphCount": 28,
+      "wordCount": 466,
+      "importantCount": 21,
+      "excerpt": "คาบนี้เข้าสู่บทที่ 3 ของปรัชญาการเมืองเบื้องต้นว่าด้วยเหตุใดเราต้องเชื่อฟังกฎหมาย จุดตั้งต้นคือคำตอบที่มักนึกถึงก่อนว่า ถ้าไม่เชื่อฟังก็จะถูกตำรวจจับ ผู้สอนชวนถามต่อว่าทำไมเราจึงกลัวถูกจับ จำเป็นต้องกลัวหรือไม่ และผู้ใดม..."
+    },
     {
       "id": "POL2110-2026-12-14-video-01",
       "subject": "POL2110",

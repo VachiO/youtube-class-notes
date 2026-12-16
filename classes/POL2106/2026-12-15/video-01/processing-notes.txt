@@ -1,0 +1,28 @@
+URL: https://www.youtube.com/watch?v=VtmfY5yRKWo
+Video title: POL 2106 วันที่ 15/12/69
+Subject: POL2106
+Class date: 2026-12-15
+Task folder: classes/POL2106/2026-12-15/video-01
+Created at: 2026-12-16T16:37:38
+Status: task folder created
+Video id: VtmfY5yRKWo
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (VtmfY5yRKWo.th.vtt)
+Raw transcript characters: 495276
+Original transcript characters: 40281
+
+Status: study files prepared for publication
+Caption coverage: Thai automatic WebVTT 00:00:00.400 through 01:01:43.132. The Thai track contains the closing remarks. The English request returned HTTP 429 and the Thai file was usable.
+Revision: split at 9,000 characters into five chunks, then corrected recognition errors, repeated filler and names with the lecture context while retaining the order and spoken detail. The revised file retains unclear passages as such. No audio was used to reconstruct unavailable words.
+Completeness audit: compared all five revised chunks and notes in sequence. Restored the scope of coercion in Hobbes, the details around the hemlock example, the instructor's comparison with neighboring countries, and Creon's relation to the succession. Checked anecdotes, qualifications, examples and reading guidance again before joining the five notes chunks. Alleged legal details in classroom anecdotes remain attributed to the lecture.
+Course guidance: chapter 3 begins here. The instructor may show the book next time. No new quiz, assignment, score rule, or confirmed next-class date was stated.
