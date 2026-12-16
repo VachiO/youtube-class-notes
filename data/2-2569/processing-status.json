@@ -107,27 +107,18 @@
       "subject": "POL2106",
       "classDate": "2026-12-15",
       "startedAt": "2026-12-16T09:37:21+00:00",
-      "status": "running"
+      "status": "succeeded",
+      "finishedAt": "2026-12-16T09:46:34+00:00"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-16T09:36:03+00:00",
+    "checkedAt": "2026-12-16T09:46:34+00:00",
     "datePages": 12,
     "embeddedVideos": 49,
     "allowedVideos": 17,
-    "remaining": [
-      {
-        "videoId": "VtmfY5yRKWo",
-        "subject": "POL2106",
-        "classDate": "2026-12-15",
-        "title": "POL 2106 วันที่ 15/12/69",
-        "url": "https://www.youtube.com/watch?v=VtmfY5yRKWo",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/151269",
-        "archiveDateRaw": "15/12/69"
-      }
-    ],
+    "remaining": [],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-16T09:37:21+00:00",
+  "updatedAt": "2026-12-16T09:46:34+00:00",
   "scanError": null
 }
