@@ -1,0 +1,28 @@
+URL: https://www.youtube.com/watch?v=XXhWHZmrMxI
+Video title: POL2128   วันที่ 15/12/69
+Subject: POL2128
+Class date: 2026-12-15
+Task folder: classes/POL2128/2026-12-15/video-01
+Created at: 2026-12-18T16:32:40
+Status: task folder created
+Video id: XXhWHZmrMxI
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (XXhWHZmrMxI.th.vtt)
+Raw transcript characters: 493681
+Original transcript characters: 42088
+
+Coverage: Thai auto-caption WebVTT retrieved, with the final cue at 01:34:04.114 during the instructor's closing preview. The English caption request returned HTTP 429; the existing Thai track supplied the transcript. No replacement recording or caption download was used.
+
+Editorial workflow: Five original chunks were revised in sequence and checked against the captions. The Thai notes were checked paragraph by paragraph using prompts/audit-summary-completeness.md. The review restored the turnout denominator distinction, the minor-party examples, the speaker's qualification about the party-switching time limit, the 2550 correction, and the end-of-class Block Vote example. The corrected transcript and detailed notes were assembled in chunk order. The date outline follows prompts/class-outline.md. Course logistics and exam preparation were updated in readme-POL2128.md, hint-POL2128.md and exam-and-events-2-2569.md.
+
+Uncertainties: The lecture's UK seat counts differ between the opening example and closing recap. The legal time period for finding a new party was recalled tentatively by the speaker. Some later names, party labels and political anecdotes were transcribed unclearly. The notes flag these passages and attribute remarks without treating disputed details as independently established. The next meeting was stated as next week; 22 December 2569 is based on the normal Tuesday schedule.
