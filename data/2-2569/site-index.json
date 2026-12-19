@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T09:41:22+00:00",
-  "totalLectures": 18,
+  "generatedAt": "2026-12-19T09:42:28+00:00",
+  "totalLectures": 19,
   "subjects": [
     {
       "code": "POL2200",
@@ -77,8 +77,9 @@
       "title": "POL2104",
       "order": 6,
       "noExam": false,
-      "lectureCount": 1,
+      "lectureCount": 2,
       "dates": [
+        "2026-12-17",
         "2026-12-03"
       ],
       "readmePath": "readme-POL2104.md",
@@ -99,6 +100,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2104-2026-12-17-video-01",
+      "subject": "POL2104",
+      "courseTitle": "POL2104",
+      "noExam": false,
+      "date": "2026-12-17",
+      "dateLabelTh": "วันพฤหัสบดีที่ 17 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2104/2026-12-17/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2104/2026-12-17/class-outline.md",
+      "sourcePath": "classes/POL2104/2026-12-17/video-01/source.txt",
+      "transcriptPath": "classes/POL2104/2026-12-17/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2104.md",
+      "hintPath": "hint-POL2104.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=8cFB__uvC_Q",
+      "paragraphCount": 34,
+      "wordCount": 776,
+      "importantCount": 17,
+      "excerpt": "ต้นคาบทบทวนความหมายของพรรคการเมืองจากคาบก่อน ออสติน แรนนีย์ (Austin Ranney) และวิลล์มัวร์ เคนดัลล์ (Willmoore Kendall) อธิบายว่ากลุ่มบุคคลหลายกลุ่มมารวมกัน คัดคนลงสมัครและหวังชนะเลือกตั้ง เมื่อชนะก็เข้าควบคุมการดำเนินงาน..."
+    },
     {
       "id": "POL2128-2026-12-15-video-01",
       "subject": "POL2128",

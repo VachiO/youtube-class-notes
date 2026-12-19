@@ -1,0 +1,22 @@
+POL2104 พรรคการเมืองและกลุ่มผลประโยชน์
+Class date: 2026-12-17
+YouTube video: 8cFB__uvC_Q
+Source validated against the active semester archive and the YouTube title before processing.
+
+Caption capture
+- One invocation of scripts/get_youtube_transcript.py after the durable journal start. yt-dlp reported HTTP 429 for the English track and saved the Thai WebVTT used for the raw and readable transcripts.
+- The final WebVTT cue ends at 01:50:36.845, after the invitation for questions and closing exchange.
+
+Revision and audit
+- Split the readable transcript into six chunks. Corrected clearly identifiable names, political terminology and speech-recognition errors in sequence. Retained distinct utterances, examples and digressions. Marked uncertain readings where the recording text was ambiguous.
+- Reviewed the six source–revision–summary sequences against prompts/audit-summary-completeness.md. Recovered comparison examples, the Washington and U.S. midterm digression, UK religious and institutional examples, and the five single-party examples through the closing account of Sun Yat-sen and the PRC.
+- Kept speculative and internally inconsistent statements attributed, especially contemporary political claims and counts, disputed chronology and uncertain names. Distinguished the two exam-adjacent remarks: Mussolini's name was called potentially useful for the exam, while the question about Thai party origins was for reflection. The lecture introduced three single-party types and only developed the first in this recording.
+- Class outline follows the lecture order. Course notes and term agenda distinguish the 17 December study guidance from the assessment format given in the opening class. No new exam date, quiz, assignment, points or next class date was stated.
+
+Name and chronology checks for the lecture notes
+- Avery Leiserson, Parties and Politics (1958), and Austin Ranney with Willmoore Kendall: https://ci.nii.ac.jp/ncid/BA02832143 and https://ci.nii.ac.jp/author/DA00297613?p=3
+- Joseph LaPalombara and Myron Weiner: https://press.princeton.edu/books/hardcover/9780691648491/political-parties-and-political-development-spd-6
+- Club breton and the Jacobins as French groups: https://www.larousse.fr/encyclopedie/divers/Jacobins/125450
+- UK Parliament's timeline of its two houses: https://www.parliament.uk/business/lords/lords-history/history-of-the-lords/
+- Dissolution of the Soviet Union in 1991: https://history.state.gov/departmenthistory/short-history/berlinwall
+- Sun Yat-sen's medical qualification in 1892: https://www.alumni.hku.hk/gwhk/ch2.pdf#page=13

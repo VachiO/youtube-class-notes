@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:41:22+00:00",
+  "generatedAt": "2026-12-19T09:42:28+00:00",
   "semester": "2/2569",
   "totals": {
-    "taskFolders": 18,
-    "complete": 18,
+    "taskFolders": 19,
+    "complete": 19,
     "needsAttention": 0
   },
   "courses": [
@@ -12,10 +12,11 @@
       "code": "POL2104",
       "title": "POL2104",
       "personalExamStatus": "สอบ",
-      "taskCount": 1,
-      "completeCount": 1,
-      "latestClassDate": "2026-12-03",
+      "taskCount": 2,
+      "completeCount": 2,
+      "latestClassDate": "2026-12-17",
       "classDates": [
+        "2026-12-17",
         "2026-12-03"
       ],
       "readmePath": "readme-POL2104.md",
@@ -113,7 +114,7 @@
   ],
   "status": {
     "source": "exam-and-events-2-2569.md",
-    "updated": "18 ธันวาคม 2569",
+    "updated": "19 ธันวาคม 2569",
     "courses": [
       {
         "code": "POL2200",
@@ -155,7 +156,7 @@
         "personalExamStatus": "ต้องสอบ",
         "exam": "ปรนัย 100 ข้อ แต่ละข้อมี 5 ตัวเลือกและถูกเพียงข้อเดียว วัน เวลา และสถานที่สอบยังรอคำชี้แจง",
         "coursework": "ยังไม่มีคำชี้แจงเรื่องควิซหรือคะแนนเก็บในคาบเปิด",
-        "notes": "วางสรุปเตรียมสอบไล่ไว้ท้ายวิชา ตรวจตารางนัดถัดไปหลังวันรัฐธรรมนูญ"
+        "notes": "วางสรุปเตรียมสอบไล่ไว้ท้ายวิชา วันที่ 17 ธันวาคม ผู้สอนชี้ว่าชื่อมุสโสลินีอาจช่วยในการสอบ ขอบเขตเฉพาะยังรอคำชี้แจง"
       },
       {
         "code": "POL2109",
