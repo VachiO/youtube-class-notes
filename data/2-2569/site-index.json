@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T09:42:28+00:00",
-  "totalLectures": 19,
+  "generatedAt": "2026-12-20T09:42:55+00:00",
+  "totalLectures": 20,
   "subjects": [
     {
       "code": "POL2200",
@@ -90,8 +90,9 @@
       "title": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
       "order": 7,
       "noExam": false,
-      "lectureCount": 2,
+      "lectureCount": 3,
       "dates": [
+        "2026-12-17",
         "2026-12-03",
         "2026-11-26"
       ],
@@ -100,6 +101,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2109-2026-12-17-video-01",
+      "subject": "POL2109",
+      "courseTitle": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
+      "noExam": false,
+      "date": "2026-12-17",
+      "dateLabelTh": "วันพฤหัสบดีที่ 17 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2109/2026-12-17/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2109/2026-12-17/class-outline.md",
+      "sourcePath": "classes/POL2109/2026-12-17/video-01/source.txt",
+      "transcriptPath": "classes/POL2109/2026-12-17/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2109.md",
+      "hintPath": "hint-POL2109.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=3E5GiuLpdsc",
+      "paragraphCount": 33,
+      "wordCount": 510,
+      "importantCount": 21,
+      "excerpt": "ผู้สอนเริ่มด้วยการขอดูตารางว่าเหลือคาบอีกกี่ครั้งเพื่อเตรียมการสอน ขอเซ็นชื่อและหากระดาษ A4 ก่อนย้อนกลับมาอธิบายภาพรวมของท้องถิ่น โครงสร้างแบ่งเป็นสามส่วน ฝ่ายนิติบัญญัติคือสภาท้องถิ่น มีหน้าที่ดูแลและอภิปราย ฝ่ายบริหารค..."
+    },
     {
       "id": "POL2104-2026-12-17-video-01",
       "subject": "POL2104",

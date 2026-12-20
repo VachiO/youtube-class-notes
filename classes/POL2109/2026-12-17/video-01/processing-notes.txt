@@ -1,0 +1,27 @@
+URL: https://www.youtube.com/watch?v=3E5GiuLpdsc
+Video title: POL2109   วันที่ 17/12/69
+Subject: POL2109
+Class date: 2026-12-17
+Task folder: C:\Users\Admin\.codex\worktrees\semester-2-2569\youtube-class-notes\classes\POL2109\2026-12-17\video-01
+Created at: 2026-12-20T16:35:37
+Status: task folder created
+Video id: 3E5GiuLpdsc
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (3E5GiuLpdsc.th.vtt)
+Raw transcript characters: 275314
+Original transcript characters: 23722
+
+Caption retrieval: one script invocation for the fixed video ID. Original Thai automatic WebVTT was usable despite HTTP 429 for the English subtitle track. Last displayed cue ends at 01:03:10.292 during class closing. The raw WebVTT retains source whitespace.
+Revision: split into 3 original chunks, corrected consecutive Thai transcript chunks, and assembled transcript-revised.txt. Marked uncertain names, numbers, and unclear audio. Line wrapping from rolling captions was joined at sentence boundaries.
+Completeness review: compared each revised chunk with its detailed summary, then reviewed against the combined notes in lecture order. Checked the Pattaya chain of command, fiscal examples and school support, personnel concepts, instructor anecdotes, historical period boundaries, and final questions and next-class guidance. Kept historical claims, allegations, and lecturer evaluations attributed to the lecture. The proposal for mixed exam formats is pending and the prior course's score comments do not apply to POL2109.
+Deliverables: detailed Thai notes, class outline, course logistics, exam guidance, term agenda, and generated semester indexes.
