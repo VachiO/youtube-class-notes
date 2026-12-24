@@ -152,24 +152,16 @@
       "subject": "POL2110",
       "classDate": "2026-12-21",
       "startedAt": "2026-12-24T09:36:38+00:00",
-      "status": "running"
+      "status": "succeeded",
+      "finishedAt": "2026-12-24T09:48:39+00:00"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-24T09:35:38+00:00",
+    "checkedAt": "2026-12-24T09:48:38+00:00",
     "datePages": 16,
     "embeddedVideos": 71,
     "allowedVideos": 25,
     "remaining": [
-      {
-        "videoId": "hoiraI9cVAA",
-        "subject": "POL2110",
-        "classDate": "2026-12-21",
-        "title": "POL 2110 วันที่  21/12/69",
-        "url": "https://www.youtube.com/watch?v=hoiraI9cVAA",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/211269",
-        "archiveDateRaw": "21/12/69"
-      },
       {
         "videoId": "NAvb-cUcmY4",
         "subject": "POL2200",
@@ -209,6 +201,6 @@
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-24T09:36:38+00:00",
+  "updatedAt": "2026-12-24T09:48:39+00:00",
   "scanError": null
 }
