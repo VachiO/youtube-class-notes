@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T09:42:55+00:00",
-  "totalLectures": 20,
+  "generatedAt": "2026-12-24T09:45:38+00:00",
+  "totalLectures": 21,
   "subjects": [
     {
       "code": "POL2200",
@@ -20,8 +20,9 @@
       "title": "ทฤษฎีและจริยธรรมทางการเมืองตะวันออก",
       "order": 2,
       "noExam": false,
-      "lectureCount": 3,
+      "lectureCount": 4,
       "dates": [
+        "2026-12-21",
         "2026-12-14",
         "2026-11-30",
         "2026-11-23"
@@ -101,6 +102,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2110-2026-12-21-video-01-v2",
+      "subject": "POL2110",
+      "courseTitle": "ทฤษฎีและจริยธรรมทางการเมืองตะวันออก",
+      "noExam": false,
+      "date": "2026-12-21",
+      "dateLabelTh": "วันจันทร์ที่ 21 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01-v2",
+      "videoNumber": 1,
+      "version": 2,
+      "summaryPath": "classes/POL2110/2026-12-21/video-01-v2/lecture-summary.txt",
+      "outlinePath": "classes/POL2110/2026-12-21/class-outline.md",
+      "sourcePath": "classes/POL2110/2026-12-21/video-01-v2/source.txt",
+      "transcriptPath": "classes/POL2110/2026-12-21/video-01-v2/transcript-revised.txt",
+      "readmePath": "readme-POL2110.md",
+      "hintPath": "hint-POL2110.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=hoiraI9cVAA",
+      "paragraphCount": 40,
+      "wordCount": 686,
+      "importantCount": 30,
+      "excerpt": "คาบนี้ต่อจากการปูพื้นเรื่องอินเดียในสัปดาห์ก่อน ผู้สอนทบทวนภาพอินเดียโบราณที่มีความหลากหลายทางวัฒนธรรม โดยอธิบายผ่านแบบจำลองอารยันเข้ามาในพื้นที่ของดราวิเดียน และคนที่อยู่เดิมต้องหาวิธีอยู่ร่วมกับผู้มาใหม่ ในการอ่านแบบรั..."
+    },
     {
       "id": "POL2109-2026-12-17-video-01",
       "subject": "POL2109",

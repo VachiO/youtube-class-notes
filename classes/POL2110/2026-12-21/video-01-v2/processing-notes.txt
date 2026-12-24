@@ -1,0 +1,31 @@
+URL: https://www.youtube.com/watch?v=hoiraI9cVAA
+Video title: POL 2110 วันที่  21/12/69
+Subject: POL2110
+Class date: 2026-12-21
+Task folder: classes/POL2110/2026-12-21/video-01-v2/
+Created at: 2026-12-24T16:37:23
+Status: task folder created
+Video id: hoiraI9cVAA
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (hoiraI9cVAA.th.vtt)
+Raw transcript characters: 584603
+Original transcript characters: 51488
+
+การตรวจคำบรรยายและสรุป
+
+- ตรวจชื่อคลิป รหัสวิชา และวันเรียนกับหน้าคลังภาค 2/2569 คำบรรยายภาษาไทยรูปแบบ WebVTT มีเนื้อหาถึงคำลาท้ายคลิปที่ประมาณ 01:25:03 ส่วนซับภาษาอังกฤษติด HTTP 429
+- แยกคำบรรยายออกเป็น 6 ช่วง แก้คำเพี้ยน เช่น มนูธรรมศาสตร์ กลียุค ทวาปรยุค ศูทร วานปรัสถ์ สันยาสี และทัณฑะ คงลำดับและเนื้อหาไว้ ตรวจรูปศัพท์หรือทำหมายเหตุเมื่อบริบทบอกว่าลำดับหรือคำพูดอาจคลาดเคลื่อน
+- เทียบสรุปกับบทถอดเสียงทั้ง 6 ช่วงตามลำดับ ตรวจคำถามในชั้น อุปมาคิวโรงพยาบาล ตำนานสงกรานต์ ตัวอย่างลานพ่อขุน คฤหัสถ์กับสังคมสูงวัย โทษกายกับชื่อเสียง เงื่อนไขการใช้ทัณฑะ และนัดเรียนท้ายคลิป เติมข้อชี้แจงว่าการเรียกวัวสามขาในคาบสลับกับหมายเลขยุคหนึ่งช่วง และตรวจซ้ำให้สรุป สรุปแบบหัวข้อ และแนวสอบสอดคล้องกับบริบทที่ทวน
+- ตรวจมนูธรรมศาสตร์ 1.86 เรื่องคำว่า dāna, 8.337–338 เรื่องตัวคูณความรับผิด และ 7.21 เรื่องของประกอบพิธี เพิ่มข้อสังเกตในตำแหน่งที่เกี่ยวข้องในสรุป เลขอายุและเหตุการณ์ร่วมสมัยที่ผู้สอนยกเป็นอุปมาคงสถานะไว้ตามบริบท
+- สรุปละเอียด 23,327 อักขระ หรือประมาณร้อยละ 45 ของข้อความถอดเสียงแก้ไข ใช้ภาษาไทยตามธรรมชาติและไม่ตัดคำเพื่อเพิ่มจำนวน รายการสรุปแบบหัวข้อมี 55 บรรทัด
+- แนวสอบ: อาศรม 4 มีแนวโน้มออก ข้อสอบไม่กำหนดให้จำชื่อสี่ยุค นัดพบ 28 ธันวาคม 2569 หัวข้อความขัดกันของระเบียบในมหากาพย์
