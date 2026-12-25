@@ -154,13 +154,21 @@
       "startedAt": "2026-12-24T09:36:38+00:00",
       "status": "succeeded",
       "finishedAt": "2026-12-24T09:48:39+00:00"
+    },
+    {
+      "id": "1c3fd101e7904bbeaaaab52dcfd19ffa",
+      "videoId": "NAvb-cUcmY4",
+      "subject": "POL2200",
+      "classDate": "2026-12-21",
+      "startedAt": "2026-12-25T09:37:49+00:00",
+      "status": "running"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-24T09:48:38+00:00",
-    "datePages": 16,
-    "embeddedVideos": 71,
-    "allowedVideos": 25,
+    "checkedAt": "2026-12-25T09:36:24+00:00",
+    "datePages": 17,
+    "embeddedVideos": 75,
+    "allowedVideos": 27,
     "remaining": [
       {
         "videoId": "NAvb-cUcmY4",
@@ -197,10 +205,28 @@
         "url": "https://www.youtube.com/watch?v=vAbWReuW0jI",
         "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/231269",
         "archiveDateRaw": "23/12/69"
+      },
+      {
+        "videoId": "5gbMnOu-fUY",
+        "subject": "POL2104",
+        "classDate": "2026-12-24",
+        "title": "POL2104 วันที่ 24/12/69",
+        "url": "https://www.youtube.com/watch?v=5gbMnOu-fUY",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/241269",
+        "archiveDateRaw": "24/12/69"
+      },
+      {
+        "videoId": "WHBQtEFXwa0",
+        "subject": "POL2109",
+        "classDate": "2026-12-24",
+        "title": "POL2109 วันที่ 24/12/69",
+        "url": "https://www.youtube.com/watch?v=WHBQtEFXwa0",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/241269",
+        "archiveDateRaw": "24/12/69"
       }
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-24T09:48:39+00:00",
+  "updatedAt": "2026-12-25T09:37:49+00:00",
   "scanError": null
 }
