@@ -161,24 +161,16 @@
       "subject": "POL2200",
       "classDate": "2026-12-21",
       "startedAt": "2026-12-25T09:37:49+00:00",
-      "status": "running"
+      "status": "succeeded",
+      "finishedAt": "2026-12-25T09:51:44+00:00"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-25T09:36:24+00:00",
+    "checkedAt": "2026-12-25T09:51:44+00:00",
     "datePages": 17,
     "embeddedVideos": 75,
     "allowedVideos": 27,
     "remaining": [
-      {
-        "videoId": "NAvb-cUcmY4",
-        "subject": "POL2200",
-        "classDate": "2026-12-21",
-        "title": "POL2200  วันที่  21/12/69",
-        "url": "https://www.youtube.com/watch?v=NAvb-cUcmY4",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/211269",
-        "archiveDateRaw": "21/12/69"
-      },
       {
         "videoId": "uYRZs2UK-TE",
         "subject": "POL2106",
@@ -227,6 +219,6 @@
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-25T09:37:49+00:00",
+  "updatedAt": "2026-12-25T09:51:44+00:00",
   "scanError": null
 }
