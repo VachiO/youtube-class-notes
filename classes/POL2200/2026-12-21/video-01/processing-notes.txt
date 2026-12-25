@@ -1,0 +1,31 @@
+URL: https://www.youtube.com/watch?v=NAvb-cUcmY4
+Video title: POL2200  วันที่  21/12/69
+Subject: POL2200
+Class date: 2026-12-21
+Task folder: classes/POL2200/2026-12-21/video-01
+Created at: 2026-12-25T16:38:04
+Status: task folder created
+Video id: NAvb-cUcmY4
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (NAvb-cUcmY4.th.vtt)
+Raw transcript characters: 666884
+Original transcript characters: 59303
+
+การตรวจคำบรรยายและสรุป
+
+- ตรวจรหัสวิชา วันเรียน และรหัสวิดีโอกับคลังย้อนหลังภาค 2/2569 คำบรรยายไทย WebVTT ถึงคำปิดคาบที่ประมาณ 01:21:29 ส่วนคำบรรยายภาษาอังกฤษถูกจำกัดด้วย HTTP 429
+- แยกคำบรรยาย 7 ช่วงและตรวจแก้โดยรักษาลำดับเรื่อง อุปมา และข้อกำชับ รวมบรรทัดสั้นที่ระบบตัดไว้ให้เป็นประโยค ลดคำอุทานและคำซ้ำที่ไม่เพิ่มความหมาย แก้รูปศัพท์ เช่น Council on Foreign Relations, EFTA, K-ETA, collective security และ military exercise
+- เทียบสรุปกับคำถอดแก้ไขครบ 7 ช่วงตามลำดับ เติมรายละเอียดการเทียบราคา การเล่าร้านอาหารและกรณีทัวร์ แหล่งน้ำของสิงคโปร์ คำเตือนของรุ่นพี่ผู้พิพากษา ตัวอย่างหลักฐานชายแดน ภาระค่าใช้จ่ายซูดานใต้ และจำนวนชั่วโมงย้อนหลัง ตรวจซ้ำให้ข้อมูลอ่านสอบและนัดหมายตรงกัน
+- ตรวจตัวเลขรายจ่ายทหาร 2025 จาก SIPRI ลำดับการเจรจาไทย–EU จากคณะกรรมาธิการยุโรป ลำดับพระราชโอรสจากสำนักพระราชวังญี่ปุ่น และมาตรา 42 กับ 51 จากตัวบทกฎบัตร UN แยกหลักรักษาสันติภาพออกจากมาตรการบังคับใช้ตามกฎบัตร รายละเอียดข่าวหรือคำบอกเล่าที่ยังยืนยันไม่ได้มีหมายเหตุในตำแหน่งที่เกี่ยวข้อง
+- สรุปภาษาไทยแบบละเอียดประมาณ 21,000 อักขระโดยไม่ตัดคำเพื่อเพิ่มจำนวน สรุปแบบหัวข้อ 52 บรรทัด
+- คำชี้แจงสำคัญคือสอบแบบปิด อ่านเอกสารครบ 5 บท และตอบให้ตรงโจทย์ นัดเรียน 28 ธันวาคม 2569 ผู้ที่มาไม่ได้ให้ดูคลิปย้อนหลังสัปดาห์ละครั้ง
