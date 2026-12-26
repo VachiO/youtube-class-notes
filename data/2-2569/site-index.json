@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:48:28+00:00",
-  "totalLectures": 22,
+  "generatedAt": "2026-12-26T09:43:03+00:00",
+  "totalLectures": 23,
   "subjects": [
     {
       "code": "POL2200",
@@ -36,8 +36,9 @@
       "title": "ปรัชญาการเมืองเบื้องต้น",
       "order": 3,
       "noExam": false,
-      "lectureCount": 3,
+      "lectureCount": 4,
       "dates": [
+        "2026-12-22",
         "2026-12-15",
         "2026-12-08",
         "2026-12-01"
@@ -103,6 +104,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2106-2026-12-22-video-01",
+      "subject": "POL2106",
+      "courseTitle": "ปรัชญาการเมืองเบื้องต้น",
+      "noExam": false,
+      "date": "2026-12-22",
+      "dateLabelTh": "วันอังคารที่ 22 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2106/2026-12-22/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2106/2026-12-22/class-outline.md",
+      "sourcePath": "classes/POL2106/2026-12-22/video-01/source.txt",
+      "transcriptPath": "classes/POL2106/2026-12-22/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2106.md",
+      "hintPath": "hint-POL2106.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=uYRZs2UK-TE",
+      "paragraphCount": 23,
+      "wordCount": 337,
+      "importantCount": 13,
+      "excerpt": "คาบวันที่ 22 ธันวาคม 2569 เรียนต่อและปิดบทที่ 3 ของปรัชญาการเมืองเบื้องต้นเรื่องเหตุที่ต้องเชื่อฟังกฎหมาย ผู้สอนเริ่มด้วยการทวนสามคำตอบจากคาบก่อนเพื่อให้ผู้ฟังคลิปนี้ตามได้ คำตอบแรกให้ความสำคัญกับสภาพบังคับของกฎหมาย ในแน..."
+    },
     {
       "id": "POL2200-2026-12-21-video-01",
       "subject": "POL2200",

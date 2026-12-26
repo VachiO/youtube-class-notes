@@ -1,0 +1,39 @@
+URL: https://www.youtube.com/watch?v=uYRZs2UK-TE
+Video title: POL 2106 วันที่ 22/12/69
+Subject: POL2106
+Class date: 2026-12-22
+Task folder: classes/POL2106/2026-12-22/video-01
+Created at: 2026-12-26T16:36:25
+Status: task folder created
+Video id: uYRZs2UK-TE
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (uYRZs2UK-TE.th.vtt)
+Raw transcript characters: 323429
+Original transcript characters: 26958
+
+การตรวจแก้และสรุป
+- แยกถอดเสียงเป็น 4 ชุดตามลำดับก่อนตรวจแก้ รวมฉบับตรวจแก้และสรุปจากทั้ง 4 ชุด คงคำพูด ตัวอย่าง โจทย์ และลำดับหลัก ตัดคำสร้อยและความซ้ำที่ไม่เพิ่มความหมาย
+- ตรวจคำบรรยายไทยตั้งแต่ต้นถึงคำปิดในคิวสุดท้าย 01:00:29.119 โดยใช้ WebVTT ภาษาไทยที่ดึงได้ในครั้งเดียว คำขอแทร็กภาษาอังกฤษได้ HTTP 429 ซึ่งไม่กระทบการใช้แทร็กไทย
+- ตรวจสรุปทุกช่วงกับฉบับตรวจแก้ตาม prompts/audit-summary-completeness.md ตรวจซ้ำเรื่องเหตุผลทั้งห้า สมมติฐานฮอบส์และล็อก อุปมาแต่งงานและยาม กรณีโจรและนาข้าว ตัวอย่างขอบเขตอำนาจ เหตุผลของการถอนความไว้วางใจ คำประกาศเอกราช เกลือและผ้าของอินเดีย ทางเลือกระหว่างแก้กฎหมายกับขัดขืน และคำแนะนำท้ายคาบ
+- คำที่ไม่ชัดในช่วงทวน ได้แก่ชื่อหลังโสกราตีสและคำที่ขึ้นต้นด้วย demi- ทิ้งเครื่องหมายกำกับในฉบับตรวจแก้ ใช้คาบวันที่ 15 ธันวาคมยืนยันออสติน ฮอบส์ และแอนติโกน คำบรรยายช่วงท้ายขึ้นว่า “ถ้าเชื่อก็จะถูกลงโทษ” จึงกำกับว่าปรับตามบริบทการทวนข้อแรกและการอธิบายช่วงต้นคาบซึ่งลงโทษเมื่อฝ่าฝืน
+- ใช้ชื่อเต็ม Henry David Thoreau ในสรุปและหัวข้อ ส่วนฉบับตรวจแก้คงรูป David Thoreau ตามคำเรียกในคาบ ข้อความจากหนังสือต่าง ๆ ที่ปรากฏในถอดเสียงเป็นคำอ่านหรือคำแปลที่ผู้สอนยก
+- แยกข้อเท็จจริงอ้างอิงออกจากคำเล่าเรื่องเท็กซัส ภาษีของธอโร และผ้าทอในอินเดีย โดยคงรายละเอียดตามที่สอนไว้ในฉบับตรวจแก้
+- คาบนี้จบบทที่ 3 ผู้สอนแนะให้ทวนเหตุผลทั้งห้าและย้อนบทที่ 2 ยังไม่มีวันนัดถัดไปหรืองาน ควิซ คะแนน และรายละเอียดสอบเพิ่ม
+
+แหล่งตรวจสอบข้อความและภูมิหลัง
+- Locke, Second Treatise of Government, §240 — https://www.gutenberg.org/files/7370/7370-h/7370-h.htm
+- Rousseau, The Social Contract, III.1 และ III.18 — https://upload.wikimedia.org/wikisource/en/1/11/Rousseau_-_The_Social_Contract_-_Discourses%2C_tr._Cole%2C_1913.pdf
+- คำประกาศเอกราช ค.ศ. 1776 — https://www.archives.gov/founding-docs/declaration-transcript
+- สาธารณรัฐเท็กซัส การผนวก ค.ศ. 1845 และสงคราม ค.ศ. 1846 — https://history.state.gov/countries/texas
+- ธอโร ภาษีรายหัว และการคุมขังหนึ่งคืน — https://www.walden.org/log-entry/july-1846-concord-mass-2/
+- การทำเกลือฝ่าฝืนข้อห้ามและการส่งเสริมผ้าทอมืออินเดีย — https://ncert.nic.in/textbook/pdf/lesy208.pdf
