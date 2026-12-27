@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:43:03+00:00",
-  "totalLectures": 23,
+  "generatedAt": "2026-12-27T09:40:23+00:00",
+  "totalLectures": 24,
   "subjects": [
     {
       "code": "POL2200",
@@ -51,8 +51,9 @@
       "title": "การเลือกตั้ง",
       "order": 4,
       "noExam": false,
-      "lectureCount": 4,
+      "lectureCount": 5,
       "dates": [
+        "2026-12-22",
         "2026-12-15",
         "2026-12-08",
         "2026-12-01",
@@ -104,6 +105,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2128-2026-12-22-video-01",
+      "subject": "POL2128",
+      "courseTitle": "การเลือกตั้ง",
+      "noExam": false,
+      "date": "2026-12-22",
+      "dateLabelTh": "วันอังคารที่ 22 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2128/2026-12-22/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2128/2026-12-22/class-outline.md",
+      "sourcePath": "classes/POL2128/2026-12-22/video-01/source.txt",
+      "transcriptPath": "classes/POL2128/2026-12-22/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2128.md",
+      "hintPath": "hint-POL2128.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=mJ_1FifyBOw",
+      "paragraphCount": 39,
+      "wordCount": 988,
+      "importantCount": 30,
+      "excerpt": "คาบที่ 5 ของ POL2128 วันที่ 22 ธันวาคม 2569 เริ่มจากทบทวนว่าระบบเลือกตั้งเขตเสียงข้างมากธรรมดาที่เรียนมีห้าระบบย่อย คาบก่อนเรียนแบบหนึ่งเขตหนึ่งคน (First Past the Post หรือผู้ได้คะแนนสูงสุดชนะ) ผู้สมัครอันดับหนึ่งเป็น ส...."
+    },
     {
       "id": "POL2106-2026-12-22-video-01",
       "subject": "POL2106",

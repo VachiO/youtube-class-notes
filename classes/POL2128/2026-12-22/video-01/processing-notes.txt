@@ -1,0 +1,45 @@
+URL: https://www.youtube.com/watch?v=mJ_1FifyBOw
+Video title: POL2128   วันที่ 22/12/69
+Subject: POL2128
+Class date: 2026-12-22
+Task folder: classes/POL2128/2026-12-22/video-01
+Created at: 2026-12-27T16:29:16
+Status: task folder created
+Video id: mJ_1FifyBOw
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (mJ_1FifyBOw.th.vtt)
+Raw transcript characters: 600064
+Original transcript characters: 51508
+Status: Thai WebVTT retrieved and retained. Last caption reaches 01:43:47.819, with the last sentence clipped during the sign-off. English captions returned HTTP 429. The Thai track includes the scheduled meeting dates and the concluding teaching plan.
+Processing: one retrieval invocation. Split original into six chunks, revised each in order, then wrote six detailed Thai prose summaries and the class outline.
+Completeness review: cross-checked the six chunks in order for the examples, party and seat-count distinctions, conversations, travel anecdote, court and politics discussion, and the closing schedule. Restored the distinction between the contemporaneous Ratchaburi district and the 2550 districts, the program names in the Samak case, the comparative district/list totals, and the future teaching sequence.
+Editorial review: marked oral recollections, allegations and political forecasts. Checked UK districts, election tallies and constituency/list allocations, the 2551 decision, 2560 constitutional text, 2569 candidate records, the NIDA poll, the dispute about dissolution, and the Senate rules against the references in the summary. An official parliamentary history records the same single-vote rule in both 2543 and 2549. The 29 December date is inferred from the lecturer's next-Tuesday reference. The 5 January date is explicit.
+
+เอกสารอ้างอิงประกอบสรุป
+- วิธีเลือก ส.ส. สหราชอาณาจักร https://www.electoralcommission.org.uk/resources/resources-young-people/who-responsible/uk-parliament/how-mps-are-elected
+- รายงานผลราชบุรี เขต 5 https://www.thaipbs.or.th/election69/result/geo/area/7005?region=all&view=area
+- เอกสารรัฐสภาว่าด้วยที่มาของ ส.ส. https://prt.parliament.go.th/bitstreams/fec5b4d2-c523-4c8c-b8ed-a4de87e04740/download#page=2
+- เอกสารเปรียบเทียบกติกาของ กกต. https://www.ect.go.th/web-upload/1xff0d34e409a13ef56eea54c52a291126/m_document/2167/26696/file_download/ed9b61f576bc56383c1223bfb3de6090.pdf#page=57
+- ตารางแยกผลเขตและผลรวมปี 2550 https://campusweb.franklinpierce.edu/ICS/icsfs/out.pdf?target=eb5cf498-e2df-40db-be57-602b3f64f209#page=5
+- บทอธิบายคำวินิจฉัยที่ 12–13/2551 https://www.constitutionalcourt.or.th/occ_web/download/article/article_20170720145811.pdf#page=432
+- ตารางแยกผลเขตและผลรวมปี 2554 https://campusweb.franklinpierce.edu/ICS/icsfs/out.pdf?target=eb5cf498-e2df-40db-be57-602b3f64f209#page=5
+- ตารางเปรียบเทียบผลเลือกตั้งตามภูมิภาค https://campusweb.franklinpierce.edu/ICS/icsfs/out.pdf?target=eb5cf498-e2df-40db-be57-602b3f64f209#page=5
+- รัฐธรรมนูญ 2560 ฉบับประกาศใช้ของรัฐสภา https://web.parliament.go.th/assets/portals/7/files/constitution2560.pdf
+- รัฐธรรมนูญ 2560 มาตรา 158–159 https://web.parliament.go.th/assets/portals/7/files/constitution2560.pdf#page=49
+- ประกาศ กกต. เรื่องรายชื่อ https://www.ect.go.th/ect_th/th/db_119_ect_th_cms_1/7698
+- รายชื่อแคนดิเดตที่ Thai PBS รวบรวม https://www.thaipbs.or.th/now/content/564557
+- นิด้าโพล ไตรมาส 4/2569 https://nidapoll.nida.ac.th/wp-content/uploads/2026/12/nidapoll_political_popularity_survey_4-2026.pdf
+- ผลเลือกตั้ง 8 กุมภาพันธ์ 2569 ของ กกต. https://ectreport69.ect.go.th/
+- ข้อโต้แย้งและคำชี้แจงของภูมิธรรม https://www.thaipbs.or.th/news/content/356160
+- ความเห็นของเลขาธิการคณะกรรมการกฤษฎีกา https://www.thaipbs.or.th/news/content/356041
+- พิพิธภัณฑ์รัฐสภา เรื่องการเลือกตั้งสมาชิกวุฒิสภา https://parliamentmuseum.go.th/2564/ar64-election-02.html
