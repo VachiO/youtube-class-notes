@@ -188,14 +188,23 @@
       "subject": "POL2300",
       "classDate": "2026-12-23",
       "startedAt": "2026-12-28T09:35:41+00:00",
+      "status": "failed",
+      "finishedAt": "2026-12-29T09:35:46+00:00"
+    },
+    {
+      "id": "23c8b7c279bc4783bdbe6bde1fc25a61",
+      "videoId": "vAbWReuW0jI",
+      "subject": "POL2300",
+      "classDate": "2026-12-23",
+      "startedAt": "2026-12-29T09:36:12+00:00",
       "status": "running"
     }
   ],
   "scan": {
-    "checkedAt": "2026-12-28T09:34:38+00:00",
-    "datePages": 18,
-    "embeddedVideos": 76,
-    "allowedVideos": 27,
+    "checkedAt": "2026-12-29T09:33:31+00:00",
+    "datePages": 19,
+    "embeddedVideos": 81,
+    "allowedVideos": 30,
     "remaining": [
       {
         "videoId": "vAbWReuW0jI",
@@ -223,10 +232,37 @@
         "url": "https://www.youtube.com/watch?v=WHBQtEFXwa0",
         "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/241269",
         "archiveDateRaw": "24/12/69"
+      },
+      {
+        "videoId": "siBfdhZb-yQ",
+        "subject": "POL2110",
+        "classDate": "2026-12-28",
+        "title": "POL2110    วันที่ 28/12/69",
+        "url": "https://www.youtube.com/watch?v=siBfdhZb-yQ",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/281269",
+        "archiveDateRaw": "28/12/69"
+      },
+      {
+        "videoId": "DWUy6-LaKMk",
+        "subject": "POL2200",
+        "classDate": "2026-12-28",
+        "title": "POL2200    วันที่ 28/12/69",
+        "url": "https://www.youtube.com/watch?v=DWUy6-LaKMk",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/281269",
+        "archiveDateRaw": "28/12/69"
+      },
+      {
+        "videoId": "_Z63GbnGgBY",
+        "subject": "POL2106",
+        "classDate": "2026-12-29",
+        "title": "POL 2106 วันที่ 29/12/69",
+        "url": "https://www.youtube.com/watch?v=_Z63GbnGgBY",
+        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/291269",
+        "archiveDateRaw": "29/12/69"
       }
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2026-12-28T09:35:41+00:00",
+  "updatedAt": "2026-12-29T09:36:12+00:00",
   "scanError": null
 }
