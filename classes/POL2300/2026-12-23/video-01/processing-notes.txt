@@ -1,0 +1,32 @@
+URL: https://www.youtube.com/watch?v=vAbWReuW0jI
+Video title: POL2300 วันที่ 23/12/69
+Subject: POL2300
+Class date: 2026-12-23
+Task folder: C:\Users\Admin\.codex\worktrees\youtube-automation-20261229-1632\youtube-class-notes\classes\POL2300\2026-12-23\video-01
+Created at: 2026-12-29T16:36:30
+Status: task folder created
+Video id: vAbWReuW0jI
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (vAbWReuW0jI.th.vtt)
+Raw transcript characters: 620773
+Original transcript characters: 55495
+
+Processing completed
+- Thai WebVTT includes the closing and ends at 01:27:59.149. English captions returned HTTP 429. The Thai subtitle file was usable in full.
+- The previous scheduled run was interrupted before committing. This retry independently downloaded the same Thai captions. Raw captions, readable transcript, and all seven original chunks were byte-for-byte identical to the previous run's copies. The earlier corrections and summary drafts for this recording were reused and audited in order.
+- Checked all seven summary chunks against their revised counterparts, restored the refusal-of-service example, the Agile term, and the discussion about whether to meet before New Year. Verified all ten NPM principles, textbook references, and the two online dates against the transcript. Checked the outline and course agenda against the closing instructions.
+- The lecture's dates for successive paradigms are approximate, with the postmodern dates presented as projections. NPS is mentioned in passing in the transcript. The table being taught compares NPM and Governance. The blockchain and identification examples illustrate administrative uses and decisions.
+- References checked for the Thai good-governance royal decree, the EU 2030 and 2050 climate targets, and the 1968 Minnowbrook meeting
+  https://www.ocs.go.th/searchlaw/law-index/item/18446
+  https://www.consilium.europa.eu/policies/fit-for-55/
+  https://www.maxwell.syr.edu/research/conferences/minnowbrook/social-equity-manifesto
