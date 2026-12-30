@@ -1,0 +1,27 @@
+URL: https://www.youtube.com/watch?v=5gbMnOu-fUY
+Video title: POL2104 วันที่ 24/12/69
+Subject: POL2104
+Class date: 2026-12-24
+Task folder: classes/POL2104/2026-12-24/video-01
+Created at: 2026-12-30T16:31:03
+Status: task folder created
+Video id: 5gbMnOu-fUY
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (5gbMnOu-fUY.th.vtt)
+Raw transcript characters: 734812
+Original transcript characters: 67892
+
+Verified identity against the active 2-2569 archive and YouTube title. One scoped caption retrieval obtained Thai automatic WebVTT through 01:26:05.729, including the closing exam guidance and sign-off. English captions hit HTTP 429. The Thai track supplied the full study source, so the English request did not block processing.
+Split the original transcript into eight parts before correction. Reviewed each part and preserved speech order, examples, classroom questions and announcements. Corrected clear recognition errors and flagged unclear names or fragments where they affect interpretation.
+Wrote eight Thai lecture-note sections and audited them sequentially against the corresponding revised transcript per prompts/audit-summary-completeness.md. Checked the paired definitions, five general features, four tests of a genuine party, six functions, six system roles, current and historical examples, and closing assessment guidance. Preserved the lecturer's qualifications and illustrative status. The summary and date-level outline use the course material and attribute examples or judgments where needed.
+The instructor expected the exam to remain multiple-choice using the assigned textbook and offered to send slides. The exclusion from testing applies to the playful question about a current nickname for new MPs. No new exam timetable, coursework, quiz or scoring rule was announced in this recording.
