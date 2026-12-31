@@ -1,0 +1,27 @@
+URL: https://www.youtube.com/watch?v=WHBQtEFXwa0
+Video title: POL2109 วันที่ 24/12/69
+Subject: POL2109
+Class date: 2026-12-24
+Task folder: classes/POL2109/2026-12-24/video-01
+Created at: 2026-12-31T16:33:21
+Status: Thai captions retrieved and study materials prepared
+Video id: WHBQtEFXwa0
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (WHBQtEFXwa0.th.vtt)
+Raw transcript characters: 331098
+Original transcript characters: 28363
+
+Caption coverage: Thai WebVTT reaches 01:10:38.578 and contains the closing announcement, New Year wishes, and invitation to speak after class. The English caption HTTP 429 did not prevent Thai processing.
+Revision: corrected four chunks in lecture order. Marked uncertain audio, ambiguous regional and parliamentary counts, rough international analogies, and attributed historical or political anecdotes to the lecturer. No historical reconstruction used to fill gaps.
+Summary audit: reviewed each corrected chunk sequentially against the corresponding notes. Retained both exam notices, the year-end break and return plan, the distinction between devolution and local government, county and borough examples, side accounts about study visits, weather, labor costs and sourcing, and the closing comparisons of government and parliamentary practice. Restored details about the uncertain page reference, the sports example and cross-country institutional study.
+Course materials: updated course logistics, exam guidance, term agenda, and the single outline for this class date. The recording did not give a confirmed exam item count or return date.

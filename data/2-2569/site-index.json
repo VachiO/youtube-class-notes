@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T09:39:09+00:00",
-  "totalLectures": 26,
+  "generatedAt": "2026-12-31T09:41:12+00:00",
+  "totalLectures": 27,
   "subjects": [
     {
       "code": "POL2200",
@@ -96,8 +96,9 @@
       "title": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
       "order": 7,
       "noExam": false,
-      "lectureCount": 3,
+      "lectureCount": 4,
       "dates": [
+        "2026-12-24",
         "2026-12-17",
         "2026-12-03",
         "2026-11-26"
@@ -107,6 +108,29 @@
     }
   ],
   "lectures": [
+    {
+      "id": "POL2109-2026-12-24-video-01",
+      "subject": "POL2109",
+      "courseTitle": "การเมืองและการปกครองท้องถิ่นในประเทศไทย",
+      "noExam": false,
+      "date": "2026-12-24",
+      "dateLabelTh": "วันพฤหัสบดีที่ 24 ธันวาคม 2569",
+      "buddhistYear": 2569,
+      "video": "video-01",
+      "videoNumber": 1,
+      "version": 1,
+      "summaryPath": "classes/POL2109/2026-12-24/video-01/lecture-summary.txt",
+      "outlinePath": "classes/POL2109/2026-12-24/class-outline.md",
+      "sourcePath": "classes/POL2109/2026-12-24/video-01/source.txt",
+      "transcriptPath": "classes/POL2109/2026-12-24/video-01/transcript-revised.txt",
+      "readmePath": "readme-POL2109.md",
+      "hintPath": "hint-POL2109.md",
+      "sourceUrl": "https://www.youtube.com/watch?v=WHBQtEFXwa0",
+      "paragraphCount": 26,
+      "wordCount": 493,
+      "importantCount": 16,
+      "excerpt": "⚠️ คาบนี้เป็นครั้งสุดท้ายของปี 2569 คาบถัดไปหยุดตามที่พูดในห้อง แล้วกลับมาเรียนต่อปีใหม่ โดยยังเหลืออีกหลายคาบ ผู้สอนโน้มไปทางให้มีข้อสอบปรนัยบางส่วน แต่ยังไม่ลงจำนวนข้อหรือรูปแบบสุดท้าย จะกลับมาแจ้งและถามความเห็นผู้เรีย..."
+    },
     {
       "id": "POL2104-2026-12-24-video-01",
       "subject": "POL2104",
