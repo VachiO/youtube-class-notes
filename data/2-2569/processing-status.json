@@ -233,24 +233,16 @@
       "subject": "POL2200",
       "classDate": "2026-12-28",
       "startedAt": "2027-01-02T09:28:11+00:00",
-      "status": "running"
+      "status": "succeeded",
+      "finishedAt": "2027-01-02T09:40:42+00:00"
     }
   ],
   "scan": {
-    "checkedAt": "2027-01-02T09:27:06+00:00",
+    "checkedAt": "2027-01-02T09:40:42+00:00",
     "datePages": 20,
     "embeddedVideos": 84,
     "allowedVideos": 32,
     "remaining": [
-      {
-        "videoId": "DWUy6-LaKMk",
-        "subject": "POL2200",
-        "classDate": "2026-12-28",
-        "title": "POL2200    วันที่ 28/12/69",
-        "url": "https://www.youtube.com/watch?v=DWUy6-LaKMk",
-        "archiveUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569/เทปการบรรยายยอนหลง/281269",
-        "archiveDateRaw": "28/12/69"
-      },
       {
         "videoId": "_Z63GbnGgBY",
         "subject": "POL2106",
@@ -281,6 +273,6 @@
     ],
     "sourceUrl": "https://sites.google.com/rumail.ru.ac.th/2-2569"
   },
-  "updatedAt": "2027-01-02T09:28:11+00:00",
+  "updatedAt": "2027-01-02T09:40:42+00:00",
   "scanError": null
 }
