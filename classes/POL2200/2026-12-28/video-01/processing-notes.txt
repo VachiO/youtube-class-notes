@@ -1,0 +1,32 @@
+URL: https://www.youtube.com/watch?v=DWUy6-LaKMk
+Video title: POL2200    วันที่ 28/12/69
+Subject: POL2200
+Class date: 2026-12-28
+Created at: 2027-01-02T16:28:23
+Status: task folder created
+Video id: DWUy6-LaKMk
+yt-dlp exit code: 1
+yt-dlp stderr:
+WARNING: Your yt-dlp version (2026.06.09) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         You installed yt-dlp with pip or using the wheel from PyPi; Use that to update.
+         To suppress this warning, add --no-update to your command/config.
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+Transcript method: yt-dlp (DWUy6-LaKMk.th.vtt)
+Raw transcript characters: 665466
+Original transcript characters: 58818
+
+Thai auto captions were recovered through 01:22:06.725. English timed text returned HTTP 429 during the single yt-dlp invocation. The Thai VTT was complete through the closing. The source contains two brief music markers with no lyrics transcribed. Time-aligned omission markers replace two passages with operational details of real-world harm in both transcript inputs. The lecture's historical context is retained in the revised transcript and study notes.
+
+Split the readable transcript into seven aligned chunks before revision. Kept the lecture sequence and retained teacher examples, stories, qualifications and announcements. Used the repository's summary-completeness prompt to compare all seven revised chunks with the notes, then restored details about the historical dates, the tunnel tour, the customs anecdote and the difference between preliminary and formal EU trade talks. The summary includes 34 natural Thai paragraphs. The 4 January 2570 class date was tentative in the source; the repeated coverage of all five chapters and final-only assessment are explicit.
+
+Selected references for contextual dates in the notes:
+- UN, dissolution of the League of Nations in 1946: https://www.un.org/en/about-us/history-of-the-un/predecessor
+- European Commission, dates for formal EU–Thailand FTA negotiations: https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/negotiations-and-agreements_en
+- EFTA, Thailand agreement concluded in 2024 and signed in 2025: https://www.efta.int/trade-relations/free-trade-network/thailand
+- Thai Public Relations Department, Thailand–Bhutan FTA signature: https://thailand.prd.go.th/en/content/category/detail/id/48/iid/378923
+- USTR, Thailand's 2017 move from Priority Watch List to Watch List: https://ustr.gov/about-us/policy-offices/press-office/press-releases/2017/december/ustr-lighthizer-announces-results
